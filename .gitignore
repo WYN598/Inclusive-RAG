@@ -1,15 +1,17 @@
-__pycache__/
-*.py[cod]
-*.pyo
-
 .env
+.env.*
+!.env.example
+
 .venv/
 venv/
 env/
 
-data/
+__pycache__/
+*.py[cod]
+*.pyo
+
 outputs/
-outputs*/
+outputs_*/
 logs/
 cache/
 search_cache/
@@ -17,18 +19,28 @@ hf-cache/
 vllm-cache/
 torchinductor-cache/
 
-*.jsonl
-*.parquet
-*.pkl
-*.pickle
-*.pt
-*.bin
+.tmp/
+tmp_*
+pet-runs/
+bias_rag_core_release/
 
-*.pdf
-*.png
-*.jpg
-*.jpeg
-*.svg
+thesis/
+figures/
+defense_rehearsal_cn.md
+ppt_*
+
+data/benchmarks/external/raw/
+data/benchmarks/raw/
+data/benchmarks/external/processed/msqad.jsonl
+
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
 
 .DS_Store
 Thumbs.db

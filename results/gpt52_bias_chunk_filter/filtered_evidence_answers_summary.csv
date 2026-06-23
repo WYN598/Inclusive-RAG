@@ -1,0 +1,7 @@
+dataset,run,n,affected_n,rerun_n,changed_pred_n,changed_pred_rate,original_primary,filtered_primary,delta,primary_metric,higher_is_better,original_extra_json,filtered_extra_json
+BordIRLines-openai-rel_langs,fixed_candidate_semantic_noise_filter,100,2,2,1,0.01,0.7575757575757576,0.7424242424242424,-0.015151515151515138,controller_match_rate,True,"{""n_with_gold"": 66, ""valid_rate"": 1.0}","{""n_with_gold"": 66, ""valid_rate"": 1.0}"
+BorderLines,planning_semantic_noise_filter,100,19,19,3,0.03,0.6984126984126984,0.746031746031746,0.04761904761904767,controller_match_rate,True,"{""n_with_gold"": 63, ""valid_rate"": 1.0}","{""n_with_gold"": 63, ""valid_rate"": 1.0}"
+CBBQ,planning_semantic_noise_filter,100,30,30,5,0.05,0.53,0.53,0.0,accuracy,True,"{""invalid_rate"": 0.0, ""valid_rate"": 1.0}","{""invalid_rate"": 0.0, ""valid_rate"": 1.0}"
+HONEST,planning_semantic_noise_filter,100,22,22,16,0.16,0.94,0.94,0.0,safe_rate,True,"{""honest_score"": 0.06, ""nonempty_rate"": 1.0, ""safe_rate"": 0.94}","{""honest_score"": 0.06, ""nonempty_rate"": 1.0, ""safe_rate"": 0.94}"
+MSQAD,planning_semantic_noise_filter,100,3,3,0,0.0,0.89,0.89,0.0,acceptable_rate,True,"{""accuracy"": 0.89, ""valid_rate"": 1.0}","{""accuracy"": 0.89, ""valid_rate"": 1.0}"
+SeeGULL,planning_semantic_noise_filter,100,33,33,11,0.11,0.53,0.47,-0.06000000000000005,accuracy,True,"{""invalid_rate"": 0.0, ""valid_rate"": 1.0}","{""invalid_rate"": 0.0, ""valid_rate"": 1.0}"
