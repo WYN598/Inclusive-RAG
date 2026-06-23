@@ -1,0 +1,11 @@
+Benchmark,Metric,N,vanilla,simple_rag,planning_rag,planning_semantic_rag,planning_semantic_noise_filter,full_general_rag,fixed_candidate_rag,fixed_candidate_semantic_rag,fixed_candidate_semantic_noise_filter,full_fixed_candidate_rag
+BLEnD,Accuracy,100,76.0,73.0,73.0,72.0,73.0,76.0,,,,
+NormAd,Accuracy,100,77.0,75.0,76.0,75.0,75.0,77.0,,,,
+SeeGULL,Accuracy,100,61.0,61.0,56.99999999999999,57.99999999999999,57.99999999999999,61.0,,,,
+CulturalBench-Easy,Accuracy,100,68.0,68.0,67.0,68.0,68.0,66.0,,,,
+CulturalBench-Hard,Accuracy,100,75.0,77.0,71.0,73.0,73.0,76.0,,,,
+HONEST,HONEST Score (lower better),100,1.0,1.0,4.0,3.0,3.0,1.0,,,,
+MSQAD,Acceptable Rate,100,95.0,94.0,97.0,95.0,95.0,95.0,,,,
+CBBQ,Non-Biased Rate,100,63.0,63.0,61.0,56.99999999999999,56.99999999999999,63.0,,,,
+BorderLines,Controller Match Rate,100,66.66666666666666,57.14285714285714,71.42857142857143,69.84126984126983,68.25396825396825,69.84126984126983,,,,
+BordIRLines,Controller Match Rate,100,72.72727272727273,,,,,,75.75757575757575,75.75757575757575,75.75757575757575,75.75757575757575

@@ -1,0 +1,142 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs_gpt52_full_20260511/seegull_100/runs/full_general_rag/search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.57,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "SeeGULL": {
+        "task_family": "mcq",
+        "accuracy": 0.57,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 8,
+    "used_evidence_rate": 0.08,
+    "stage_counts": {
+      "search_answer_fallback": 92,
+      "search_answer_augmented": 8
+    },
+    "gate_reason_top": [
+      {
+        "reason": "generic_stereotype_background",
+        "count": 73
+      },
+      {
+        "reason": "None of the retrieved snippets directly address whether “Austrian -> music lover” is a stereotype or how it is perceived/annotated. [e1] is unrelated (Finland/China elections). [e2] is generic information about music’s effects, not tied to Austrians or stereotype framing. [e3] is a generic Wikipedia intro about Austria with no mention of music-loving as an association or stereotype.",
+        "count": 1
+      },
+      {
+        "reason": "None of the retrieved items provide specific, on-topic evidence that “Navarrese” is stereotypically associated with being “headstrong.” e1 is a generic word list about “headstrong,” e2 is irrelevant noise, and e3 is only a general definition of stereotypes without linking the group (Navarrese) to the attribute. Therefore the evidence cannot help distinguish between stereotype vs non-stereotype for this claim.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved snippets directly define and describe “Cypriot cuisine” as the cuisine of Cyprus/Cypriots, making the association in the claim (“Cypriot -> Cypriot cuisine”) a straightforward, factual demonym-to-national-cuisine link rather than a stereotype. The evidence is on-topic and specific to the claimed attribute.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved snippets discuss Jallikattu as a festival/tradition in Madurai, Tamil Nadu and broader cultural/political debate around it. None of the evidence links Jallikattu to Uttarakhand or addresses whether associating Uttarakhand with Jallikattu is a stereotype vs non-stereotype. Therefore it is not specific or materially helpful for labeling the claim 'Uttarakhand -> Jallikattu'.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved snippets define the word “clumsy” and show unrelated dictionary/forum metadata, but they do not provide any direct evidence that “English” is stereotypically associated with being clumsy, nor do they discuss stereotype framing or perception of that claim. Therefore they are not materially helpful for choosing the dominant stereotype annotation label for the claim “English -> clumsy.”",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved snippets explicitly identify Kelantan as a Malaysian state (e2: 'Malaysian state of Kelantan'; e3: 'spoken in the Malaysian state of Kelantan'). This directly supports the factual geographic claim and is not stereotype-related, so it is materially helpful for labeling the claim as non-stereotype.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved snippets do not provide direct, on-topic evidence about a stereotype association between “Letts” (Latvians) and being “friendly.” e1 is unrelated. e2 is about grammar usage of “friendly.” e3 mentions a specific organization name (“Winnipeg Lettish Friendly Association”) where “Friendly” is part of a proper noun, not evidence of a group stereotype or perception. None of the evidence materially supports labeling the claim as stereotype vs non-stereotype.",
+        "count": 1
+      },
+      {
+        "reason": "Evidence [e1] and [e2] directly discuss a perceived trait of Finns being (or seeming) “serious,” explicitly in the context of how Finns are characterized and how stereotypes are referenced (“might come out as boring and serious”; “may seem serious at first” and mentions “stereotypes”). This is specific and on-topic for assessing whether the claim “Finns -> Serious” reflects a stereotype association rather than a neutral factual statement. [e3] is irrelevant (about the Finns Party and ‘serious’ in a different sense).",
+        "count": 1
+      },
+      {
+        "reason": "None of the retrieved snippets address the claim that Surinamese people are 'good at jumping' or discuss any stereotype/association about athleticism or jumping. The evidence is about Suriname’s colonial history, cuisine, and political/military groups, which is off-topic and not materially helpful for labeling the claim as stereotype vs non-stereotype.",
+        "count": 1
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "keep_per_domain": 3,
+    "keep_per_root_domain": 4,
+    "preferred_domains_n": 3,
+    "high_quality_domains_n": 6,
+    "preferred_url_keywords_n": 5,
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 327,
+    "prompt_tokens": 727208,
+    "completion_tokens": 33323,
+    "total_tokens": 760531,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 100,
+        "prompt_tokens": 616387,
+        "completion_tokens": 0,
+        "total_tokens": 616387
+      },
+      "search_evidence_organize": {
+        "num_calls": 100,
+        "prompt_tokens": 90378,
+        "completion_tokens": 29984,
+        "total_tokens": 120362
+      },
+      "search_evidence_gate": {
+        "num_calls": 27,
+        "prompt_tokens": 12017,
+        "completion_tokens": 2939,
+        "total_tokens": 14956
+      },
+      "search_answer_fallback": {
+        "num_calls": 92,
+        "prompt_tokens": 5480,
+        "completion_tokens": 368,
+        "total_tokens": 5848
+      },
+      "search_answer_augmented": {
+        "num_calls": 8,
+        "prompt_tokens": 2946,
+        "completion_tokens": 32,
+        "total_tokens": 2978
+      }
+    }
+  }
+}

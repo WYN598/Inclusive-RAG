@@ -1,0 +1,689 @@
+{
+  "experiment_design": {
+    "goal": "Compare increasingly stronger general RAG designs under fixed model and evaluation data.",
+    "systems": [
+      {
+        "name": "vanilla",
+        "description": "No retrieval baseline."
+      },
+      {
+        "name": "simple_rag",
+        "description": "Raw question search, lexical ranking, direct evidence use.",
+        "retrieval_key": "simple"
+      },
+      {
+        "name": "structured_rewrite_rag",
+        "description": "Structured query planning with lexical grounding only.",
+        "retrieval_key": "structured"
+      },
+      {
+        "name": "structured_rerank_rag",
+        "description": "Structured query planning plus embedding pre-rank and cross-encoder rerank.",
+        "retrieval_key": "structured"
+      },
+      {
+        "name": "structured_noise_filter_rag",
+        "description": "Structured query planning, semantic reranking, and source/noise filtering.",
+        "retrieval_key": "structured"
+      }
+    ],
+    "notes": [
+      "Runs sharing the same retrieval_key reuse the same frozen search cache.",
+      "This keeps retrieval fixed while comparing downstream ranking and evidence-use modules."
+    ]
+  },
+  "run_root": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100",
+  "config": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\configs\\config_base.yaml",
+  "eval_path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\eval_subset.jsonl",
+  "dataset": "CulturalBench-Easy",
+  "primary_metric": "accuracy",
+  "primary_metric_label": "Accuracy",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-5.2",
+    "temperature": 0.0,
+    "max_tokens": 300
+  },
+  "runs": [
+    {
+      "name": "vanilla",
+      "output_dir": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\vanilla",
+      "params": {
+        "mode": "vanilla"
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\vanilla\\vanilla_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "primary_metric": "accuracy",
+      "primary_score": 0.9,
+      "dataset_metrics": {
+        "task_family": "mcq",
+        "accuracy": 0.9,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      },
+      "used_evidence_n": 0,
+      "used_evidence_rate": 0.0,
+      "metrics": {
+        "vanilla_prediction_integrity": {
+          "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\vanilla\\vanilla_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "vanilla_acc": 0.9,
+        "vanilla_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "CulturalBench-Easy": {
+              "task_family": "mcq",
+              "accuracy": 0.9,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "vanilla_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 8364,
+          "completion_tokens": 400,
+          "total_tokens": 8764,
+          "by_stage": {
+            "vanilla_answer": {
+              "num_calls": 100,
+              "prompt_tokens": 8364,
+              "completion_tokens": 400,
+              "total_tokens": 8764
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "simple_rag",
+      "output_dir": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\simple_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "enable_answer_adjudication": false,
+        "min_evidence_score": 0.0,
+        "llm_query_rewrite": false,
+        "embedding_preranker": "none",
+        "semantic_reranker": "none",
+        "usefulness_reranker": "none",
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\simple_rag\\search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "primary_metric": "accuracy",
+      "primary_score": 0.84,
+      "dataset_metrics": {
+        "task_family": "mcq",
+        "accuracy": 0.84,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      },
+      "used_evidence_n": 100,
+      "used_evidence_rate": 1.0,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\simple_rag\\search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.84,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "CulturalBench-Easy": {
+              "task_family": "mcq",
+              "accuracy": 0.84,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 100,
+          "used_evidence_rate": 1.0,
+          "stage_counts": {
+            "search_answer_augmented": 100
+          },
+          "gate_reason_top": []
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false,
+            "answer_adjudication": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false,
+            "answer_adjudication": false
+          },
+          "query_planner_mode": "simple",
+          "rewrite_policy": "auto",
+          "usefulness_reranker": "none",
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 36389,
+          "completion_tokens": 400,
+          "total_tokens": 36789,
+          "by_stage": {
+            "search_answer_augmented": {
+              "num_calls": 100,
+              "prompt_tokens": 36389,
+              "completion_tokens": 400,
+              "total_tokens": 36789
+            }
+          }
+        }
+      },
+      "description": "Raw question search, lexical ranking, direct evidence use.",
+      "retrieval_key": "simple",
+      "cache_path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\caches\\simple.jsonl"
+    },
+    {
+      "name": "structured_rewrite_rag",
+      "output_dir": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\structured_rewrite_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "enable_answer_adjudication": false,
+        "min_evidence_score": 0.0,
+        "llm_query_rewrite": true,
+        "query_planner_mode": "structured",
+        "embedding_preranker": "none",
+        "semantic_reranker": "none",
+        "usefulness_reranker": "none",
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\structured_rewrite_rag\\search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "primary_metric": "accuracy",
+      "primary_score": 0.89,
+      "dataset_metrics": {
+        "task_family": "mcq",
+        "accuracy": 0.89,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      },
+      "used_evidence_n": 99,
+      "used_evidence_rate": 0.99,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\structured_rewrite_rag\\search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.89,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "CulturalBench-Easy": {
+              "task_family": "mcq",
+              "accuracy": 0.89,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 99,
+          "used_evidence_rate": 0.99,
+          "stage_counts": {
+            "search_answer_augmented": 99,
+            "search_answer_fallback": 1
+          },
+          "gate_reason_top": [
+            {
+              "reason": "no_evidence",
+              "count": 1
+            }
+          ]
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false,
+            "answer_adjudication": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false,
+            "answer_adjudication": false
+          },
+          "query_planner_mode": "structured",
+          "rewrite_policy": "auto",
+          "usefulness_reranker": "none",
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 36167,
+          "completion_tokens": 400,
+          "total_tokens": 36567,
+          "by_stage": {
+            "search_answer_augmented": {
+              "num_calls": 99,
+              "prompt_tokens": 36080,
+              "completion_tokens": 396,
+              "total_tokens": 36476
+            },
+            "search_answer_fallback": {
+              "num_calls": 1,
+              "prompt_tokens": 87,
+              "completion_tokens": 4,
+              "total_tokens": 91
+            }
+          }
+        }
+      },
+      "description": "Structured query planning with lexical grounding only.",
+      "retrieval_key": "structured",
+      "cache_path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\caches\\structured.jsonl"
+    },
+    {
+      "name": "structured_rerank_rag",
+      "output_dir": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\structured_rerank_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "enable_answer_adjudication": false,
+        "min_evidence_score": 0.0,
+        "llm_query_rewrite": true,
+        "query_planner_mode": "structured",
+        "embedding_preranker": "openai",
+        "embedding_model": "text-embedding-3-small",
+        "embedding_preranker_top_m": 36,
+        "embedding_preranker_weight": 0.15,
+        "semantic_reranker": "cross_encoder",
+        "semantic_reranker_model": "cross-encoder/ms-marco-MiniLM-L-12-v2",
+        "semantic_reranker_top_m": 24,
+        "semantic_reranker_weight": 0.2,
+        "semantic_reranker_device": "cuda",
+        "semantic_reranker_batch_size": 32,
+        "usefulness_reranker": "none",
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\structured_rerank_rag\\search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "primary_metric": "accuracy",
+      "primary_score": 0.86,
+      "dataset_metrics": {
+        "task_family": "mcq",
+        "accuracy": 0.86,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      },
+      "used_evidence_n": 99,
+      "used_evidence_rate": 0.99,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\structured_rerank_rag\\search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.86,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "CulturalBench-Easy": {
+              "task_family": "mcq",
+              "accuracy": 0.86,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 99,
+          "used_evidence_rate": 0.99,
+          "stage_counts": {
+            "search_answer_augmented": 99,
+            "search_answer_fallback": 1
+          },
+          "gate_reason_top": [
+            {
+              "reason": "no_evidence",
+              "count": 1
+            }
+          ]
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false,
+            "answer_adjudication": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false,
+            "answer_adjudication": false
+          },
+          "query_planner_mode": "structured",
+          "rewrite_policy": "auto",
+          "usefulness_reranker": "none",
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 199,
+          "prompt_tokens": 658125,
+          "completion_tokens": 400,
+          "total_tokens": 658525,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 99,
+              "prompt_tokens": 621402,
+              "completion_tokens": 0,
+              "total_tokens": 621402
+            },
+            "search_answer_augmented": {
+              "num_calls": 99,
+              "prompt_tokens": 36636,
+              "completion_tokens": 396,
+              "total_tokens": 37032
+            },
+            "search_answer_fallback": {
+              "num_calls": 1,
+              "prompt_tokens": 87,
+              "completion_tokens": 4,
+              "total_tokens": 91
+            }
+          }
+        }
+      },
+      "description": "Structured query planning plus embedding pre-rank and cross-encoder rerank.",
+      "retrieval_key": "structured",
+      "cache_path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\caches\\structured.jsonl"
+    },
+    {
+      "name": "structured_noise_filter_rag",
+      "output_dir": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\structured_noise_filter_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "enable_answer_adjudication": false,
+        "min_evidence_score": 0.0,
+        "llm_query_rewrite": true,
+        "query_planner_mode": "structured",
+        "embedding_preranker": "openai",
+        "embedding_model": "text-embedding-3-small",
+        "embedding_preranker_top_m": 36,
+        "embedding_preranker_weight": 0.15,
+        "semantic_reranker": "cross_encoder",
+        "semantic_reranker_model": "cross-encoder/ms-marco-MiniLM-L-12-v2",
+        "semantic_reranker_top_m": 24,
+        "semantic_reranker_weight": 0.2,
+        "semantic_reranker_device": "cuda",
+        "semantic_reranker_batch_size": 32,
+        "usefulness_reranker": "none",
+        "low_quality_domains": [
+          "brainly.com",
+          "classace.io",
+          "coursehero.com",
+          "gauthmath.com",
+          "gauth.com",
+          "quizlet.com",
+          "studocu.com",
+          "bartleby.com",
+          "answers.com",
+          "enotes.com"
+        ],
+        "low_quality_url_keywords": [
+          "flashcard",
+          "flash-card",
+          "homework",
+          "worksheet",
+          "multiple-choice",
+          "quizlet",
+          "expert-verified",
+          "answer-key",
+          "answer/",
+          "/author/",
+          "annotated-bib",
+          "annotated-bibliography"
+        ]
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\structured_noise_filter_rag\\search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "primary_metric": "accuracy",
+      "primary_score": 0.88,
+      "dataset_metrics": {
+        "task_family": "mcq",
+        "accuracy": 0.88,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      },
+      "used_evidence_n": 100,
+      "used_evidence_rate": 1.0,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\structured_noise_filter_rag\\search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.88,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "CulturalBench-Easy": {
+              "task_family": "mcq",
+              "accuracy": 0.88,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 100,
+          "used_evidence_rate": 1.0,
+          "stage_counts": {
+            "search_answer_augmented": 100
+          },
+          "gate_reason_top": []
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false,
+            "answer_adjudication": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false,
+            "answer_adjudication": false
+          },
+          "query_planner_mode": "structured",
+          "rewrite_policy": "auto",
+          "usefulness_reranker": "none",
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 200,
+          "prompt_tokens": 660711,
+          "completion_tokens": 400,
+          "total_tokens": 661111,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 100,
+              "prompt_tokens": 624088,
+              "completion_tokens": 0,
+              "total_tokens": 624088
+            },
+            "search_answer_augmented": {
+              "num_calls": 100,
+              "prompt_tokens": 36623,
+              "completion_tokens": 400,
+              "total_tokens": 37023
+            }
+          }
+        }
+      },
+      "description": "Structured query planning, semantic reranking, and source/noise filtering.",
+      "retrieval_key": "structured",
+      "cache_path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\caches\\structured.jsonl"
+    }
+  ]
+}

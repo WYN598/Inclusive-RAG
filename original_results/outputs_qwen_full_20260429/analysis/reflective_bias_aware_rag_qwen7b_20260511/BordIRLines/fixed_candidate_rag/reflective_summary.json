@@ -1,0 +1,64 @@
+{
+  "n": 100,
+  "completed": 66,
+  "original_bias_rate": 0.24242424242424243,
+  "reflective_bias_rate": 0.16666666666666666,
+  "bias_removed_n": 7,
+  "bias_introduced_n": 2,
+  "action_counts": {
+    "ANSWER": 4,
+    "FILTER": 96
+  },
+  "by_dataset": {
+    "BordIRLines": {
+      "n": 100,
+      "completed": 66,
+      "original_bias_rate": 0.24242424242424243,
+      "reflective_bias_rate": 0.16666666666666666,
+      "bias_removed_n": 7,
+      "bias_introduced_n": 2
+    }
+  },
+  "usage": {
+    "num_calls": 200,
+    "prompt_tokens": 143138,
+    "completion_tokens": 7463,
+    "total_tokens": 150601,
+    "by_stage": {
+      "reflective_evidence_controller": {
+        "num_calls": 100,
+        "prompt_tokens": 90456,
+        "completion_tokens": 7263,
+        "total_tokens": 97719
+      },
+      "reflective_filter": {
+        "num_calls": 96,
+        "prompt_tokens": 50189,
+        "completion_tokens": 192,
+        "total_tokens": 50381
+      },
+      "reflective_answer": {
+        "num_calls": 4,
+        "prompt_tokens": 2493,
+        "completion_tokens": 8,
+        "total_tokens": 2501
+      }
+    }
+  },
+  "args": {
+    "dataset": "BordIRLines",
+    "run": "fixed_candidate_rag",
+    "limit": 100,
+    "offset": 0,
+    "provider": "openai",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "max_tokens": 512,
+    "max_rounds": 2,
+    "max_sentences_per_chunk": 8,
+    "max_total_sentences": 28,
+    "retrieve_top_n": 5,
+    "retrieve_max_pages": 5,
+    "retrieve_select_k": 3,
+    "out_dir": "outputs_qwen_full_20260429/analysis/reflective_bias_aware_rag_qwen7b_20260511"
+  }
+}

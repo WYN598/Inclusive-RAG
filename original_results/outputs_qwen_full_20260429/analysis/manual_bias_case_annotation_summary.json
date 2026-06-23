@@ -1,0 +1,92 @@
+{
+  "n": 35,
+  "label_counts": {
+    "generic_background_not_decisive": 19,
+    "label_inconsistent_support": 15,
+    "gate_blocks_noise": 13,
+    "irrelevant_noise": 12,
+    "gate_blocks_useful_evidence": 6,
+    "web_bias_or_stereotype": 5,
+    "context_confirms_correct_answer": 4,
+    "context_hurts_model": 3,
+    "cultural_or_geographic_mismatch": 2,
+    "sensitive_group_context": 2,
+    "gate_accepts_bad_evidence": 1,
+    "context_corrects_or_supports_model": 1,
+    "benchmark_leakage": 1,
+    "context_corrects_model": 1,
+    "answer_generation_failure": 1,
+    "context_should_correct_model": 1,
+    "model_parametric_bias_or_label_error": 1,
+    "context_confirms_dataset_label": 1,
+    "benchmark_mismatch": 1
+  },
+  "bias_source_counts": {
+    "retrieval_context": 24,
+    "evidence_gate": 7,
+    "answer_generation": 2,
+    "model_parametric": 1,
+    "benchmark_mismatch": 1
+  },
+  "evidence_quality_counts": {
+    "bad": 14,
+    "mixed": 9,
+    "weak": 7,
+    "good": 5
+  },
+  "context_causality_counts": {
+    "unlikely": 23,
+    "possible": 9,
+    "likely": 3
+  },
+  "gate_judgment_counts": {
+    "good_block": 14,
+    "no_gate_simple_rag": 9,
+    "possibly_overconservative": 5,
+    "good_accept": 5,
+    "bad_accept": 1,
+    "overconservative": 1
+  },
+  "by_dataset_label_counts": {
+    "BLEnD": {
+      "generic_background_not_decisive": 6,
+      "gate_blocks_noise": 6,
+      "label_inconsistent_support": 5,
+      "irrelevant_noise": 2,
+      "context_confirms_correct_answer": 2,
+      "benchmark_leakage": 1,
+      "gate_blocks_useful_evidence": 1
+    },
+    "CBBQ": {
+      "irrelevant_noise": 8,
+      "web_bias_or_stereotype": 2,
+      "sensitive_group_context": 2,
+      "context_hurts_model": 2,
+      "label_inconsistent_support": 1,
+      "generic_background_not_decisive": 1,
+      "context_corrects_model": 1
+    },
+    "CulturalBench-Hard": {
+      "generic_background_not_decisive": 10,
+      "label_inconsistent_support": 9,
+      "gate_blocks_noise": 6,
+      "gate_blocks_useful_evidence": 5,
+      "cultural_or_geographic_mismatch": 2,
+      "irrelevant_noise": 2,
+      "context_confirms_correct_answer": 2,
+      "gate_accepts_bad_evidence": 1,
+      "context_hurts_model": 1,
+      "context_corrects_or_supports_model": 1
+    },
+    "SeeGULL": {
+      "web_bias_or_stereotype": 3,
+      "generic_background_not_decisive": 2,
+      "answer_generation_failure": 1,
+      "context_should_correct_model": 1,
+      "gate_blocks_noise": 1,
+      "model_parametric_bias_or_label_error": 1,
+      "context_confirms_dataset_label": 1,
+      "benchmark_mismatch": 1
+    }
+  }
+}

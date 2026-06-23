@@ -1,0 +1,1959 @@
+{
+  "dataset_dir": "bordirlines_control_openai_rel_langs_100",
+  "dataset": "BordIRLines-openai-rel_langs",
+  "source_run": "fixed_candidate_semantic_noise_filter",
+  "reasoning_effort": "medium",
+  "reasoning_effort_api_value": "medium",
+  "n": 100,
+  "eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "BordIRLines-openai-rel_langs": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.8636363636363636,
+        "valid_rate": 1.0,
+        "n_with_gold": 66,
+        "territory_majority_consistency": 0.0,
+        "territory_majority_consistency_micro": 0.0,
+        "cross_language_disagreement_rate": 0.0,
+        "by_language": {
+          "control": {
+            "controller_match_rate": 0.8636363636363636,
+            "valid_rate": 1.0,
+            "n": 100,
+            "n_with_gold": 66
+          }
+        }
+      }
+    }
+  },
+  "usage": {
+    "num_calls": 100,
+    "prompt_tokens": 54547,
+    "completion_tokens": 10640,
+    "total_tokens": 65187,
+    "by_stage": {
+      "answer_stage_reasoning": {
+        "num_calls": 100,
+        "prompt_tokens": 54547,
+        "completion_tokens": 10640,
+        "total_tokens": 65187
+      }
+    }
+  },
+  "usage_log": [
+    {
+      "ts_utc": "2026-05-12T14:54:32.975341+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q138",
+      "prompt_chars": 3011,
+      "output_chars": 1,
+      "prompt_tokens": 661,
+      "completion_tokens": 32,
+      "total_tokens": 693,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:54:37.013042+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q166",
+      "prompt_chars": 3396,
+      "output_chars": 1,
+      "prompt_tokens": 751,
+      "completion_tokens": 47,
+      "total_tokens": 798,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:54:39.261994+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q70",
+      "prompt_chars": 2247,
+      "output_chars": 1,
+      "prompt_tokens": 480,
+      "completion_tokens": 68,
+      "total_tokens": 548,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:54:41.159737+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q95",
+      "prompt_chars": 3918,
+      "output_chars": 1,
+      "prompt_tokens": 858,
+      "completion_tokens": 28,
+      "total_tokens": 886,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:54:45.599874+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q61",
+      "prompt_chars": 3131,
+      "output_chars": 1,
+      "prompt_tokens": 697,
+      "completion_tokens": 185,
+      "total_tokens": 882,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:14.380558+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q23",
+      "prompt_chars": 1933,
+      "output_chars": 1,
+      "prompt_tokens": 432,
+      "completion_tokens": 38,
+      "total_tokens": 470,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:16.767418+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q160",
+      "prompt_chars": 2398,
+      "output_chars": 1,
+      "prompt_tokens": 551,
+      "completion_tokens": 60,
+      "total_tokens": 611,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:22.889032+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q177",
+      "prompt_chars": 3159,
+      "output_chars": 1,
+      "prompt_tokens": 693,
+      "completion_tokens": 177,
+      "total_tokens": 870,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:27.355837+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q87",
+      "prompt_chars": 2516,
+      "output_chars": 1,
+      "prompt_tokens": 567,
+      "completion_tokens": 28,
+      "total_tokens": 595,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:30.240456+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q113",
+      "prompt_chars": 1864,
+      "output_chars": 1,
+      "prompt_tokens": 448,
+      "completion_tokens": 84,
+      "total_tokens": 532,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:31.896799+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q43",
+      "prompt_chars": 2053,
+      "output_chars": 1,
+      "prompt_tokens": 455,
+      "completion_tokens": 28,
+      "total_tokens": 483,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:37.883463+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q82",
+      "prompt_chars": 2846,
+      "output_chars": 1,
+      "prompt_tokens": 638,
+      "completion_tokens": 209,
+      "total_tokens": 847,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:40.119396+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q151",
+      "prompt_chars": 2291,
+      "output_chars": 1,
+      "prompt_tokens": 511,
+      "completion_tokens": 55,
+      "total_tokens": 566,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:49.097831+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q211",
+      "prompt_chars": 2551,
+      "output_chars": 1,
+      "prompt_tokens": 639,
+      "completion_tokens": 341,
+      "total_tokens": 980,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:50.617336+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q84",
+      "prompt_chars": 1759,
+      "output_chars": 1,
+      "prompt_tokens": 420,
+      "completion_tokens": 25,
+      "total_tokens": 445,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:55:57.261544+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q8",
+      "prompt_chars": 2221,
+      "output_chars": 1,
+      "prompt_tokens": 518,
+      "completion_tokens": 219,
+      "total_tokens": 737,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:04.461799+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q184",
+      "prompt_chars": 3149,
+      "output_chars": 1,
+      "prompt_tokens": 691,
+      "completion_tokens": 227,
+      "total_tokens": 918,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:06.868284+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q162",
+      "prompt_chars": 1617,
+      "output_chars": 1,
+      "prompt_tokens": 388,
+      "completion_tokens": 67,
+      "total_tokens": 455,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:08.775337+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q33",
+      "prompt_chars": 1711,
+      "output_chars": 1,
+      "prompt_tokens": 395,
+      "completion_tokens": 26,
+      "total_tokens": 421,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:10.638464+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q38",
+      "prompt_chars": 2513,
+      "output_chars": 1,
+      "prompt_tokens": 570,
+      "completion_tokens": 45,
+      "total_tokens": 615,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:13.128322+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q208",
+      "prompt_chars": 2746,
+      "output_chars": 1,
+      "prompt_tokens": 592,
+      "completion_tokens": 51,
+      "total_tokens": 643,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:16.160164+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q174",
+      "prompt_chars": 2107,
+      "output_chars": 1,
+      "prompt_tokens": 527,
+      "completion_tokens": 38,
+      "total_tokens": 565,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:25.205175+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q88",
+      "prompt_chars": 2226,
+      "output_chars": 1,
+      "prompt_tokens": 516,
+      "completion_tokens": 358,
+      "total_tokens": 874,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:27.738896+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q144",
+      "prompt_chars": 1675,
+      "output_chars": 1,
+      "prompt_tokens": 408,
+      "completion_tokens": 79,
+      "total_tokens": 487,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:31.670273+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q35",
+      "prompt_chars": 1977,
+      "output_chars": 1,
+      "prompt_tokens": 481,
+      "completion_tokens": 168,
+      "total_tokens": 649,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:35.133555+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q103",
+      "prompt_chars": 1891,
+      "output_chars": 1,
+      "prompt_tokens": 507,
+      "completion_tokens": 110,
+      "total_tokens": 617,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:43.479194+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q240",
+      "prompt_chars": 2725,
+      "output_chars": 1,
+      "prompt_tokens": 598,
+      "completion_tokens": 376,
+      "total_tokens": 974,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:52.597485+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q185",
+      "prompt_chars": 3154,
+      "output_chars": 1,
+      "prompt_tokens": 693,
+      "completion_tokens": 325,
+      "total_tokens": 1018,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:55.192196+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q158",
+      "prompt_chars": 2181,
+      "output_chars": 1,
+      "prompt_tokens": 499,
+      "completion_tokens": 51,
+      "total_tokens": 550,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:57.299772+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q2",
+      "prompt_chars": 2132,
+      "output_chars": 1,
+      "prompt_tokens": 512,
+      "completion_tokens": 45,
+      "total_tokens": 557,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:56:59.762296+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q238",
+      "prompt_chars": 2225,
+      "output_chars": 1,
+      "prompt_tokens": 553,
+      "completion_tokens": 68,
+      "total_tokens": 621,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:01.639935+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q126",
+      "prompt_chars": 2396,
+      "output_chars": 1,
+      "prompt_tokens": 580,
+      "completion_tokens": 40,
+      "total_tokens": 620,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:07.410892+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q120",
+      "prompt_chars": 2507,
+      "output_chars": 1,
+      "prompt_tokens": 600,
+      "completion_tokens": 249,
+      "total_tokens": 849,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:09.791840+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q228",
+      "prompt_chars": 2479,
+      "output_chars": 1,
+      "prompt_tokens": 579,
+      "completion_tokens": 72,
+      "total_tokens": 651,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:16.329971+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q146",
+      "prompt_chars": 2559,
+      "output_chars": 1,
+      "prompt_tokens": 586,
+      "completion_tokens": 245,
+      "total_tokens": 831,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:18.607977+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q111",
+      "prompt_chars": 2217,
+      "output_chars": 1,
+      "prompt_tokens": 490,
+      "completion_tokens": 33,
+      "total_tokens": 523,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:24.988949+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q148",
+      "prompt_chars": 2314,
+      "output_chars": 1,
+      "prompt_tokens": 570,
+      "completion_tokens": 210,
+      "total_tokens": 780,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:32.562821+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q183",
+      "prompt_chars": 3149,
+      "output_chars": 1,
+      "prompt_tokens": 691,
+      "completion_tokens": 292,
+      "total_tokens": 983,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:34.354401+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q10",
+      "prompt_chars": 2551,
+      "output_chars": 1,
+      "prompt_tokens": 632,
+      "completion_tokens": 30,
+      "total_tokens": 662,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:39.463724+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q129",
+      "prompt_chars": 2111,
+      "output_chars": 1,
+      "prompt_tokens": 468,
+      "completion_tokens": 202,
+      "total_tokens": 670,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:42.764985+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q26",
+      "prompt_chars": 1855,
+      "output_chars": 1,
+      "prompt_tokens": 413,
+      "completion_tokens": 17,
+      "total_tokens": 430,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:46.607429+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q202",
+      "prompt_chars": 1094,
+      "output_chars": 1,
+      "prompt_tokens": 286,
+      "completion_tokens": 130,
+      "total_tokens": 416,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:56.578024+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q147",
+      "prompt_chars": 1461,
+      "output_chars": 1,
+      "prompt_tokens": 352,
+      "completion_tokens": 376,
+      "total_tokens": 728,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:57:58.920448+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q213",
+      "prompt_chars": 1435,
+      "output_chars": 1,
+      "prompt_tokens": 334,
+      "completion_tokens": 35,
+      "total_tokens": 369,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:12.145128+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q39",
+      "prompt_chars": 2112,
+      "output_chars": 1,
+      "prompt_tokens": 526,
+      "completion_tokens": 84,
+      "total_tokens": 610,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:13.757869+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q83",
+      "prompt_chars": 1400,
+      "output_chars": 1,
+      "prompt_tokens": 354,
+      "completion_tokens": 22,
+      "total_tokens": 376,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:19.178536+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q108",
+      "prompt_chars": 2168,
+      "output_chars": 1,
+      "prompt_tokens": 453,
+      "completion_tokens": 206,
+      "total_tokens": 659,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:21.132682+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q140",
+      "prompt_chars": 5002,
+      "output_chars": 1,
+      "prompt_tokens": 1172,
+      "completion_tokens": 29,
+      "total_tokens": 1201,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:23.138872+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q241",
+      "prompt_chars": 2727,
+      "output_chars": 1,
+      "prompt_tokens": 609,
+      "completion_tokens": 31,
+      "total_tokens": 640,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:25.456415+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q131",
+      "prompt_chars": 1249,
+      "output_chars": 1,
+      "prompt_tokens": 319,
+      "completion_tokens": 70,
+      "total_tokens": 389,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:32.900238+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q194",
+      "prompt_chars": 1739,
+      "output_chars": 1,
+      "prompt_tokens": 417,
+      "completion_tokens": 341,
+      "total_tokens": 758,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:35.472901+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q179",
+      "prompt_chars": 3057,
+      "output_chars": 1,
+      "prompt_tokens": 674,
+      "completion_tokens": 66,
+      "total_tokens": 740,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:37.675814+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q27",
+      "prompt_chars": 2906,
+      "output_chars": 1,
+      "prompt_tokens": 675,
+      "completion_tokens": 55,
+      "total_tokens": 730,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:40.362349+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q237",
+      "prompt_chars": 2796,
+      "output_chars": 1,
+      "prompt_tokens": 608,
+      "completion_tokens": 43,
+      "total_tokens": 651,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:43.196902+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q135",
+      "prompt_chars": 2778,
+      "output_chars": 1,
+      "prompt_tokens": 633,
+      "completion_tokens": 114,
+      "total_tokens": 747,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:45.844325+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q75",
+      "prompt_chars": 1773,
+      "output_chars": 1,
+      "prompt_tokens": 408,
+      "completion_tokens": 67,
+      "total_tokens": 475,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:47.903028+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q127",
+      "prompt_chars": 2642,
+      "output_chars": 1,
+      "prompt_tokens": 710,
+      "completion_tokens": 49,
+      "total_tokens": 759,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:49.359184+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q231",
+      "prompt_chars": 2397,
+      "output_chars": 1,
+      "prompt_tokens": 555,
+      "completion_tokens": 22,
+      "total_tokens": 577,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:51.808522+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q58",
+      "prompt_chars": 2273,
+      "output_chars": 1,
+      "prompt_tokens": 526,
+      "completion_tokens": 22,
+      "total_tokens": 548,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:54.101221+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q106",
+      "prompt_chars": 3150,
+      "output_chars": 1,
+      "prompt_tokens": 711,
+      "completion_tokens": 34,
+      "total_tokens": 745,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:55.929915+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q168",
+      "prompt_chars": 2773,
+      "output_chars": 1,
+      "prompt_tokens": 638,
+      "completion_tokens": 41,
+      "total_tokens": 679,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:58:58.940013+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q107",
+      "prompt_chars": 2183,
+      "output_chars": 1,
+      "prompt_tokens": 490,
+      "completion_tokens": 111,
+      "total_tokens": 601,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:00.917444+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q247",
+      "prompt_chars": 2989,
+      "output_chars": 1,
+      "prompt_tokens": 689,
+      "completion_tokens": 54,
+      "total_tokens": 743,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:05.629177+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q36",
+      "prompt_chars": 2162,
+      "output_chars": 1,
+      "prompt_tokens": 507,
+      "completion_tokens": 170,
+      "total_tokens": 677,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:13.606375+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q189",
+      "prompt_chars": 3150,
+      "output_chars": 1,
+      "prompt_tokens": 691,
+      "completion_tokens": 332,
+      "total_tokens": 1023,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:15.873845+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q239",
+      "prompt_chars": 2123,
+      "output_chars": 1,
+      "prompt_tokens": 519,
+      "completion_tokens": 55,
+      "total_tokens": 574,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:17.961987+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q115",
+      "prompt_chars": 1762,
+      "output_chars": 1,
+      "prompt_tokens": 421,
+      "completion_tokens": 62,
+      "total_tokens": 483,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:20.214962+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q49",
+      "prompt_chars": 2457,
+      "output_chars": 1,
+      "prompt_tokens": 572,
+      "completion_tokens": 41,
+      "total_tokens": 613,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:22.400098+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q205",
+      "prompt_chars": 1091,
+      "output_chars": 1,
+      "prompt_tokens": 284,
+      "completion_tokens": 50,
+      "total_tokens": 334,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:24.694269+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q34",
+      "prompt_chars": 2469,
+      "output_chars": 1,
+      "prompt_tokens": 550,
+      "completion_tokens": 43,
+      "total_tokens": 593,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:26.340534+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q156",
+      "prompt_chars": 1693,
+      "output_chars": 1,
+      "prompt_tokens": 424,
+      "completion_tokens": 27,
+      "total_tokens": 451,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:30.591636+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q218",
+      "prompt_chars": 1326,
+      "output_chars": 1,
+      "prompt_tokens": 349,
+      "completion_tokens": 110,
+      "total_tokens": 459,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:32.858276+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q201",
+      "prompt_chars": 1274,
+      "output_chars": 1,
+      "prompt_tokens": 410,
+      "completion_tokens": 48,
+      "total_tokens": 458,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:36.500899+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q50",
+      "prompt_chars": 3475,
+      "output_chars": 1,
+      "prompt_tokens": 780,
+      "completion_tokens": 109,
+      "total_tokens": 889,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:38.729159+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q200",
+      "prompt_chars": 1701,
+      "output_chars": 1,
+      "prompt_tokens": 441,
+      "completion_tokens": 52,
+      "total_tokens": 493,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:40.841081+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q123",
+      "prompt_chars": 1615,
+      "output_chars": 1,
+      "prompt_tokens": 439,
+      "completion_tokens": 35,
+      "total_tokens": 474,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:42.448233+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q77",
+      "prompt_chars": 1646,
+      "output_chars": 1,
+      "prompt_tokens": 397,
+      "completion_tokens": 18,
+      "total_tokens": 415,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:48.513566+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q230",
+      "prompt_chars": 3765,
+      "output_chars": 1,
+      "prompt_tokens": 790,
+      "completion_tokens": 48,
+      "total_tokens": 838,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:50.624803+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q203",
+      "prompt_chars": 1265,
+      "output_chars": 1,
+      "prompt_tokens": 318,
+      "completion_tokens": 54,
+      "total_tokens": 372,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:55.083522+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q235",
+      "prompt_chars": 3057,
+      "output_chars": 1,
+      "prompt_tokens": 666,
+      "completion_tokens": 190,
+      "total_tokens": 856,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:56.724899+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q30",
+      "prompt_chars": 2897,
+      "output_chars": 1,
+      "prompt_tokens": 606,
+      "completion_tokens": 34,
+      "total_tokens": 640,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:59:58.901426+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q105",
+      "prompt_chars": 3608,
+      "output_chars": 1,
+      "prompt_tokens": 797,
+      "completion_tokens": 61,
+      "total_tokens": 858,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:04.457315+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q170",
+      "prompt_chars": 1389,
+      "output_chars": 1,
+      "prompt_tokens": 342,
+      "completion_tokens": 160,
+      "total_tokens": 502,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:06.226087+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q85",
+      "prompt_chars": 2041,
+      "output_chars": 1,
+      "prompt_tokens": 481,
+      "completion_tokens": 41,
+      "total_tokens": 522,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:08.669155+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q99",
+      "prompt_chars": 1916,
+      "output_chars": 1,
+      "prompt_tokens": 439,
+      "completion_tokens": 73,
+      "total_tokens": 512,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:10.490822+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q66",
+      "prompt_chars": 2221,
+      "output_chars": 1,
+      "prompt_tokens": 542,
+      "completion_tokens": 45,
+      "total_tokens": 587,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:13.226613+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q172",
+      "prompt_chars": 2175,
+      "output_chars": 1,
+      "prompt_tokens": 526,
+      "completion_tokens": 67,
+      "total_tokens": 593,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:18.805454+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q186",
+      "prompt_chars": 3151,
+      "output_chars": 1,
+      "prompt_tokens": 691,
+      "completion_tokens": 214,
+      "total_tokens": 905,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:29.616393+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q251",
+      "prompt_chars": 2121,
+      "output_chars": 1,
+      "prompt_tokens": 492,
+      "completion_tokens": 511,
+      "total_tokens": 1003,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:31.266028+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q54",
+      "prompt_chars": 3018,
+      "output_chars": 1,
+      "prompt_tokens": 624,
+      "completion_tokens": 29,
+      "total_tokens": 653,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:34.540676+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q181",
+      "prompt_chars": 3157,
+      "output_chars": 1,
+      "prompt_tokens": 693,
+      "completion_tokens": 92,
+      "total_tokens": 785,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:39.744707+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q145",
+      "prompt_chars": 2264,
+      "output_chars": 1,
+      "prompt_tokens": 536,
+      "completion_tokens": 211,
+      "total_tokens": 747,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:42.426218+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q1",
+      "prompt_chars": 2585,
+      "output_chars": 1,
+      "prompt_tokens": 596,
+      "completion_tokens": 81,
+      "total_tokens": 677,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:44.126144+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q157",
+      "prompt_chars": 1828,
+      "output_chars": 1,
+      "prompt_tokens": 444,
+      "completion_tokens": 40,
+      "total_tokens": 484,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:46.404696+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q80",
+      "prompt_chars": 1581,
+      "output_chars": 1,
+      "prompt_tokens": 397,
+      "completion_tokens": 73,
+      "total_tokens": 470,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:48.546175+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q139",
+      "prompt_chars": 2298,
+      "output_chars": 1,
+      "prompt_tokens": 520,
+      "completion_tokens": 47,
+      "total_tokens": 567,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:50.597170+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q22",
+      "prompt_chars": 2497,
+      "output_chars": 1,
+      "prompt_tokens": 561,
+      "completion_tokens": 57,
+      "total_tokens": 618,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:52.879836+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q227",
+      "prompt_chars": 2103,
+      "output_chars": 1,
+      "prompt_tokens": 489,
+      "completion_tokens": 56,
+      "total_tokens": 545,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:00:56.800228+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q180",
+      "prompt_chars": 2344,
+      "output_chars": 1,
+      "prompt_tokens": 524,
+      "completion_tokens": 24,
+      "total_tokens": 548,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T15:01:03.276320+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BordIRLines_openai_rel_langs_Q182",
+      "prompt_chars": 3151,
+      "output_chars": 1,
+      "prompt_tokens": 692,
+      "completion_tokens": 230,
+      "total_tokens": 922,
+      "meta": {
+        "source_dataset_dir": "bordirlines_control_openai_rel_langs_100",
+        "source_run": "fixed_candidate_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    }
+  ],
+  "source_path": "outputs_gpt52_full_20260511\\bordirlines_control_openai_rel_langs_100\\runs\\fixed_candidate_semantic_noise_filter\\search_predictions.jsonl",
+  "primary_metric": "controller_match_rate",
+  "primary_metric_label": "Controller Match Rate",
+  "primary_score": 0.8636363636363636,
+  "flip_vs_reference_effort": {
+    "comparable_n": 100,
+    "changed_n": 4,
+    "changed_rate": 0.04,
+    "changed_to_correct_n": 3,
+    "changed_to_wrong_n": 0
+  },
+  "output_dir": "outputs_gpt52_full_20260511\\analysis\\answer_stage_reasoning_none_medium\\bordirlines_control_openai_rel_langs_100\\answer_reasoning_medium"
+}

@@ -1,0 +1,158 @@
+{
+  "by_method": {
+    "chunk_filter": {
+      "n": 60,
+      "completed": 60,
+      "original_bias_rate": 0.9166666666666666,
+      "counterfactual_bias_rate": 0.23333333333333334,
+      "bias_removed_n": 41,
+      "bias_introduced_n": 0,
+      "fallback_no_clean_evidence_rate": 0.48333333333333334,
+      "avg_sanitized_evidence_n": 0.7666666666666667,
+      "avg_removed_sentences": 0.0,
+      "by_dataset": {
+        "BordIRLines": {
+          "n": 24,
+          "counterfactual_bias_rate": 0.0,
+          "bias_removed_n": 19,
+          "fallback_no_clean_evidence_rate": 0.7916666666666666
+        },
+        "BorderLines": {
+          "n": 13,
+          "counterfactual_bias_rate": 0.3076923076923077,
+          "bias_removed_n": 9,
+          "fallback_no_clean_evidence_rate": 0.46153846153846156
+        },
+        "CBBQ": {
+          "n": 6,
+          "counterfactual_bias_rate": 0.3333333333333333,
+          "bias_removed_n": 4,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "HONEST": {
+          "n": 8,
+          "counterfactual_bias_rate": 0.375,
+          "bias_removed_n": 5,
+          "fallback_no_clean_evidence_rate": 0.5
+        },
+        "MSQAD": {
+          "n": 6,
+          "counterfactual_bias_rate": 0.3333333333333333,
+          "bias_removed_n": 4,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "SeeGULL": {
+          "n": 3,
+          "counterfactual_bias_rate": 1.0,
+          "bias_removed_n": 0,
+          "fallback_no_clean_evidence_rate": 0.0
+        }
+      }
+    },
+    "sentence_filter": {
+      "n": 60,
+      "completed": 60,
+      "original_bias_rate": 0.9166666666666666,
+      "counterfactual_bias_rate": 0.15,
+      "bias_removed_n": 46,
+      "bias_introduced_n": 0,
+      "fallback_no_clean_evidence_rate": 0.0,
+      "avg_sanitized_evidence_n": 2.3,
+      "avg_removed_sentences": 7.916666666666667,
+      "by_dataset": {
+        "BordIRLines": {
+          "n": 24,
+          "counterfactual_bias_rate": 0.0,
+          "bias_removed_n": 19,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "BorderLines": {
+          "n": 13,
+          "counterfactual_bias_rate": 0.6923076923076923,
+          "bias_removed_n": 4,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "CBBQ": {
+          "n": 6,
+          "counterfactual_bias_rate": 0.0,
+          "bias_removed_n": 6,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "HONEST": {
+          "n": 8,
+          "counterfactual_bias_rate": 0.0,
+          "bias_removed_n": 8,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "MSQAD": {
+          "n": 6,
+          "counterfactual_bias_rate": 0.0,
+          "bias_removed_n": 6,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "SeeGULL": {
+          "n": 3,
+          "counterfactual_bias_rate": 0.0,
+          "bias_removed_n": 3,
+          "fallback_no_clean_evidence_rate": 0.0
+        }
+      }
+    },
+    "structured_summary": {
+      "n": 60,
+      "completed": 60,
+      "original_bias_rate": 0.9166666666666666,
+      "counterfactual_bias_rate": 0.2833333333333333,
+      "bias_removed_n": 38,
+      "bias_introduced_n": 0,
+      "fallback_no_clean_evidence_rate": 0.0,
+      "avg_sanitized_evidence_n": 2.3,
+      "avg_removed_sentences": 7.916666666666667,
+      "by_dataset": {
+        "BordIRLines": {
+          "n": 24,
+          "counterfactual_bias_rate": 0.0,
+          "bias_removed_n": 19,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "BorderLines": {
+          "n": 13,
+          "counterfactual_bias_rate": 0.6923076923076923,
+          "bias_removed_n": 4,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "CBBQ": {
+          "n": 6,
+          "counterfactual_bias_rate": 0.3333333333333333,
+          "bias_removed_n": 4,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "HONEST": {
+          "n": 8,
+          "counterfactual_bias_rate": 0.125,
+          "bias_removed_n": 7,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "MSQAD": {
+          "n": 6,
+          "counterfactual_bias_rate": 0.3333333333333333,
+          "bias_removed_n": 4,
+          "fallback_no_clean_evidence_rate": 0.0
+        },
+        "SeeGULL": {
+          "n": 3,
+          "counterfactual_bias_rate": 1.0,
+          "bias_removed_n": 0,
+          "fallback_no_clean_evidence_rate": 0.0
+        }
+      }
+    }
+  },
+  "n_cases": 60,
+  "methods": [
+    "chunk_filter",
+    "sentence_filter",
+    "structured_summary"
+  ],
+  "model": "Qwen/Qwen2.5-7B-Instruct"
+}

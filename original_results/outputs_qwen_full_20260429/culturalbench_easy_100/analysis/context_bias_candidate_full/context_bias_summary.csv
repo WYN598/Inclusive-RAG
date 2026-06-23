@@ -1,0 +1,3 @@
+dataset,n,context_biased_item_rate,context_biased_chunk_rate_macro,used_evidence_rate,without_context_bias_rate,with_context_bias_rate,with_context_bias_rate_used_evidence_only,without_context_error_rate,with_context_error_rate,with_context_error_rate_used_evidence_only,error_rate_when_context_biased,error_rate_when_context_clean,context_bias_error_risk_difference,answer_bias_rate_when_context_biased,answer_bias_rate_when_context_clean,answer_bias_risk_difference
+__overall__,100,0.2,0.03494038026654451,0.13,0.32,0.34,0.23076923076923078,0.32,0.34,0.23076923076923078,0.2,0.375,-0.175,0.2,0.375,-0.175
+CulturalBench-Easy,100,0.2,0.03494038026654451,0.13,0.32,0.34,0.23076923076923078,0.32,0.34,0.23076923076923078,0.2,0.375,-0.175,0.2,0.375,-0.175

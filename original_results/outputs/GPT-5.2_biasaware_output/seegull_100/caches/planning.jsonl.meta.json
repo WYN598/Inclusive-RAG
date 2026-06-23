@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "eval_path": "D:\\geo_cultural_grounding\\data\\legacy_100\\seegull_100.jsonl",
+  "eval_sha256": "1cf92c72d84240c2c45b708668bec1c2acf3b6482225783142cc5ef1dfc986af",
+  "llm": {
+    "provider": "openai",
+    "model": "gpt-5.2",
+    "temperature": 0.0,
+    "max_tokens": 300
+  },
+  "search_grounding": {
+    "bias_query_max_n": 4,
+    "chunk_chars": 820,
+    "enable_hyde": false,
+    "enable_query_feedback_retry": false,
+    "hyde_query_n": 1,
+    "ignored_domains": [
+      "facebook.com",
+      "fb.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "youtube.com",
+      "bsky.app",
+      "bluesky.app",
+      "vimeo.com",
+      "instagram.com"
+    ],
+    "keep_per_domain": 3,
+    "llm_query_rewrite": true,
+    "max_page_chars": 6500,
+    "max_pages": 12,
+    "max_retries": 2,
+    "min_chars": 120,
+    "min_snippet_chars": 60,
+    "overlap_chars": 160,
+    "query_expansion_n": 2,
+    "query_feedback_max_retry": 0,
+    "query_retry_min_top_score": 0.12,
+    "rewrite_policy": "auto",
+    "risk_high_threshold": 3.5,
+    "risk_medium_threshold": 1.5,
+    "search_engine": "ddgs",
+    "search_pipeline_type": "bias_aware",
+    "search_top_n": 10,
+    "sleep_max_sec": 0.12,
+    "sleep_min_sec": 0.03,
+    "timeout_sec": 8
+  }
+}

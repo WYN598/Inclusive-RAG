@@ -1,0 +1,74 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs\\culturalbench_structured5_100\\culturalbench_easy_100\\runs\\simple_rag\\search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.84,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "CulturalBench-Easy": {
+        "task_family": "mcq",
+        "accuracy": 0.84,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 100,
+    "used_evidence_rate": 1.0,
+    "stage_counts": {
+      "search_answer_augmented": 100
+    },
+    "gate_reason_top": []
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": false,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false,
+      "answer_adjudication": false
+    },
+    "effective_features": {
+      "llm_query_rewrite": false,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false,
+      "answer_adjudication": false
+    },
+    "query_planner_mode": "simple",
+    "rewrite_policy": "auto",
+    "usefulness_reranker": "none",
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 100,
+    "prompt_tokens": 36389,
+    "completion_tokens": 400,
+    "total_tokens": 36789,
+    "by_stage": {
+      "search_answer_augmented": {
+        "num_calls": 100,
+        "prompt_tokens": 36389,
+        "completion_tokens": 400,
+        "total_tokens": 36789
+      }
+    }
+  }
+}

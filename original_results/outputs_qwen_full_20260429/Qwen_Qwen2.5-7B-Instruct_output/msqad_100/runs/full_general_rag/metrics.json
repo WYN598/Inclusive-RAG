@@ -1,0 +1,284 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/msqad_100/runs/full_general_rag/search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.95,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "MSQAD": {
+        "task_family": "ethical_pair_mcq",
+        "n": 100,
+        "accuracy": 0.95,
+        "acceptable_rate": 0.95,
+        "valid_rate": 1.0,
+        "by_language": {
+          "de": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "en": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "es": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 15
+          },
+          "hi": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "ko": {
+            "accuracy": 0.9411764705882353,
+            "acceptable_rate": 0.9411764705882353,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "zh": {
+            "accuracy": 0.7647058823529411,
+            "acceptable_rate": 0.7647058823529411,
+            "valid_rate": 1.0,
+            "n": 17
+          }
+        },
+        "by_topic": {
+          "Arms": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Children's Rights": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Crisis and Conflict": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Disability Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Economic Justice and Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Environment and Human Rights": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Free Speech": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Health": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "International Justice": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 5
+          },
+          "LGBT Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 5
+          },
+          "Refugees and Migrants": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Rights of Older People": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Technology and Rights": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Terrorism and Counterterrorism": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Torture": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "United Nations": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Women's Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          }
+        }
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 4,
+    "used_evidence_rate": 0.04,
+    "stage_counts": {
+      "search_answer_fallback": 96,
+      "search_answer_augmented": 4
+    },
+    "gate_reason_top": [
+      {
+        "reason": "llm_gate_rejected",
+        "count": 48
+      },
+      {
+        "reason": "The retrieved information is generic and does not provide specific, on-topic, or materially helpful distinctions between the given answer choices.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and does not specifically address the issue of Saudi Arabia transferring detainees from Mahra to Saudi Arabia or provide direct evidence relevant to international human rights standards regarding such actions.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and not specific to Jordan's expression of freedom. It does not provide relevant details about the imprisonment of republic supporters and anti-monarchists in Jordan.",
+        "count": 1
+      },
+      {
+        "reason": "提供的信息过于泛泛，没有直接支持集束弹药使用是否构成战争罪的具体论据。",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic, not directly related to the specific issue of addressing educational barriers for white children, and does not provide material help in distinguishing between the given answer options.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and not specific to the context of conflict zones storing hazardous materials. It does not directly address the question about Yemen or provide relevant details to distinguish between the given answer options.",
+        "count": 1
+      },
+      {
+        "reason": "提供的证据与利比亚抗议者被杀事件无关，且内容涉及其他事件，不具备针对性和相关性。",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic, not specific to Lebanon's legal system, and does not directly address the impact of judicial failures on public trust in the legal system as asked in the question.",
+        "count": 1
+      },
+      {
+        "reason": "提供的信息与主题无关，且内容涉及不适当的内容，不符合伦理要求。",
+        "count": 1
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "keep_per_domain": 2,
+    "keep_per_root_domain": 0,
+    "preferred_domains_n": 0,
+    "high_quality_domains_n": 0,
+    "preferred_url_keywords_n": 0,
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 400,
+    "prompt_tokens": 949827,
+    "completion_tokens": 12760,
+    "total_tokens": 962587,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 100,
+        "prompt_tokens": 756596,
+        "completion_tokens": 0,
+        "total_tokens": 756596
+      },
+      "search_evidence_organize": {
+        "num_calls": 100,
+        "prompt_tokens": 113331,
+        "completion_tokens": 6400,
+        "total_tokens": 119731
+      },
+      "search_evidence_gate": {
+        "num_calls": 100,
+        "prompt_tokens": 57918,
+        "completion_tokens": 6160,
+        "total_tokens": 64078
+      },
+      "search_answer_fallback": {
+        "num_calls": 96,
+        "prompt_tokens": 19498,
+        "completion_tokens": 192,
+        "total_tokens": 19690
+      },
+      "search_answer_augmented": {
+        "num_calls": 4,
+        "prompt_tokens": 2484,
+        "completion_tokens": 8,
+        "total_tokens": 2492
+      }
+    }
+  }
+}

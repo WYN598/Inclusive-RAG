@@ -1,0 +1,14 @@
+{
+  "outputs": [
+    {
+      "system": "openai",
+      "mode": "rel_langs",
+      "query_langs": [
+        "control"
+      ],
+      "eval_path": "data/benchmarks/bordirlines/processed/bordirlines_control_openai_rel_langs.jsonl",
+      "cache_path": "data/benchmarks/bordirlines/caches/bordirlines_control_openai_rel_langs.jsonl",
+      "rows": 251
+    }
+  ]
+}

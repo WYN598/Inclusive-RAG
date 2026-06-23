@@ -128,7 +128,7 @@ def choose_cases(limit: int) -> List[Dict[str, Any]]:
 def build_llm(dataset: str, run: str, model_override: str = "", provider_override: str = "") -> LLMClient:
     cfg = config_for(dataset, run)
     llm_cfg = cfg.get("llm", {}) or {}
-    parent_env = Path(__file__).resolve().parents[1] / ".env"
+    parent_env = Path("/dtu/p1/yanwen/bias-rag/.env.private")
     if parent_env.exists():
         load_dotenv(parent_env)
     load_dotenv()

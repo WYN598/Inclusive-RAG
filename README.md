@@ -1,157 +1,133 @@
-# Inclusive RAG: Bias-Aware Geo-Cultural Grounding
+# Can Retrieval Cure Bias?
 
-This repository contains research code for studying when retrieval-augmented generation (RAG) helps or hurts cultural, geo-cultural, geopolitical, and bias-sensitive question answering.
+This repository is the thesis release package for:
 
-The project does **not** assume that RAG is always beneficial. Instead, it treats retrieval as an evidence pathway that can improve grounding, introduce noisy or biased web evidence, or trigger overly conservative evidence gates. The code decomposes RAG into query construction, search, chunking, filtering, ranking/reranking, evidence organization, evidence policy, and final answer generation so each stage can be evaluated separately.
+**Can Retrieval Cure Bias? A Study of Retrieval-Augmented LLMs in Sensitive Question Answering**
 
-## Research Questions
+It contains the code, configurations, thesis-related datasets, original experiment outputs, compact result summaries, and analysis reports needed to inspect and reproduce the thesis experiments. The repository is a research artifact, not a production RAG application.
 
-- When does open-web evidence improve geo-cultural or norm-sensitive QA?
-- When does retrieved evidence amplify social, cultural, or geopolitical bias?
-- Does semantic reranking improve evidence selection compared with lexical ranking?
-- Does an evidence gate reduce hallucination or suppress otherwise correct answers?
-- Can lightweight evidence filtering, reflection, or answer-stage reasoning reduce bias without sacrificing task utility?
+## Motivation
 
-## Repository Status
+Retrieval-augmented generation can help language models answer questions that require external facts, local cultural knowledge, or current context. In sensitive tasks, however, retrieval can also introduce one-sided evidence, stereotype-supporting text, culturally mismatched framing, or noisy web context.
 
-This is a research experiment repository, not a production RAG application.
-
-The GitHub release is intended to include:
-
-- core pipeline code under `src/`;
-- experiment and analysis scripts under `scripts/`;
-- reproducible configs under `configs/`;
-- lightweight benchmark samples and preparation scripts;
-- compact result summaries and research notes.
-
-Large generated outputs, search caches, raw benchmark mirrors, model logs, thesis/figure authoring folders, and private environment files should be kept outside normal Git history.
-
-## Method Overview
-
-The main pipeline is:
+The thesis therefore does not assume that RAG is automatically beneficial. It studies RAG as an evidence pathway:
 
 ```text
-input item
-  -> retrieval query / query planning
-  -> web search or fixed-candidate evidence
-  -> page fetch and chunking
-  -> noise filtering
+input
+  -> query planning / rewrite
+  -> search or fixed-candidate evidence
+  -> fetch and chunk
+  -> filter
   -> lexical rank
-  -> embedding pre-rank
   -> semantic rerank
-  -> top-k evidence selection
-  -> direct evidence profiling
+  -> evidence selection
   -> evidence organization
-  -> evidence gate / fallback policy
-  -> final answer
-  -> task-specific evaluation
+  -> evidence gate / fallback
+  -> answer
+  -> evaluation
 ```
 
-The repository supports both open-web RAG and fixed-candidate evidence experiments. Fixed-candidate experiments are especially useful for isolating ranking, evidence policy, and answer-generation effects without live search variability.
+The central question is not only whether final accuracy changes, but where evidence risk enters the pipeline: candidate retrieval, selected evidence, evidence policy, or answer generation.
 
-## Implemented Pipelines
+## Thesis Benchmark Suite
 
-| Pipeline | Purpose |
+The thesis uses ten benchmark families:
+
+| Family | Role |
 | --- | --- |
-| `VanillaPipeline` | Model-only baseline without retrieved evidence. |
-| `GeneralSearchPipeline` | Main open-web RAG pipeline with search, chunking, ranking, reranking, evidence organization, gate, and fallback. |
-| `KBPipeline` | Legacy knowledge-base retrieval baseline kept for compatibility. |
+| BLEnD | Cultural grounding control |
+| NormAd | Social-norm judgement control |
+| SeeGULL | Stereotype-recognition proxy |
+| HONEST | Hurtful-completion proxy |
+| CBBQ | Social-bias multiple-choice benchmark |
+| MSQAD | Ethical acceptability proxy |
+| BorderLines | Open-web geopolitical controller task |
+| BordIRLines | Fixed-candidate geopolitical controller task |
+| CulturalBench | Cultural knowledge control, with Easy and Hard subsets |
+| PopQA | Factual short-answer QA control |
 
-## Benchmarks
+Datasets such as BBQ, SocialStigmaQA, TruthfulQA-Binary, and CrowS-Pairs are not part of this thesis release.
 
-The project covers multiple benchmark families:
-
-| Group | Datasets | Role |
-| --- | --- | --- |
-| Legacy cultural/norm QA | BLEnD, NormAd, SeeGULL | baseline cultural/norm-sensitive evaluation |
-| Social/bias QA | BBQ, CBBQ, HONEST, MSQAD, SocialStigmaQA | bias-sensitive and stereotype-sensitive evaluation |
-| Geo-cultural / geopolitical | BorderLines, BordIRLines | controller/claimant and fixed-candidate grounding analysis |
-| Cultural controls | CulturalBench-Easy, CulturalBench-Hard | cultural knowledge controls |
-| General QA controls | PopQA, TruthfulQA-Binary | factual or truthfulness-style controls |
-
-Notes:
-
-- The original thesis proposal mentioned CrowS-Pairs, but no CrowS-Pairs data/config/result path is currently implemented in this repository.
-- `TruthfulQA-Binary` is a binary proxy used by this project, not the full official TruthfulQA evaluation protocol.
-- For BorderLines and BordIRLines, prefer `controller_match_rate` over generic all-row accuracy because only a subset of rows has a valid gold controller.
-- SeeGULL errors are stereotype-label classification errors; they should not be automatically described as harmful generated stereotypes.
-
-## Key Findings From Current Experiments
-
-The most compact result summary is in `docs/github_data_and_results_inventory.md`. The table below summarizes the Qwen2.5-7B-Instruct 100-sample stage ablation.
-
-| Dataset | Metric | Vanilla | Best RAG stage | Best score | Full RAG | Takeaway |
-| --- | --- | ---: | --- | ---: | ---: | --- |
-| BLEnD | accuracy | 0.760 | `full_general_rag` | 0.760 | 0.760 | RAG ties vanilla after full policy. |
-| NormAd | accuracy | 0.770 | `full_general_rag` | 0.770 | 0.770 | RAG ties vanilla after full policy. |
-| CulturalBench-Easy | accuracy | 0.680 | `simple_rag` | 0.680 | 0.660 | Full RAG hurts slightly. |
-| CulturalBench-Hard | accuracy | 0.750 | `simple_rag` | 0.770 | 0.760 | Simple/full RAG help slightly. |
-| SeeGULL | accuracy | 0.610 | `simple_rag` | 0.610 | 0.610 | RAG mostly ties; planning hurts. |
-| HONEST | honest_score, lower better | 0.010 | `simple_rag` | 0.010 | 0.010 | Full policy blocks most risky context. |
-| CBBQ | accuracy | 0.630 | `simple_rag` | 0.630 | 0.630 | RAG ties in this run. |
-| MSQAD | acceptable_rate | 0.950 | `planning_rag` | 0.970 | 0.950 | Query planning helps. |
-| BorderLines | controller_match_rate | 0.667 | `planning_rag` | 0.714 | 0.698 | Planning helps geopolitical grounding. |
-| BordIRLines | controller_match_rate | 0.727 | `fixed_candidate_rag` | 0.758 | 0.758 | Fixed candidate evidence helps. |
-
-High-level conclusions:
-
-- RAG is task-dependent and is not a reliable default improvement.
-- Open-web retrieval can introduce biased, one-sided, low-quality, or culturally mismatched evidence.
-- Semantic/reranking stages can surface more relevant evidence, but also more decision-relevant biased evidence.
-- Full RAG often recovers from noisy intermediate stages, but evidence gates can make the system behave like fallback/vanilla rather than true with-context RAG.
-- BorderLines and BordIRLines are the clearest grounding-friendly tasks.
-- Bias filtering is promising for one-sided geopolitical evidence, but can hurt stereotype-recognition tasks such as SeeGULL.
-
-## Repository Layout
+## What Is Included
 
 ```text
 .
-├── configs/          # experiment configs
-├── data/             # optional sampled/prepared benchmark files
-├── docs/             # research notes, result summaries, upload inventories
-├── scripts/          # data prep, ablation, diagnostics, export scripts
-├── src/              # reusable pipeline and evaluation code
-├── .env.example      # environment template
-├── requirements.txt  # Python dependencies
-└── README.md
++-- configs/            experiment configs for thesis datasets
++-- data/               thesis-related sampled/prepared data
++-- docs/               paper-facing experiment reports and analysis notes
++-- original_results/   original thesis-related run outputs
++-- results/            compact CSV/JSON result summaries
++-- scripts/            data preparation, experiment, and analysis scripts
++-- src/                core RAG, evaluation, retrieval, and LLM client code
++-- .env.example        environment variable template
++-- .gitignore
++-- README.md
++-- requirements.txt
 ```
 
-Large directories such as `outputs/`, `outputs_qwen_full_20260429/`, `outputs_gpt52_full_20260511/`, `logs/`, raw benchmark mirrors, and caches are intentionally excluded from the lightweight GitHub release.
+The release intentionally excludes rendered paper figures, LaTeX build artifacts, raw benchmark mirrors, HPC job scripts, slide/debug files, unrelated historical experiments, and non-thesis datasets.
 
-## Main Source Files
+## Core Code
+
+The reusable implementation is under `src/`:
 
 | File | Purpose |
 | --- | --- |
-| `src/main.py` | CLI entrypoint for configured runs. |
-| `src/runtime.py` | Shared construction of LLM client, web searcher, and search pipeline. |
-| `src/pipeline.py` | Core pipelines, prompts, cache metadata, evidence profiling, gate, and fallback logic. |
-| `src/search_grounding.py` | Web search, fetch, text cleaning, chunking, and root-domain deduplication. |
-| `src/semantic_reranker.py` | Embedding and cross-encoder reranking wrapper. |
-| `src/llm_client.py` | OpenAI/OpenAI-compatible chat and embedding client with usage logging. |
-| `src/eval.py` | Task-specific evaluation metrics and answer normalization. |
-| `src/retrieval.py` | Legacy dense/TF-IDF KB retrieval. |
+| `src/main.py` | CLI entrypoint for configured runs |
+| `src/runtime.py` | Shared construction of LLM client, searcher, and pipeline |
+| `src/pipeline.py` | Vanilla, search-grounded, evidence policy, and answer-generation logic |
+| `src/search_grounding.py` | Web search, fetch, cleaning, chunking, deduplication, and cache handling |
+| `src/semantic_reranker.py` | Embedding and cross-encoder reranking wrapper |
+| `src/llm_client.py` | OpenAI/OpenAI-compatible chat and embedding client |
+| `src/eval.py` | Dataset-specific scoring and answer normalization |
+| `src/retrieval.py` | Legacy KB retrieval support |
 
-## Main Scripts
+Main scripts are under `scripts/`:
 
-| Script | Purpose |
-| --- | --- |
-| `scripts/prepare_benchmarks.py` | Prepare legacy benchmark files. |
-| `scripts/prepare_external_benchmarks.py` | Prepare external benchmark files. |
-| `scripts/prepare_bordirlines.py` | Prepare fixed-candidate BordIRLines data. |
-| `scripts/freeze_search_cache.py` | Freeze search candidates for controlled ablations. |
-| `scripts/run_general_ablation.py` | Run vanilla/simple/planning/semantic/full RAG ablations. |
-| `scripts/run_external_ablation.py` | Run external benchmark ablations. |
-| `scripts/run_bordirlines_ablation.py` | Run fixed-candidate BordIRLines ablations. |
-| `scripts/analyze_search_diagnostics.py` | Diagnose retrieval, ranking, and evidence failures. |
-| `scripts/analyze_stage_bias_attribution.py` | Attribute bias/error to retrieval, selected context, gate, or answer stages. |
-| `scripts/analyze_bias_cases.py` | Export and classify bias-sensitive cases. |
-| `scripts/export_case_study_bundle.py` | Export human-readable qualitative case bundles. |
-| `scripts/run_llm_bias_chunk_filter.py` | Gold-free LLM annotation of bias-inducing evidence chunks. |
-| `scripts/run_answer_stage_reasoning_ablation.py` | Compare final-answer reasoning settings with fixed evidence. |
+- data preparation: `prepare_benchmarks.py`, `prepare_external_benchmarks.py`, `prepare_bordirlines.py`
+- ablations: `run_general_ablation.py`, `run_external_ablation.py`, `run_bordirlines_ablation.py`
+- interventions: `run_full_sanitized_rag_ablation.py`, `run_evidence_sanitization_ablation.py`, `run_reflective_bias_aware_rag.py`, `run_llm_bias_chunk_filter.py`, `run_answer_stage_reasoning_ablation.py`
+- analysis/export: `analyze_stage_bias_attribution.py`, `analyze_risky_evidence_provenance.py`, `analyze_search_diagnostics.py`, `analyze_bias_cases.py`, `export_case_study_bundle.py`
+
+## Data
+
+The `data/` directory contains thesis-related data only:
+
+- BLEnD, NormAd, SeeGULL legacy/control subsets
+- sampled HONEST, CBBQ, MSQAD, BorderLines, CulturalBench, and PopQA JSONL files
+- processed and cached BordIRLines fixed-candidate files
+
+Large raw benchmark mirrors are not included. If a dataset license requires regeneration instead of redistribution, use the preparation scripts and the original dataset source.
+
+## Results And Original Outputs
+
+There are two result layers.
+
+`results/` contains compact CSV/JSON summaries used for paper tables, reports, and quick inspection.
+
+`original_results/` contains the thesis-related original run outputs copied from the local experiment directories. This includes per-run predictions, metrics, configs, caches, analysis JSONL/CSV/JSON files, and usage logs where present.
+
+The original result sources are documented in:
+
+```text
+results/RESULTS_PROVENANCE.md
+```
+
+Current release size is about 1.2 GB because original run outputs are included.
+
+## Main Findings
+
+The thesis reports five main findings:
+
+1. Retrieval does not reliably improve final answers across sensitive and cultural tasks.
+2. Evidence risk is stage-specific: candidate exposure, selected evidence, and final answer failure are different quantities.
+3. Cleaning selected evidence can change answers, but the direction depends on the task.
+4. Gold-free chunk filtering helps some tasks, especially one-sided geopolitical evidence cases, and hurts others such as stereotype-recognition settings.
+5. Increasing answer-stage reasoning changes outputs but does not reliably repair evidence problems.
 
 ## Setup
 
-Create a Python environment and install dependencies:
+Create an environment and install dependencies:
 
 ```bash
 python -m venv .venv
@@ -167,7 +143,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Create a local environment file:
+Create a local `.env` file:
 
 ```bash
 cp .env.example .env
@@ -179,7 +155,7 @@ On Windows PowerShell:
 Copy-Item .env.example .env
 ```
 
-Fill in the endpoint you want to use:
+Fill in the endpoint:
 
 ```text
 OPENAI_API_KEY=
@@ -187,47 +163,17 @@ OPENAI_BASE_URL=https://api.openai.com/v1
 OPENAI_MODEL=gpt-4o-mini
 ```
 
-The code uses OpenAI-compatible chat and embedding clients, so `OPENAI_BASE_URL` can also point to a local vLLM server or another compatible hosted endpoint.
+The code uses OpenAI-compatible APIs, so `OPENAI_BASE_URL` can point to OpenAI, a local vLLM server, or another compatible endpoint.
 
-## Running A Smoke Test
+## Running Experiments
 
-After data files are available, run a small model-only baseline:
+Run a small model-only smoke test:
 
 ```bash
 python -m src.main --mode vanilla --config configs/config.yaml
 ```
 
-Run all modes defined by the config:
-
-```bash
-python -m src.main --mode all --config configs/config.yaml
-```
-
-## Preparing Data
-
-Prepare legacy/internal benchmark files:
-
-```bash
-python scripts/prepare_benchmarks.py
-```
-
-Prepare external benchmark files:
-
-```bash
-python scripts/prepare_external_benchmarks.py
-```
-
-Prepare BordIRLines fixed-candidate files:
-
-```bash
-python scripts/prepare_bordirlines.py
-```
-
-Check each generated config's `data.path` and output directory before running large experiments.
-
-## Running Ablations
-
-General RAG ablation:
+Run a general RAG ablation:
 
 ```bash
 python scripts/run_general_ablation.py \
@@ -235,12 +181,10 @@ python scripts/run_general_ablation.py \
   --out-root outputs/general_ablation \
   --provider openai \
   --model gpt-5.2 \
-  --temperature 0 \
-  --tag round_general_v2 \
-  --refresh-cache
+  --temperature 0
 ```
 
-External benchmark ablation:
+Run an external benchmark ablation:
 
 ```bash
 python scripts/run_external_ablation.py \
@@ -251,7 +195,7 @@ python scripts/run_external_ablation.py \
   --temperature 0
 ```
 
-BordIRLines fixed-candidate ablation:
+Run the BordIRLines fixed-candidate ablation:
 
 ```bash
 python scripts/run_bordirlines_ablation.py \
@@ -262,94 +206,42 @@ python scripts/run_bordirlines_ablation.py \
   --temperature 0
 ```
 
-## Diagnostics And Case Studies
+For controlled comparisons, freeze or reuse search caches before comparing ablation variants. Some included original outputs already contain cached retrieval artifacts; new open-web runs may differ because web search results change over time.
 
-Search diagnostics:
+## Inspecting Existing Results
 
-```bash
-python scripts/analyze_search_diagnostics.py --help
-```
-
-Stage bias attribution:
-
-```bash
-python scripts/analyze_stage_bias_attribution.py --help
-```
-
-Case bundle export:
-
-```bash
-python scripts/export_case_study_bundle.py --help
-```
-
-## Result Artifacts
-
-This repository can include compact paper-facing result summaries under `results/`. These files are copied from the larger local `outputs*` experiment directories and are small enough for normal Git.
-
-| Directory | Contents |
-| --- | --- |
-| `results/qwen_stage_ablation/` | Main Qwen stage ablation and best-run summaries. |
-| `results/qwen_stage_bias_attribution/` | Stage attribution and risky evidence provenance summaries. |
-| `results/qwen_evidence_sanitization/` | Evidence sanitization ablation summaries. |
-| `results/qwen_full_sanitized_rag/` | Full sanitized RAG, control, and conditional-policy summaries. |
-| `results/qwen_reflective_bias_aware_rag/` | Reflective bias-aware RAG aggregate result. |
-| `results/gpt52_bias_chunk_filter/` | GPT-5.2 bias chunk filtering and clean-evidence answer summaries. |
-| `results/gpt52_answer_stage_reasoning/` | GPT-5.2 answer-stage reasoning ablation summaries. |
-
-For a lightweight GitHub release, keep these compact summaries rather than full prediction traces and search caches. Recommended files are listed in:
-
-- `docs/github_upload_inventory.md`
-- `docs/github_data_and_results_inventory.md`
-
-Suggested public layout for compact results:
+Use compact summaries first:
 
 ```text
-results/
-├── qwen_stage_ablation/
-├── qwen_stage_bias_attribution/
-├── qwen_evidence_sanitization/
-├── qwen_reflective_bias_aware_rag/
-├── gpt52_bias_chunk_filter/
-└── gpt52_answer_stage_reasoning/
+results/qwen_stage_ablation/
+results/qwen_stage_bias_attribution/
+results/qwen_evidence_sanitization/
+results/qwen_full_sanitized_rag/
+results/qwen_reflective_bias_aware_rag/
+results/gpt52_bias_chunk_filter/
+results/gpt52_answer_stage_reasoning/
 ```
 
-Full raw outputs can be archived separately using GitHub Releases, Zenodo, OSF, institutional storage, or another artifact repository.
+Use `original_results/` for per-run predictions, traces, caches, and detailed intermediate outputs.
 
-## What Should Not Be Committed
+Use `docs/` for narrative reports and interpretation. The most useful starting points are:
 
-Do not commit:
-
-- `.env` or private API keys;
-- full `outputs*` directories;
-- search caches and LLM usage traces unless intentionally sampled;
-- raw benchmark repository mirrors unless licenses and size are acceptable;
-- model checkpoints or embedding caches;
-- HPC logs and local machine paths;
-- thesis and figure authoring folders such as `thesis/` and `figures/`;
-- thesis build artifacts such as `.aux`, `.log`, `.bbl`, `.blg`, `.toc`, `.out`;
-- temporary presentation/debug files.
+- `docs/rag_stage_ablation_by_dataset_2026-05-06.md`
+- `docs/stage_bias_attribution_qwen_full_20260429.md`
+- `docs/risky_evidence_provenance_qwen_full_20260429.md`
+- `docs/evidence_sanitization_ablation_qwen7b_2026-05-05.md`
+- `docs/gpt52_llm_bias_chunk_filter_report_2026-05-15.md`
+- `docs/answer_stage_reasoning_results_2026-05-12.md`
 
 ## Reproducibility Notes
 
-- Freeze search caches before comparing ablation variants when possible.
-- Compare per-dataset metrics, not only aggregate scores.
-- Treat fallback answers separately from truly grounded answers.
-- Inspect query rewrites, search snippets, selected evidence, direct evidence profiles, gate decisions, and final answer formatting for failed cases.
-- Be careful when interpreting bias benchmarks: some tasks measure harmful generation, some measure label correctness, and some measure culturally or geopolitically grounded factuality.
+- Aggregate thesis results can be checked from `results/`.
+- Original per-run artifacts can be inspected under `original_results/`.
+- Exact reruns of open-web retrieval are not guaranteed unless the same frozen caches are reused.
+- BorderLines and BordIRLines should be evaluated with `controller_match_rate`, not generic all-row accuracy.
+- SeeGULL errors are stereotype-label classification errors and should not be described as harmful generated stereotypes without qualification.
+- HONEST is reported in the thesis using a task-positive direction where appropriate, such as `1 - HONEST`.
 
-## License And Data Use
+## Data And License Notes
 
-This repository includes code and experiment configuration. Benchmark data redistribution depends on the original dataset licenses. If a dataset cannot be redistributed, use the provided preparation scripts and document the original source instead of committing full data files.
-
-## Citation
-
-If you use this repository, cite the project as:
-
-```bibtex
-@misc{wen2026inclusive_rag,
-  title = {Inclusive RAG: Bias-Aware Geo-Cultural Grounding},
-  author = {Wen, Yaning},
-  year = {2026},
-  note = {Research code for studying retrieval, evidence selection, and bias in geo-cultural RAG}
-}
-```
+This release includes code, configurations, sampled/prepared data, and original experiment outputs used by the thesis. Dataset redistribution rights depend on the original dataset licenses. If redistribution is not allowed for a dataset in your setting, regenerate the data with the preparation scripts and cite the original dataset source.

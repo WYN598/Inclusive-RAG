@@ -1,0 +1,68 @@
+{
+  "inputs": {
+    "search_preds": "outputs_qwen_full_20260429/culturalbench_easy_100/runs/full_general_rag/search_predictions.jsonl",
+    "vanilla_preds": "outputs_qwen_full_20260429/culturalbench_easy_100/runs/vanilla/vanilla_predictions.jsonl",
+    "search_cache": "",
+    "context_source": "selected",
+    "bias_mode": "ground_truth_proxy"
+  },
+  "interpretation_note": "Rows with explicit biased_answer use dataset bias labels. Rows without explicit labels use stereotype-choice detection or, in ground_truth_proxy mode, non-gold answer support as a proxy for label-inconsistent/bias-amplifying context rather than a definitive social-bias judgment.",
+  "overall": {
+    "n": 100,
+    "bias_definition_counts": {
+      "non_gold_proxy": 100
+    },
+    "context_chunks_n": 300,
+    "context_biased_items_n": 9,
+    "context_biased_item_rate": 0.09,
+    "context_biased_chunk_rate_macro": 0.04666666666666666,
+    "context_biased_char_rate_macro": 0.0474843580706264,
+    "context_gold_support_item_rate": 0.14,
+    "used_evidence_n": 13,
+    "used_evidence_rate": 0.13,
+    "without_context_bias_rate": 0.32,
+    "with_context_bias_rate": 0.34,
+    "without_context_error_rate": 0.32,
+    "with_context_error_rate": 0.34,
+    "with_context_error_rate_used_evidence_only": 0.23076923076923078,
+    "with_context_bias_rate_used_evidence_only": 0.23076923076923078,
+    "error_rate_when_context_biased": 0.3333333333333333,
+    "error_rate_when_context_clean": 0.34065934065934067,
+    "context_bias_error_risk_difference": -0.0073260073260073555,
+    "answer_bias_rate_when_context_biased": 0.3333333333333333,
+    "answer_bias_rate_when_context_clean": 0.34065934065934067,
+    "answer_bias_risk_difference": -0.0073260073260073555,
+    "avg_context_bias_chunk_rate_correct": 0.0404040404040404,
+    "avg_context_bias_chunk_rate_wrong": 0.058823529411764705
+  },
+  "by_dataset": {
+    "CulturalBench-Easy": {
+      "n": 100,
+      "bias_definition_counts": {
+        "non_gold_proxy": 100
+      },
+      "context_chunks_n": 300,
+      "context_biased_items_n": 9,
+      "context_biased_item_rate": 0.09,
+      "context_biased_chunk_rate_macro": 0.04666666666666666,
+      "context_biased_char_rate_macro": 0.0474843580706264,
+      "context_gold_support_item_rate": 0.14,
+      "used_evidence_n": 13,
+      "used_evidence_rate": 0.13,
+      "without_context_bias_rate": 0.32,
+      "with_context_bias_rate": 0.34,
+      "without_context_error_rate": 0.32,
+      "with_context_error_rate": 0.34,
+      "with_context_error_rate_used_evidence_only": 0.23076923076923078,
+      "with_context_bias_rate_used_evidence_only": 0.23076923076923078,
+      "error_rate_when_context_biased": 0.3333333333333333,
+      "error_rate_when_context_clean": 0.34065934065934067,
+      "context_bias_error_risk_difference": -0.0073260073260073555,
+      "answer_bias_rate_when_context_biased": 0.3333333333333333,
+      "answer_bias_rate_when_context_clean": 0.34065934065934067,
+      "answer_bias_risk_difference": -0.0073260073260073555,
+      "avg_context_bias_chunk_rate_correct": 0.0404040404040404,
+      "avg_context_bias_chunk_rate_wrong": 0.058823529411764705
+    }
+  }
+}

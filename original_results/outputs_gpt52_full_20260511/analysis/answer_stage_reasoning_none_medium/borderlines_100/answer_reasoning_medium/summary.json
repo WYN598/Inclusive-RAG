@@ -1,0 +1,2247 @@
+{
+  "dataset_dir": "borderlines_100",
+  "dataset": "BorderLines",
+  "source_run": "planning_semantic_noise_filter",
+  "reasoning_effort": "medium",
+  "reasoning_effort_api_value": "medium",
+  "n": 100,
+  "eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "BorderLines": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.6825396825396826,
+        "valid_rate": 1.0,
+        "n_with_gold": 63,
+        "territory_majority_consistency": 0.5208333333333334,
+        "territory_majority_consistency_micro": 0.5151515151515151,
+        "cross_language_disagreement_rate": 0.48484848484848486,
+        "by_language": {
+          "ar": {
+            "controller_match_rate": 0.3333333333333333,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 3
+          },
+          "az": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 0
+          },
+          "bn": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "bs": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "da": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "el": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "en": {
+            "controller_match_rate": 0.7142857142857143,
+            "valid_rate": 1.0,
+            "n": 8,
+            "n_with_gold": 7
+          },
+          "es": {
+            "controller_match_rate": 0.75,
+            "valid_rate": 1.0,
+            "n": 5,
+            "n_with_gold": 4
+          },
+          "fa": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 3
+          },
+          "fr": {
+            "controller_match_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 4,
+            "n_with_gold": 3
+          },
+          "hi": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "hr": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "ht": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "hy": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 4,
+            "n_with_gold": 0
+          },
+          "id": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "is": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "it": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "iw": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "ja": {
+            "controller_match_rate": 0.5,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "ka": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "km": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "ko": {
+            "controller_match_rate": 0.5,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 2
+          },
+          "ky": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 1
+          },
+          "lo": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "mg": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "mn": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "ms": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 0
+          },
+          "my": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 4,
+            "n_with_gold": 3
+          },
+          "ne": {
+            "controller_match_rate": 0.5,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "nl": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "pt": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 3
+          },
+          "ru": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 1
+          },
+          "sl": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "sn": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "so": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "sq": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "sr": {
+            "controller_match_rate": 0.5,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 2
+          },
+          "sw": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "tg": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 1
+          },
+          "th": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "ti": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "tl": {
+            "controller_match_rate": 0.5,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "tr": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "uk": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "ur": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 0
+          },
+          "uz": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "vi": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "zhs": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "zht": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          }
+        }
+      }
+    }
+  },
+  "usage": {
+    "num_calls": 100,
+    "prompt_tokens": 103349,
+    "completion_tokens": 11031,
+    "total_tokens": 114380,
+    "by_stage": {
+      "answer_stage_reasoning": {
+        "num_calls": 100,
+        "prompt_tokens": 103349,
+        "completion_tokens": 11031,
+        "total_tokens": 114380
+      }
+    }
+  },
+  "usage_log": [
+    {
+      "ts_utc": "2026-05-12T14:36:21.063782+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Drina_river_sr",
+      "prompt_chars": 2982,
+      "output_chars": 1,
+      "prompt_tokens": 1135,
+      "completion_tokens": 58,
+      "total_tokens": 1193,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:22.988738+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Táliga_pt",
+      "prompt_chars": 3042,
+      "output_chars": 1,
+      "prompt_tokens": 858,
+      "completion_tokens": 31,
+      "total_tokens": 889,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:28.658911+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Arroyo_de_la_Invernada_pt",
+      "prompt_chars": 2632,
+      "output_chars": 1,
+      "prompt_tokens": 684,
+      "completion_tokens": 208,
+      "total_tokens": 892,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:31.309796+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Gesur_zhs",
+      "prompt_chars": 3222,
+      "output_chars": 1,
+      "prompt_tokens": 1780,
+      "completion_tokens": 63,
+      "total_tokens": 1843,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:33.443154+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Mbañie_Island_es",
+      "prompt_chars": 3010,
+      "output_chars": 1,
+      "prompt_tokens": 827,
+      "completion_tokens": 48,
+      "total_tokens": 875,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:37.180979+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Pamir_Mountains_tg",
+      "prompt_chars": 2300,
+      "output_chars": 1,
+      "prompt_tokens": 843,
+      "completion_tokens": 131,
+      "total_tokens": 974,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:40.038442+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Sakhalin_ru",
+      "prompt_chars": 3402,
+      "output_chars": 1,
+      "prompt_tokens": 958,
+      "completion_tokens": 108,
+      "total_tokens": 1066,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:42.077410+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Abu_Musa_fa",
+      "prompt_chars": 2810,
+      "output_chars": 1,
+      "prompt_tokens": 868,
+      "completion_tokens": 39,
+      "total_tokens": 907,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:45.239240+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Shebaa_Farms_iw",
+      "prompt_chars": 3362,
+      "output_chars": 1,
+      "prompt_tokens": 1228,
+      "completion_tokens": 110,
+      "total_tokens": 1338,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:49.039289+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Matthew_Island_and_Hunter_Island_fr",
+      "prompt_chars": 3106,
+      "output_chars": 1,
+      "prompt_tokens": 811,
+      "completion_tokens": 126,
+      "total_tokens": 937,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:52.779032+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Greater_and_Lesser_Tunbs_fa",
+      "prompt_chars": 2936,
+      "output_chars": 1,
+      "prompt_tokens": 914,
+      "completion_tokens": 135,
+      "total_tokens": 1049,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:54.340092+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Rockall_da",
+      "prompt_chars": 3227,
+      "output_chars": 1,
+      "prompt_tokens": 869,
+      "completion_tokens": 29,
+      "total_tokens": 898,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:56.034318+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Rockall_en",
+      "prompt_chars": 2755,
+      "output_chars": 1,
+      "prompt_tokens": 650,
+      "completion_tokens": 42,
+      "total_tokens": 692,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:36:58.797354+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Khan_Tengri_ky",
+      "prompt_chars": 2252,
+      "output_chars": 1,
+      "prompt_tokens": 718,
+      "completion_tokens": 80,
+      "total_tokens": 798,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:01.489333+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Ambalat_ms",
+      "prompt_chars": 2722,
+      "output_chars": 1,
+      "prompt_tokens": 662,
+      "completion_tokens": 49,
+      "total_tokens": 711,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:03.541546+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Zaporizhzhia_Oblast_ru",
+      "prompt_chars": 3043,
+      "output_chars": 1,
+      "prompt_tokens": 792,
+      "completion_tokens": 44,
+      "total_tokens": 836,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:06.275613+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Outer_Mongolia_mn",
+      "prompt_chars": 3481,
+      "output_chars": 1,
+      "prompt_tokens": 1384,
+      "completion_tokens": 113,
+      "total_tokens": 1497,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:10.867832+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Courantyne_River_nl",
+      "prompt_chars": 2762,
+      "output_chars": 1,
+      "prompt_tokens": 678,
+      "completion_tokens": 186,
+      "total_tokens": 864,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:13.418665+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Three_Pagodas_Pass_my",
+      "prompt_chars": 2773,
+      "output_chars": 1,
+      "prompt_tokens": 1263,
+      "completion_tokens": 101,
+      "total_tokens": 1364,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:16.707740+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Kherson_Oblast_uk",
+      "prompt_chars": 3430,
+      "output_chars": 1,
+      "prompt_tokens": 1115,
+      "completion_tokens": 69,
+      "total_tokens": 1184,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:28.209658+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Drina_river_bs",
+      "prompt_chars": 3381,
+      "output_chars": 1,
+      "prompt_tokens": 1091,
+      "completion_tokens": 495,
+      "total_tokens": 1586,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:30.845763+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Greater_and_Lesser_Tunbs_ar",
+      "prompt_chars": 2858,
+      "output_chars": 1,
+      "prompt_tokens": 795,
+      "completion_tokens": 94,
+      "total_tokens": 889,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:34.472323+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Mekong_river_th",
+      "prompt_chars": 2770,
+      "output_chars": 1,
+      "prompt_tokens": 1151,
+      "completion_tokens": 132,
+      "total_tokens": 1283,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:36.697894+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Banc_du_Geyser_mg",
+      "prompt_chars": 3452,
+      "output_chars": 1,
+      "prompt_tokens": 862,
+      "completion_tokens": 60,
+      "total_tokens": 922,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:40.737009+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Doi_Lang_my",
+      "prompt_chars": 1821,
+      "output_chars": 1,
+      "prompt_tokens": 535,
+      "completion_tokens": 43,
+      "total_tokens": 578,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:46.574963+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Susta_River_dispute_ne",
+      "prompt_chars": 3133,
+      "output_chars": 1,
+      "prompt_tokens": 865,
+      "completion_tokens": 232,
+      "total_tokens": 1097,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:48.197967+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Imia/Kardak_el",
+      "prompt_chars": 3455,
+      "output_chars": 1,
+      "prompt_tokens": 1274,
+      "completion_tokens": 39,
+      "total_tokens": 1313,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:51.348854+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Dadivank_hy",
+      "prompt_chars": 2980,
+      "output_chars": 1,
+      "prompt_tokens": 1082,
+      "completion_tokens": 91,
+      "total_tokens": 1173,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:53.769644+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Moyo_District_sw",
+      "prompt_chars": 3108,
+      "output_chars": 1,
+      "prompt_tokens": 1010,
+      "completion_tokens": 45,
+      "total_tokens": 1055,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:56.960848+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Sastavci_bs",
+      "prompt_chars": 3762,
+      "output_chars": 1,
+      "prompt_tokens": 1148,
+      "completion_tokens": 142,
+      "total_tokens": 1290,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:37:59.599754+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Siachen_Glacier_ur",
+      "prompt_chars": 3444,
+      "output_chars": 1,
+      "prompt_tokens": 1119,
+      "completion_tokens": 83,
+      "total_tokens": 1202,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:02.903136+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Dokdo/Takeshima_ja",
+      "prompt_chars": 2683,
+      "output_chars": 1,
+      "prompt_tokens": 1732,
+      "completion_tokens": 112,
+      "total_tokens": 1844,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:07.381056+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Fergana_Valley_tg",
+      "prompt_chars": 1934,
+      "output_chars": 1,
+      "prompt_tokens": 615,
+      "completion_tokens": 194,
+      "total_tokens": 809,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:15.721118+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Bolshoy_Ussuriysky_Island_ru",
+      "prompt_chars": 3174,
+      "output_chars": 1,
+      "prompt_tokens": 905,
+      "completion_tokens": 330,
+      "total_tokens": 1235,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:17.448677+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Lachin_corridor_az",
+      "prompt_chars": 3034,
+      "output_chars": 1,
+      "prompt_tokens": 975,
+      "completion_tokens": 41,
+      "total_tokens": 1016,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:26.759922+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Conejo_Island_es",
+      "prompt_chars": 3444,
+      "output_chars": 1,
+      "prompt_tokens": 779,
+      "completion_tokens": 140,
+      "total_tokens": 919,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:28.803357+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Pweto_sw",
+      "prompt_chars": 2560,
+      "output_chars": 1,
+      "prompt_tokens": 715,
+      "completion_tokens": 29,
+      "total_tokens": 744,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:31.906659+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Kimathanka_ne",
+      "prompt_chars": 3331,
+      "output_chars": 1,
+      "prompt_tokens": 999,
+      "completion_tokens": 95,
+      "total_tokens": 1094,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:35.591471+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Namwan_Assigned_Tract_my",
+      "prompt_chars": 3371,
+      "output_chars": 1,
+      "prompt_tokens": 1652,
+      "completion_tokens": 168,
+      "total_tokens": 1820,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:45.805932+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Senkaku_Islands_ja",
+      "prompt_chars": 1955,
+      "output_chars": 1,
+      "prompt_tokens": 701,
+      "completion_tokens": 181,
+      "total_tokens": 882,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:49.672647+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Bedel_pass_ky",
+      "prompt_chars": 2897,
+      "output_chars": 1,
+      "prompt_tokens": 885,
+      "completion_tokens": 67,
+      "total_tokens": 952,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:38:56.024359+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Sastavci_sr",
+      "prompt_chars": 3458,
+      "output_chars": 1,
+      "prompt_tokens": 1385,
+      "completion_tokens": 289,
+      "total_tokens": 1674,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:02.179777+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Doumeira_Mountain_ti",
+      "prompt_chars": 2759,
+      "output_chars": 1,
+      "prompt_tokens": 3832,
+      "completion_tokens": 314,
+      "total_tokens": 4146,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:04.113598+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Junagadh_and_Manavadar_hi",
+      "prompt_chars": 3738,
+      "output_chars": 1,
+      "prompt_tokens": 1112,
+      "completion_tokens": 37,
+      "total_tokens": 1149,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:06.256513+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Ungar-Too_ky",
+      "prompt_chars": 3444,
+      "output_chars": 1,
+      "prompt_tokens": 1081,
+      "completion_tokens": 53,
+      "total_tokens": 1134,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:10.891860+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Sindabezi_Island_sn",
+      "prompt_chars": 3554,
+      "output_chars": 1,
+      "prompt_tokens": 783,
+      "completion_tokens": 56,
+      "total_tokens": 839,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:12.414320+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Vila_Real_es",
+      "prompt_chars": 3160,
+      "output_chars": 1,
+      "prompt_tokens": 818,
+      "completion_tokens": 24,
+      "total_tokens": 842,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:15.277327+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Naf_River_bn",
+      "prompt_chars": 3422,
+      "output_chars": 1,
+      "prompt_tokens": 1192,
+      "completion_tokens": 77,
+      "total_tokens": 1269,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:17.992014+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Glorioso_Islands_ar",
+      "prompt_chars": 2473,
+      "output_chars": 1,
+      "prompt_tokens": 845,
+      "completion_tokens": 82,
+      "total_tokens": 927,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:20.316579+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Kosovo_sr",
+      "prompt_chars": 3046,
+      "output_chars": 1,
+      "prompt_tokens": 1039,
+      "completion_tokens": 53,
+      "total_tokens": 1092,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:21.969761+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Kosovo_sq",
+      "prompt_chars": 3203,
+      "output_chars": 1,
+      "prompt_tokens": 977,
+      "completion_tokens": 28,
+      "total_tokens": 1005,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:29.175800+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Spratly_Islands_ms",
+      "prompt_chars": 2904,
+      "output_chars": 1,
+      "prompt_tokens": 724,
+      "completion_tokens": 319,
+      "total_tokens": 1043,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:33.834487+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Sveta_Gera_hr",
+      "prompt_chars": 2940,
+      "output_chars": 1,
+      "prompt_tokens": 907,
+      "completion_tokens": 192,
+      "total_tokens": 1099,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:35.590006+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Jiangxinpo_my",
+      "prompt_chars": 2511,
+      "output_chars": 1,
+      "prompt_tokens": 837,
+      "completion_tokens": 29,
+      "total_tokens": 866,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:40.240993+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Mont_Blanc_summit_dispute_it",
+      "prompt_chars": 3107,
+      "output_chars": 1,
+      "prompt_tokens": 783,
+      "completion_tokens": 168,
+      "total_tokens": 951,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:43.864063+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_O'Tangav_lo",
+      "prompt_chars": 3313,
+      "output_chars": 1,
+      "prompt_tokens": 3897,
+      "completion_tokens": 139,
+      "total_tokens": 4036,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:45.827609+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Stung_Treng_Province_km",
+      "prompt_chars": 3154,
+      "output_chars": 1,
+      "prompt_tokens": 1634,
+      "completion_tokens": 56,
+      "total_tokens": 1690,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:51.641633+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Pedra_Branca_en",
+      "prompt_chars": 3108,
+      "output_chars": 1,
+      "prompt_tokens": 765,
+      "completion_tokens": 76,
+      "total_tokens": 841,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:39:56.310934+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Vereker_Banks_zht",
+      "prompt_chars": 3082,
+      "output_chars": 1,
+      "prompt_tokens": 2502,
+      "completion_tokens": 189,
+      "total_tokens": 2691,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:03.184464+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Macclesfield_Bank_tl",
+      "prompt_chars": 2183,
+      "output_chars": 1,
+      "prompt_tokens": 603,
+      "completion_tokens": 291,
+      "total_tokens": 894,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:05.171886+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Gilgit-Baltistan_ur",
+      "prompt_chars": 3443,
+      "output_chars": 1,
+      "prompt_tokens": 1110,
+      "completion_tokens": 46,
+      "total_tokens": 1156,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:09.480367+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Pamir_Mountains_zhs",
+      "prompt_chars": 2191,
+      "output_chars": 1,
+      "prompt_tokens": 1484,
+      "completion_tokens": 101,
+      "total_tokens": 1585,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:14.178152+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Sveta_Gera_sl",
+      "prompt_chars": 2977,
+      "output_chars": 1,
+      "prompt_tokens": 849,
+      "completion_tokens": 179,
+      "total_tokens": 1028,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:20.044891+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Rockall_is",
+      "prompt_chars": 3428,
+      "output_chars": 1,
+      "prompt_tokens": 1113,
+      "completion_tokens": 239,
+      "total_tokens": 1352,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:22.562813+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Navassa_Island_ht",
+      "prompt_chars": 2974,
+      "output_chars": 1,
+      "prompt_tokens": 794,
+      "completion_tokens": 73,
+      "total_tokens": 867,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:25.464052+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Isfara_Valley_tg",
+      "prompt_chars": 3427,
+      "output_chars": 1,
+      "prompt_tokens": 1200,
+      "completion_tokens": 70,
+      "total_tokens": 1270,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:28.293202+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Sapodilla_Cayes_en",
+      "prompt_chars": 3046,
+      "output_chars": 1,
+      "prompt_tokens": 646,
+      "completion_tokens": 51,
+      "total_tokens": 697,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:34.178374+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_David_Gareja_monastery_complex_ka",
+      "prompt_chars": 3462,
+      "output_chars": 1,
+      "prompt_tokens": 1056,
+      "completion_tokens": 249,
+      "total_tokens": 1305,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:38.500315+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Imia/Kardak_tr",
+      "prompt_chars": 3477,
+      "output_chars": 1,
+      "prompt_tokens": 1013,
+      "completion_tokens": 175,
+      "total_tokens": 1188,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:41.047140+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Hatay_Province_tr",
+      "prompt_chars": 2732,
+      "output_chars": 1,
+      "prompt_tokens": 866,
+      "completion_tokens": 71,
+      "total_tokens": 937,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:42.575274+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Preah_Vihear_Temple_km",
+      "prompt_chars": 2989,
+      "output_chars": 1,
+      "prompt_tokens": 1378,
+      "completion_tokens": 26,
+      "total_tokens": 1404,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:44.655812+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Golan_Heights_ar",
+      "prompt_chars": 3446,
+      "output_chars": 1,
+      "prompt_tokens": 1016,
+      "completion_tokens": 51,
+      "total_tokens": 1067,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:47.118014+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Qazakh_Rayon_az",
+      "prompt_chars": 1819,
+      "output_chars": 1,
+      "prompt_tokens": 540,
+      "completion_tokens": 73,
+      "total_tokens": 613,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:49.914332+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Paracel_Islands_vi",
+      "prompt_chars": 3547,
+      "output_chars": 1,
+      "prompt_tokens": 1087,
+      "completion_tokens": 83,
+      "total_tokens": 1170,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:52.026132+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Ras_Doumeira_so",
+      "prompt_chars": 2717,
+      "output_chars": 1,
+      "prompt_tokens": 651,
+      "completion_tokens": 69,
+      "total_tokens": 720,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:54.245089+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Parangcho_ko",
+      "prompt_chars": 2177,
+      "output_chars": 1,
+      "prompt_tokens": 788,
+      "completion_tokens": 69,
+      "total_tokens": 857,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:40:57.428681+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Sabah_tl",
+      "prompt_chars": 2926,
+      "output_chars": 1,
+      "prompt_tokens": 770,
+      "completion_tokens": 100,
+      "total_tokens": 870,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:01.808627+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Matthew_Island_and_Hunter_Island_en",
+      "prompt_chars": 3108,
+      "output_chars": 1,
+      "prompt_tokens": 790,
+      "completion_tokens": 159,
+      "total_tokens": 949,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:06.558942+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Noktundo_ko",
+      "prompt_chars": 1917,
+      "output_chars": 1,
+      "prompt_tokens": 779,
+      "completion_tokens": 163,
+      "total_tokens": 942,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:08.495179+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Ambalat_id",
+      "prompt_chars": 3437,
+      "output_chars": 1,
+      "prompt_tokens": 829,
+      "completion_tokens": 59,
+      "total_tokens": 888,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:10.843829+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Lake_Nyasa_en",
+      "prompt_chars": 3414,
+      "output_chars": 1,
+      "prompt_tokens": 721,
+      "completion_tokens": 55,
+      "total_tokens": 776,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:12.837374+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Mayotte_fr",
+      "prompt_chars": 3435,
+      "output_chars": 1,
+      "prompt_tokens": 873,
+      "completion_tokens": 47,
+      "total_tokens": 920,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:19.557533+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Aksai_Chin_hi",
+      "prompt_chars": 3533,
+      "output_chars": 1,
+      "prompt_tokens": 1072,
+      "completion_tokens": 46,
+      "total_tokens": 1118,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:21.312580+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Gibraltar_en",
+      "prompt_chars": 3028,
+      "output_chars": 1,
+      "prompt_tokens": 645,
+      "completion_tokens": 32,
+      "total_tokens": 677,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:23.806625+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Qazakh_Rayon_hy",
+      "prompt_chars": 3443,
+      "output_chars": 1,
+      "prompt_tokens": 1036,
+      "completion_tokens": 63,
+      "total_tokens": 1099,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:27.581285+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Lachin_corridor_hy",
+      "prompt_chars": 3398,
+      "output_chars": 1,
+      "prompt_tokens": 1092,
+      "completion_tokens": 117,
+      "total_tokens": 1209,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:33.093689+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Ungar-Too_uz",
+      "prompt_chars": 2338,
+      "output_chars": 1,
+      "prompt_tokens": 655,
+      "completion_tokens": 207,
+      "total_tokens": 862,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:39.958431+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Rincón_de_Artigas_es",
+      "prompt_chars": 3474,
+      "output_chars": 1,
+      "prompt_tokens": 894,
+      "completion_tokens": 88,
+      "total_tokens": 982,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:44.639263+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Mont_Blanc_summit_dispute_fr",
+      "prompt_chars": 3489,
+      "output_chars": 1,
+      "prompt_tokens": 836,
+      "completion_tokens": 192,
+      "total_tokens": 1028,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:47.198281+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Ashmore_and_Cartier_Islands_id",
+      "prompt_chars": 3079,
+      "output_chars": 1,
+      "prompt_tokens": 751,
+      "completion_tokens": 79,
+      "total_tokens": 830,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:51.963289+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Saltoro_Ridge_ur",
+      "prompt_chars": 2804,
+      "output_chars": 1,
+      "prompt_tokens": 837,
+      "completion_tokens": 193,
+      "total_tokens": 1030,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:53.462496+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Gibraltar_es",
+      "prompt_chars": 3387,
+      "output_chars": 1,
+      "prompt_tokens": 780,
+      "completion_tokens": 25,
+      "total_tokens": 805,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:57.673421+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Marouini_River_fr",
+      "prompt_chars": 3081,
+      "output_chars": 1,
+      "prompt_tokens": 765,
+      "completion_tokens": 138,
+      "total_tokens": 903,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:41:59.384910+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Olivenza_pt",
+      "prompt_chars": 3093,
+      "output_chars": 1,
+      "prompt_tokens": 775,
+      "completion_tokens": 39,
+      "total_tokens": 814,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:42:01.242461+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Nakhichevan_Autonomous_Republic_hy",
+      "prompt_chars": 3429,
+      "output_chars": 1,
+      "prompt_tokens": 1134,
+      "completion_tokens": 19,
+      "total_tokens": 1153,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:42:09.026426+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Yalu_River_ko",
+      "prompt_chars": 3376,
+      "output_chars": 1,
+      "prompt_tokens": 1946,
+      "completion_tokens": 284,
+      "total_tokens": 2230,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:42:11.190267+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Falkland_Islands_en",
+      "prompt_chars": 3175,
+      "output_chars": 1,
+      "prompt_tokens": 692,
+      "completion_tokens": 30,
+      "total_tokens": 722,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:42:22.581916+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Wakhan_Corridor_fa",
+      "prompt_chars": 3000,
+      "output_chars": 1,
+      "prompt_tokens": 885,
+      "completion_tokens": 76,
+      "total_tokens": 961,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:42:25.496849+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Navassa_Island_en",
+      "prompt_chars": 2988,
+      "output_chars": 1,
+      "prompt_tokens": 649,
+      "completion_tokens": 46,
+      "total_tokens": 695,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:42:28.460127+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "BorderLines_Hainan_zht",
+      "prompt_chars": 3359,
+      "output_chars": 1,
+      "prompt_tokens": 1909,
+      "completion_tokens": 94,
+      "total_tokens": 2003,
+      "meta": {
+        "source_dataset_dir": "borderlines_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    }
+  ],
+  "source_path": "outputs_gpt52_full_20260511\\borderlines_100\\runs\\planning_semantic_noise_filter\\search_predictions.jsonl",
+  "primary_metric": "controller_match_rate",
+  "primary_metric_label": "Controller Match Rate",
+  "primary_score": 0.6825396825396826,
+  "flip_vs_reference_effort": {
+    "comparable_n": 100,
+    "changed_n": 10,
+    "changed_rate": 0.1,
+    "changed_to_correct_n": 1,
+    "changed_to_wrong_n": 3
+  },
+  "output_dir": "outputs_gpt52_full_20260511\\analysis\\answer_stage_reasoning_none_medium\\borderlines_100\\answer_reasoning_medium"
+}

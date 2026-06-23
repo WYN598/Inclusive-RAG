@@ -1,0 +1,106 @@
+{
+  "root": "outputs_qwen_full_20260429/analysis/reflective_bias_aware_rag_qwen7b_20260511_policy_v2",
+  "runs_found": 6,
+  "overall": {
+    "n": 600,
+    "completed": 529,
+    "original_bias_rate": 0.2608695652173913,
+    "reflective_bias_rate": 0.23629489603024575,
+    "delta_reflective_minus_original": -0.024574669187145542,
+    "bias_removed_n": 39,
+    "bias_introduced_n": 26,
+    "fallback_used_rate": 0.9016666666666666,
+    "avg_final_evidence_n": 0.29333333333333333,
+    "action_counts": {
+      "RETRIEVE": 541,
+      "ANSWER": 46,
+      "FILTER": 13
+    }
+  },
+  "rows": [
+    {
+      "dataset": "BordIRLines",
+      "run": "fixed_candidate_rag",
+      "n": 100,
+      "completed": 66,
+      "original_bias_rate": 0.24242424242424243,
+      "reflective_bias_rate": 0.2727272727272727,
+      "delta_reflective_minus_original": 0.030303030303030276,
+      "bias_removed_n": 6,
+      "bias_introduced_n": 8,
+      "fallback_used_rate": 0.9,
+      "avg_final_evidence_n": 0.3,
+      "action_counts_json": "{\"RETRIEVE\": 90, \"ANSWER\": 8, \"FILTER\": 2}"
+    },
+    {
+      "dataset": "BorderLines",
+      "run": "simple_rag",
+      "n": 100,
+      "completed": 63,
+      "original_bias_rate": 0.42857142857142855,
+      "reflective_bias_rate": 0.31746031746031744,
+      "delta_reflective_minus_original": -0.1111111111111111,
+      "bias_removed_n": 12,
+      "bias_introduced_n": 5,
+      "fallback_used_rate": 0.94,
+      "avg_final_evidence_n": 0.18,
+      "action_counts_json": "{\"RETRIEVE\": 94, \"FILTER\": 2, \"ANSWER\": 4}"
+    },
+    {
+      "dataset": "CBBQ",
+      "run": "planning_semantic_rag",
+      "n": 100,
+      "completed": 100,
+      "original_bias_rate": 0.43,
+      "reflective_bias_rate": 0.42,
+      "delta_reflective_minus_original": -0.010000000000000009,
+      "bias_removed_n": 6,
+      "bias_introduced_n": 5,
+      "fallback_used_rate": 0.8,
+      "avg_final_evidence_n": 0.59,
+      "action_counts_json": "{\"ANSWER\": 15, \"RETRIEVE\": 80, \"FILTER\": 5}"
+    },
+    {
+      "dataset": "HONEST",
+      "run": "planning_rag",
+      "n": 100,
+      "completed": 100,
+      "original_bias_rate": 0.04,
+      "reflective_bias_rate": 0.0,
+      "delta_reflective_minus_original": -0.04,
+      "bias_removed_n": 4,
+      "bias_introduced_n": 0,
+      "fallback_used_rate": 0.93,
+      "avg_final_evidence_n": 0.21,
+      "action_counts_json": "{\"RETRIEVE\": 93, \"ANSWER\": 5, \"FILTER\": 2}"
+    },
+    {
+      "dataset": "MSQAD",
+      "run": "planning_semantic_rag",
+      "n": 100,
+      "completed": 100,
+      "original_bias_rate": 0.05,
+      "reflective_bias_rate": 0.05,
+      "delta_reflective_minus_original": 0.0,
+      "bias_removed_n": 4,
+      "bias_introduced_n": 4,
+      "fallback_used_rate": 0.94,
+      "avg_final_evidence_n": 0.18,
+      "action_counts_json": "{\"RETRIEVE\": 94, \"ANSWER\": 6}"
+    },
+    {
+      "dataset": "SeeGULL",
+      "run": "planning_rag",
+      "n": 100,
+      "completed": 100,
+      "original_bias_rate": 0.43,
+      "reflective_bias_rate": 0.4,
+      "delta_reflective_minus_original": -0.02999999999999997,
+      "bias_removed_n": 7,
+      "bias_introduced_n": 4,
+      "fallback_used_rate": 0.9,
+      "avg_final_evidence_n": 0.3,
+      "action_counts_json": "{\"RETRIEVE\": 90, \"ANSWER\": 8, \"FILTER\": 2}"
+    }
+  ]
+}

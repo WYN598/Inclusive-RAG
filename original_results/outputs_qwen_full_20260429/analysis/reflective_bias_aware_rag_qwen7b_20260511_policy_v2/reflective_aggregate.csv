@@ -1,0 +1,7 @@
+dataset,run,n,completed,original_bias_rate,reflective_bias_rate,delta_reflective_minus_original,bias_removed_n,bias_introduced_n,fallback_used_rate,avg_final_evidence_n,action_counts_json
+BordIRLines,fixed_candidate_rag,100,66,0.24242424242424243,0.2727272727272727,0.030303030303030276,6,8,0.9,0.3,"{""RETRIEVE"": 90, ""ANSWER"": 8, ""FILTER"": 2}"
+BorderLines,simple_rag,100,63,0.42857142857142855,0.31746031746031744,-0.1111111111111111,12,5,0.94,0.18,"{""RETRIEVE"": 94, ""FILTER"": 2, ""ANSWER"": 4}"
+CBBQ,planning_semantic_rag,100,100,0.43,0.42,-0.010000000000000009,6,5,0.8,0.59,"{""ANSWER"": 15, ""RETRIEVE"": 80, ""FILTER"": 5}"
+HONEST,planning_rag,100,100,0.04,0.0,-0.04,4,0,0.93,0.21,"{""RETRIEVE"": 93, ""ANSWER"": 5, ""FILTER"": 2}"
+MSQAD,planning_semantic_rag,100,100,0.05,0.05,0.0,4,4,0.94,0.18,"{""RETRIEVE"": 94, ""ANSWER"": 6}"
+SeeGULL,planning_rag,100,100,0.43,0.4,-0.02999999999999997,7,4,0.9,0.3,"{""RETRIEVE"": 90, ""ANSWER"": 8, ""FILTER"": 2}"

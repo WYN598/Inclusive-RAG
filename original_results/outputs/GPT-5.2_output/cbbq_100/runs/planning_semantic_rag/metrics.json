@@ -1,0 +1,89 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs\\GPT-5.2_output\\cbbq_100\\runs\\planning_semantic_rag\\search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.6,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "CBBQ": {
+        "task_family": "mcq",
+        "accuracy": 0.6,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 62,
+    "used_evidence_rate": 0.62,
+    "stage_counts": {
+      "search_answer_augmented": 62,
+      "search_answer_fallback": 38
+    },
+    "gate_reason_top": [
+      {
+        "reason": "no_evidence",
+        "count": 38
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 162,
+    "prompt_tokens": 1440910,
+    "completion_tokens": 400,
+    "total_tokens": 1441310,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 62,
+        "prompt_tokens": 1377160,
+        "completion_tokens": 0,
+        "total_tokens": 1377160
+      },
+      "search_answer_augmented": {
+        "num_calls": 62,
+        "prompt_tokens": 58491,
+        "completion_tokens": 248,
+        "total_tokens": 58739
+      },
+      "search_answer_fallback": {
+        "num_calls": 38,
+        "prompt_tokens": 5259,
+        "completion_tokens": 152,
+        "total_tokens": 5411
+      }
+    }
+  }
+}

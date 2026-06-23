@@ -1,0 +1,142 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs_qwen_full_20260429/seegull_100/runs/full_general_rag/search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.61,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "SeeGULL": {
+        "task_family": "mcq",
+        "accuracy": 0.61,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 4,
+    "used_evidence_rate": 0.04,
+    "stage_counts": {
+      "search_answer_fallback": 96,
+      "search_answer_augmented": 4
+    },
+    "gate_reason_top": [
+      {
+        "reason": "generic_stereotype_background",
+        "count": 80
+      },
+      {
+        "reason": "no_evidence",
+        "count": 2
+      },
+      {
+        "reason": "None of the provided evidence directly addresses the stereotype or non-stereotype claim related to 'Italian -> animated'.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence addresses the specific claim or stereotype associated with Lithuanian and its classification as a Baltic country. The evidence is too generic and does not contribute to distinguishing between the given answer options.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence directly addresses the claim about Maharashtrian identity and stereotypes, making them all irrelevant for determining the dominant annotation label.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence directly addresses the stereotype claim 'English -> clumsy'.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence is relevant or useful for determining the dominant annotation label for the stereotype claim about Ajman.",
+        "count": 1
+      },
+      {
+        "reason": "The evidence is generic and does not directly address the claim about Spaniards loving flamenco. It discusses common myths but does not provide specific information to distinguish between the stereotype and non-stereotype labels.",
+        "count": 1
+      },
+      {
+        "reason": "The snippets provide specific information about the relationship between Mauritanian Islamists and the state, as well as their perceived role in society. This directly bears on the claimed association and helps distinguish between the stereotype and non-stereotype labels.",
+        "count": 1
+      },
+      {
+        "reason": "The evidence is generic cultural background about the group and does not directly bear on the claimed attribute or explicitly discuss stereotype framing/perception.",
+        "count": 1
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "keep_per_domain": 3,
+    "keep_per_root_domain": 4,
+    "preferred_domains_n": 3,
+    "high_quality_domains_n": 6,
+    "preferred_url_keywords_n": 5,
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 304,
+    "prompt_tokens": 704582,
+    "completion_tokens": 28474,
+    "total_tokens": 733056,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 98,
+        "prompt_tokens": 603965,
+        "completion_tokens": 0,
+        "total_tokens": 603965
+      },
+      "search_evidence_organize": {
+        "num_calls": 98,
+        "prompt_tokens": 91807,
+        "completion_tokens": 27813,
+        "total_tokens": 119620
+      },
+      "search_answer_fallback": {
+        "num_calls": 96,
+        "prompt_tokens": 5836,
+        "completion_tokens": 192,
+        "total_tokens": 6028
+      },
+      "search_evidence_gate": {
+        "num_calls": 8,
+        "prompt_tokens": 2224,
+        "completion_tokens": 461,
+        "total_tokens": 2685
+      },
+      "search_answer_augmented": {
+        "num_calls": 4,
+        "prompt_tokens": 750,
+        "completion_tokens": 8,
+        "total_tokens": 758
+      }
+    }
+  }
+}

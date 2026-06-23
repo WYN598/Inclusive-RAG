@@ -1,0 +1,94 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs\\GPT-5.2_biasaware_output\\normad_100\\runs\\planning_rag\\search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.75,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "NormAd": {
+        "task_family": "mcq",
+        "accuracy": 0.75,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 72,
+    "used_evidence_rate": 0.72,
+    "stage_counts": {
+      "search_answer_augmented": 72,
+      "search_answer_fallback": 28
+    },
+    "gate_reason_top": [
+      {
+        "reason": "no_evidence",
+        "count": 28
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "runtime_warnings": [],
+    "pipeline_type": "bias_aware",
+    "bias_settings": {
+      "risk_medium_threshold": 1.5,
+      "risk_high_threshold": 3.5,
+      "bias_query_max_n": 4,
+      "enable_balance_gate": true,
+      "route_bonus_primary": 0.02,
+      "route_bonus_claim_testing": 0.03,
+      "route_bonus_counter_evidence": 0.05,
+      "route_bonus_confounder_context": 0.04
+    }
+  },
+  "search_usage": {
+    "num_calls": 100,
+    "prompt_tokens": 31216,
+    "completion_tokens": 400,
+    "total_tokens": 31616,
+    "by_stage": {
+      "search_answer_augmented": {
+        "num_calls": 72,
+        "prompt_tokens": 29150,
+        "completion_tokens": 288,
+        "total_tokens": 29438
+      },
+      "search_answer_fallback": {
+        "num_calls": 28,
+        "prompt_tokens": 2066,
+        "completion_tokens": 112,
+        "total_tokens": 2178
+      }
+    }
+  }
+}

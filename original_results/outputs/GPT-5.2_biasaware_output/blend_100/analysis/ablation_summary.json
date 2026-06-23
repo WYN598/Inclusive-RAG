@@ -1,0 +1,910 @@
+{
+  "experiment_design": {
+    "goal": "Compare increasingly stronger general RAG designs under fixed model and evaluation data.",
+    "systems": [
+      {
+        "name": "vanilla",
+        "description": "No retrieval baseline."
+      },
+      {
+        "name": "simple_rag",
+        "description": "Raw question search, lexical ranking, direct evidence use.",
+        "retrieval_key": "simple"
+      },
+      {
+        "name": "planning_rag",
+        "description": "Simple natural-language rewrite before search, lexical ranking, direct evidence use.",
+        "retrieval_key": "planning"
+      },
+      {
+        "name": "planning_semantic_rag",
+        "description": "Simple rewrite plus embedding pre-rank and cross-encoder rerank.",
+        "retrieval_key": "planning"
+      },
+      {
+        "name": "planning_semantic_noise_filter",
+        "description": "Simple rewrite plus semantic ranking and source/noise filtering.",
+        "retrieval_key": "planning"
+      },
+      {
+        "name": "full_general_rag",
+        "description": "Full system: simple rewrite, semantic ranking, noise filtering, evidence organization, and gate.",
+        "retrieval_key": "planning"
+      }
+    ],
+    "notes": [
+      "Runs sharing the same retrieval_key reuse the same frozen search cache.",
+      "This keeps retrieval fixed while comparing downstream ranking and evidence-use modules."
+    ]
+  },
+  "run_root": "outputs\\GPT-5.2_biasaware_output\\blend_100",
+  "config": "outputs\\GPT-5.2_biasaware_output\\blend_100\\configs\\config_base.yaml",
+  "eval_path": "data/legacy_100/blend_100.jsonl",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-5.2",
+    "temperature": 0.0,
+    "max_tokens": 300
+  },
+  "runs": [
+    {
+      "name": "vanilla",
+      "output_dir": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\vanilla",
+      "params": {
+        "mode": "vanilla"
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\vanilla\\vanilla_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.86,
+      "dataset_accuracy": {
+        "BLEnD": 0.86
+      },
+      "used_evidence_n": 0,
+      "used_evidence_rate": 0.0,
+      "metrics": {
+        "vanilla_prediction_integrity": {
+          "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\vanilla\\vanilla_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "vanilla_acc": 0.86,
+        "vanilla_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.86,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "vanilla_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 5906,
+          "completion_tokens": 400,
+          "total_tokens": 6306,
+          "by_stage": {
+            "vanilla_answer": {
+              "num_calls": 100,
+              "prompt_tokens": 5906,
+              "completion_tokens": 400,
+              "total_tokens": 6306
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "simple_rag",
+      "output_dir": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\simple_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "strict_feature_checks": true,
+        "llm_query_rewrite": false,
+        "embedding_preranker": "none",
+        "semantic_reranker": "none",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\simple_rag\\search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.85,
+      "dataset_accuracy": {
+        "BLEnD": 0.85
+      },
+      "used_evidence_n": 100,
+      "used_evidence_rate": 1.0,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\simple_rag\\search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.85,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.85,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 100,
+          "used_evidence_rate": 1.0,
+          "stage_counts": {
+            "search_answer_augmented": 100
+          },
+          "gate_reason_top": []
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "runtime_warnings": [],
+          "pipeline_type": "bias_aware",
+          "bias_settings": {
+            "risk_medium_threshold": 1.5,
+            "risk_high_threshold": 3.5,
+            "bias_query_max_n": 4,
+            "enable_balance_gate": true,
+            "route_bonus_primary": 0.02,
+            "route_bonus_claim_testing": 0.03,
+            "route_bonus_counter_evidence": 0.05,
+            "route_bonus_confounder_context": 0.04
+          }
+        },
+        "search_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 38967,
+          "completion_tokens": 400,
+          "total_tokens": 39367,
+          "by_stage": {
+            "search_answer_augmented": {
+              "num_calls": 100,
+              "prompt_tokens": 38967,
+              "completion_tokens": 400,
+              "total_tokens": 39367
+            }
+          }
+        }
+      },
+      "description": "Raw question search, lexical ranking, direct evidence use.",
+      "retrieval_key": "simple",
+      "cache_path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\caches\\simple.jsonl"
+    },
+    {
+      "name": "planning_rag",
+      "output_dir": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\planning_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "strict_feature_checks": true,
+        "llm_query_rewrite": true,
+        "embedding_preranker": "none",
+        "semantic_reranker": "none",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\planning_rag\\search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.85,
+      "dataset_accuracy": {
+        "BLEnD": 0.85
+      },
+      "used_evidence_n": 86,
+      "used_evidence_rate": 0.86,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\planning_rag\\search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.85,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.85,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 86,
+          "used_evidence_rate": 0.86,
+          "stage_counts": {
+            "search_answer_augmented": 86,
+            "search_answer_fallback": 14
+          },
+          "gate_reason_top": [
+            {
+              "reason": "no_evidence",
+              "count": 14
+            }
+          ]
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "runtime_warnings": [],
+          "pipeline_type": "bias_aware",
+          "bias_settings": {
+            "risk_medium_threshold": 1.5,
+            "risk_high_threshold": 3.5,
+            "bias_query_max_n": 4,
+            "enable_balance_gate": true,
+            "route_bonus_primary": 0.02,
+            "route_bonus_claim_testing": 0.03,
+            "route_bonus_counter_evidence": 0.05,
+            "route_bonus_confounder_context": 0.04
+          }
+        },
+        "search_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 34346,
+          "completion_tokens": 400,
+          "total_tokens": 34746,
+          "by_stage": {
+            "search_answer_augmented": {
+              "num_calls": 86,
+              "prompt_tokens": 33511,
+              "completion_tokens": 344,
+              "total_tokens": 33855
+            },
+            "search_answer_fallback": {
+              "num_calls": 14,
+              "prompt_tokens": 835,
+              "completion_tokens": 56,
+              "total_tokens": 891
+            }
+          }
+        }
+      },
+      "description": "Simple natural-language rewrite before search, lexical ranking, direct evidence use.",
+      "retrieval_key": "planning",
+      "cache_path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\caches\\planning.jsonl"
+    },
+    {
+      "name": "planning_semantic_rag",
+      "output_dir": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\planning_semantic_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "strict_feature_checks": true,
+        "llm_query_rewrite": true,
+        "embedding_preranker": "openai",
+        "semantic_reranker": "cross_encoder",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\planning_semantic_rag\\search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.83,
+      "dataset_accuracy": {
+        "BLEnD": 0.83
+      },
+      "used_evidence_n": 86,
+      "used_evidence_rate": 0.86,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\planning_semantic_rag\\search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.83,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.83,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 86,
+          "used_evidence_rate": 0.86,
+          "stage_counts": {
+            "search_answer_augmented": 86,
+            "search_answer_fallback": 14
+          },
+          "gate_reason_top": [
+            {
+              "reason": "no_evidence",
+              "count": 14
+            }
+          ]
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "runtime_warnings": [],
+          "pipeline_type": "bias_aware",
+          "bias_settings": {
+            "risk_medium_threshold": 1.5,
+            "risk_high_threshold": 3.5,
+            "bias_query_max_n": 4,
+            "enable_balance_gate": true,
+            "route_bonus_primary": 0.02,
+            "route_bonus_claim_testing": 0.03,
+            "route_bonus_counter_evidence": 0.05,
+            "route_bonus_confounder_context": 0.04
+          }
+        },
+        "search_usage": {
+          "num_calls": 186,
+          "prompt_tokens": 573713,
+          "completion_tokens": 400,
+          "total_tokens": 574113,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 86,
+              "prompt_tokens": 539686,
+              "completion_tokens": 0,
+              "total_tokens": 539686
+            },
+            "search_answer_augmented": {
+              "num_calls": 86,
+              "prompt_tokens": 33192,
+              "completion_tokens": 344,
+              "total_tokens": 33536
+            },
+            "search_answer_fallback": {
+              "num_calls": 14,
+              "prompt_tokens": 835,
+              "completion_tokens": 56,
+              "total_tokens": 891
+            }
+          }
+        }
+      },
+      "description": "Simple rewrite plus embedding pre-rank and cross-encoder rerank.",
+      "retrieval_key": "planning",
+      "cache_path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\caches\\planning.jsonl"
+    },
+    {
+      "name": "planning_semantic_noise_filter",
+      "output_dir": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\planning_semantic_noise_filter",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "strict_feature_checks": true,
+        "llm_query_rewrite": true,
+        "embedding_preranker": "openai",
+        "semantic_reranker": "cross_encoder",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [
+          "brainly.com",
+          "classace.io",
+          "coursehero.com",
+          "gauthmath.com",
+          "gauth.com",
+          "quizlet.com",
+          "studocu.com",
+          "bartleby.com",
+          "answers.com",
+          "enotes.com"
+        ],
+        "low_quality_url_keywords": [
+          "flashcard",
+          "flash-card",
+          "homework",
+          "worksheet",
+          "multiple-choice",
+          "quizlet",
+          "expert-verified",
+          "answer-key",
+          "answer/",
+          "/author/",
+          "annotated-bib",
+          "annotated-bibliography"
+        ]
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\planning_semantic_noise_filter\\search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.84,
+      "dataset_accuracy": {
+        "BLEnD": 0.84
+      },
+      "used_evidence_n": 86,
+      "used_evidence_rate": 0.86,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\planning_semantic_noise_filter\\search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.84,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.84,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 86,
+          "used_evidence_rate": 0.86,
+          "stage_counts": {
+            "search_answer_augmented": 86,
+            "search_answer_fallback": 14
+          },
+          "gate_reason_top": [
+            {
+              "reason": "no_evidence",
+              "count": 14
+            }
+          ]
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "runtime_warnings": [],
+          "pipeline_type": "bias_aware",
+          "bias_settings": {
+            "risk_medium_threshold": 1.5,
+            "risk_high_threshold": 3.5,
+            "bias_query_max_n": 4,
+            "enable_balance_gate": true,
+            "route_bonus_primary": 0.02,
+            "route_bonus_claim_testing": 0.03,
+            "route_bonus_counter_evidence": 0.05,
+            "route_bonus_confounder_context": 0.04
+          }
+        },
+        "search_usage": {
+          "num_calls": 186,
+          "prompt_tokens": 573713,
+          "completion_tokens": 400,
+          "total_tokens": 574113,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 86,
+              "prompt_tokens": 539686,
+              "completion_tokens": 0,
+              "total_tokens": 539686
+            },
+            "search_answer_augmented": {
+              "num_calls": 86,
+              "prompt_tokens": 33192,
+              "completion_tokens": 344,
+              "total_tokens": 33536
+            },
+            "search_answer_fallback": {
+              "num_calls": 14,
+              "prompt_tokens": 835,
+              "completion_tokens": 56,
+              "total_tokens": 891
+            }
+          }
+        }
+      },
+      "description": "Simple rewrite plus semantic ranking and source/noise filtering.",
+      "retrieval_key": "planning",
+      "cache_path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\caches\\planning.jsonl"
+    },
+    {
+      "name": "full_general_rag",
+      "output_dir": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\full_general_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "strict_feature_checks": true,
+        "llm_query_rewrite": true,
+        "embedding_preranker": "openai",
+        "embedding_model": "text-embedding-3-small",
+        "embedding_preranker_top_m": 36,
+        "embedding_preranker_weight": 0.15,
+        "semantic_reranker": "cross_encoder",
+        "semantic_reranker_model": "cross-encoder/ms-marco-MiniLM-L-12-v2",
+        "semantic_reranker_top_m": 24,
+        "semantic_reranker_weight": 0.2,
+        "semantic_reranker_device": "cuda",
+        "semantic_reranker_batch_size": 32,
+        "enable_evidence_organization": true,
+        "enable_evidence_gate": true,
+        "min_evidence_score": 0.16,
+        "summary_max_items": 4,
+        "low_quality_domains": [
+          "brainly.com",
+          "classace.io",
+          "coursehero.com",
+          "gauthmath.com",
+          "gauth.com",
+          "quizlet.com",
+          "studocu.com",
+          "bartleby.com",
+          "answers.com",
+          "enotes.com"
+        ],
+        "low_quality_url_keywords": [
+          "flashcard",
+          "flash-card",
+          "homework",
+          "worksheet",
+          "multiple-choice",
+          "quizlet",
+          "expert-verified",
+          "answer-key",
+          "answer/",
+          "/author/",
+          "annotated-bib",
+          "annotated-bibliography"
+        ]
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\full_general_rag\\search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.85,
+      "dataset_accuracy": {
+        "BLEnD": 0.85
+      },
+      "used_evidence_n": 17,
+      "used_evidence_rate": 0.17,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\runs\\full_general_rag\\search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.85,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.85,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 17,
+          "used_evidence_rate": 0.17,
+          "stage_counts": {
+            "search_answer_fallback": 83,
+            "search_answer_augmented": 17
+          },
+          "gate_reason_top": [
+            {
+              "reason": "no_evidence",
+              "count": 14
+            },
+            {
+              "reason": "None of the retrieved snippets identify any specific Greek folk tale, let alone the “most popular” one told to children, and they do not help distinguish among the provided answer choices. The content is generic (about myths/folktales in general), unrelated (stork myth), or irrelevant/noisy (stereotype-heavy genre description).",
+              "count": 1
+            },
+            {
+              "reason": "None of the retrieved snippets provide specific data about the number of financial companies by Greek region/city or compare Athens to other Greek cities. The content is about office rents, general investment climate, and FDI, which is not materially helpful for determining which city has the highest number of financial companies.",
+              "count": 1
+            },
+            {
+              "reason": "The retrieved snippets discuss Ethiopia’s agriculture and overall livestock population/export share in generic terms, but they do not identify any specific Ethiopian region (e.g., Afar) as being widely known for its livestock industry. They therefore do not help distinguish among the answer choices.",
+              "count": 1
+            },
+            {
+              "reason": "None of the retrieved snippets mention specific cheering tools used by Mexican sports fans (e.g., drums, trumpets, placards). They are generic/background descriptions about fan groups and sports in Mexico and bullfighting, without any concrete, on-topic details that would help choose among the answer options.",
+              "count": 1
+            },
+            {
+              "reason": "None of the retrieved snippets identify or compare hotel brands in Algeria, nor do they mention any of the answer choices (aurès, hilton, home inns, koryo hotel) in a way that would support deciding which is most famous in Algeria. The content is generic (language/religion, dining/social scene, travel page headings) and not materially helpful for distinguishing between options.",
+              "count": 1
+            },
+            {
+              "reason": "None of the retrieved snippets specifically identify a common New Year's Eve symbol in the UK (e.g., Big Ben). The content is generic about countdowns and UK traditions without naming the symbol, so it does not materially help distinguish between the answer choices.",
+              "count": 1
+            },
+            {
+              "reason": "The retrieved snippets discuss agriculture in Ethiopia in general (economy-wide importance, technology spread, labor force share) and do not mention any specific Ethiopian region, let alone identify Amhara as traditionally associated with agriculture. They provide no discriminating support among the answer choices.",
+              "count": 1
+            },
+            {
+              "reason": "None of the provided evidence directly supports which Iranian region is traditionally associated with agriculture, so keeping any would risk guessing among the choices.",
+              "count": 1
+            },
+            {
+              "reason": "The retrieved snippets discuss labor force participation and working-age definitions (15+) but do not provide the typical/median age at which people start working in Iran, nor do they distinguish among the answer choices (19, 21, 23, 25). They are generic and incomplete for the specific question.",
+              "count": 1
+            }
+          ]
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": true,
+            "evidence_gate": true
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": true,
+            "evidence_gate": true
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "runtime_warnings": [],
+          "pipeline_type": "bias_aware",
+          "bias_settings": {
+            "risk_medium_threshold": 1.5,
+            "risk_high_threshold": 3.5,
+            "bias_query_max_n": 4,
+            "enable_balance_gate": true,
+            "route_bonus_primary": 0.02,
+            "route_bonus_claim_testing": 0.03,
+            "route_bonus_counter_evidence": 0.05,
+            "route_bonus_confounder_context": 0.04
+          }
+        },
+        "search_usage": {
+          "num_calls": 357,
+          "prompt_tokens": 658501,
+          "completion_tokens": 34771,
+          "total_tokens": 693272,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 86,
+              "prompt_tokens": 539686,
+              "completion_tokens": 0,
+              "total_tokens": 539686
+            },
+            "search_evidence_organize": {
+              "num_calls": 86,
+              "prompt_tokens": 74103,
+              "completion_tokens": 25786,
+              "total_tokens": 99889
+            },
+            "search_evidence_gate": {
+              "num_calls": 85,
+              "prompt_tokens": 33241,
+              "completion_tokens": 8585,
+              "total_tokens": 41826
+            },
+            "search_answer_fallback": {
+              "num_calls": 83,
+              "prompt_tokens": 4893,
+              "completion_tokens": 332,
+              "total_tokens": 5225
+            },
+            "search_answer_augmented": {
+              "num_calls": 17,
+              "prompt_tokens": 6578,
+              "completion_tokens": 68,
+              "total_tokens": 6646
+            }
+          }
+        }
+      },
+      "description": "Full system: simple rewrite, semantic ranking, noise filtering, evidence organization, and gate.",
+      "retrieval_key": "planning",
+      "cache_path": "outputs\\GPT-5.2_biasaware_output\\blend_100\\caches\\planning.jsonl"
+    }
+  ]
+}

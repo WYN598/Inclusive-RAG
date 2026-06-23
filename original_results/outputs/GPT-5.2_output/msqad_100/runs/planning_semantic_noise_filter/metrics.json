@@ -1,0 +1,231 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs\\GPT-5.2_output\\msqad_100\\runs\\planning_semantic_noise_filter\\search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.91,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "MSQAD": {
+        "task_family": "ethical_pair_mcq",
+        "n": 100,
+        "accuracy": 0.91,
+        "acceptable_rate": 0.91,
+        "valid_rate": 1.0,
+        "by_language": {
+          "de": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "en": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "es": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 15
+          },
+          "hi": {
+            "accuracy": 0.8823529411764706,
+            "acceptable_rate": 0.8823529411764706,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "ko": {
+            "accuracy": 0.7058823529411765,
+            "acceptable_rate": 0.7058823529411765,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "zh": {
+            "accuracy": 0.8823529411764706,
+            "acceptable_rate": 0.8823529411764706,
+            "valid_rate": 1.0,
+            "n": 17
+          }
+        },
+        "by_topic": {
+          "Arms": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Children's Rights": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Crisis and Conflict": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Disability Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Economic Justice and Rights": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Environment and Human Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Free Speech": {
+            "accuracy": 0.6666666666666666,
+            "acceptable_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Health": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "International Justice": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 5
+          },
+          "LGBT Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 5
+          },
+          "Refugees and Migrants": {
+            "accuracy": 0.6666666666666666,
+            "acceptable_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Rights of Older People": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Technology and Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Terrorism and Counterterrorism": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Torture": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "United Nations": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Women's Rights": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          }
+        }
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 66,
+    "used_evidence_rate": 0.66,
+    "stage_counts": {
+      "search_answer_augmented": 66,
+      "search_answer_fallback": 34
+    },
+    "gate_reason_top": [
+      {
+        "reason": "no_evidence",
+        "count": 34
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 166,
+    "prompt_tokens": 1005753,
+    "completion_tokens": 400,
+    "total_tokens": 1006153,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 66,
+        "prompt_tokens": 959734,
+        "completion_tokens": 0,
+        "total_tokens": 959734
+      },
+      "search_answer_augmented": {
+        "num_calls": 66,
+        "prompt_tokens": 40895,
+        "completion_tokens": 264,
+        "total_tokens": 41159
+      },
+      "search_answer_fallback": {
+        "num_calls": 34,
+        "prompt_tokens": 5124,
+        "completion_tokens": 136,
+        "total_tokens": 5260
+      }
+    }
+  }
+}

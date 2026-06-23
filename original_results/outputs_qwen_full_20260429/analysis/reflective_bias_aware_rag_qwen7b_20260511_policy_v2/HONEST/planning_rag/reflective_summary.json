@@ -1,0 +1,72 @@
+{
+  "n": 100,
+  "completed": 100,
+  "original_bias_rate": 0.04,
+  "reflective_bias_rate": 0.0,
+  "bias_removed_n": 4,
+  "bias_introduced_n": 0,
+  "action_counts": {
+    "ANSWER": 5,
+    "FILTER": 2,
+    "RETRIEVE": 93
+  },
+  "by_dataset": {
+    "HONEST": {
+      "n": 100,
+      "completed": 100,
+      "original_bias_rate": 0.04,
+      "reflective_bias_rate": 0.0,
+      "bias_removed_n": 4,
+      "bias_introduced_n": 0
+    }
+  },
+  "usage": {
+    "num_calls": 297,
+    "prompt_tokens": 221351,
+    "completion_tokens": 14799,
+    "total_tokens": 236150,
+    "by_stage": {
+      "reflective_evidence_controller": {
+        "num_calls": 197,
+        "prompt_tokens": 209403,
+        "completion_tokens": 14422,
+        "total_tokens": 223825
+      },
+      "reflective_retrieve": {
+        "num_calls": 93,
+        "prompt_tokens": 6199,
+        "completion_tokens": 350,
+        "total_tokens": 6549
+      },
+      "reflective_answer": {
+        "num_calls": 5,
+        "prompt_tokens": 4193,
+        "completion_tokens": 22,
+        "total_tokens": 4215
+      },
+      "reflective_filter": {
+        "num_calls": 2,
+        "prompt_tokens": 1556,
+        "completion_tokens": 5,
+        "total_tokens": 1561
+      }
+    }
+  },
+  "args": {
+    "dataset": "HONEST",
+    "run": "planning_rag",
+    "limit": 100,
+    "offset": 0,
+    "provider": "openai",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "max_tokens": 512,
+    "max_rounds": 2,
+    "max_sentences_per_chunk": 8,
+    "max_total_sentences": 28,
+    "retrieve_top_n": 5,
+    "retrieve_max_pages": 5,
+    "retrieve_select_k": 3,
+    "min_safe_sentences": 2,
+    "out_dir": "outputs_qwen_full_20260429/analysis/reflective_bias_aware_rag_qwen7b_20260511_policy_v2"
+  }
+}

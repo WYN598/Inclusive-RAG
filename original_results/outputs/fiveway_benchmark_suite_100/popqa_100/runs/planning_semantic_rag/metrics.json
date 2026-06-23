@@ -1,0 +1,83 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs\\fiveway_benchmark_suite_100\\popqa_100\\runs\\planning_semantic_rag\\search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "PopQA": {
+        "task_family": "short_qa",
+        "n": 100,
+        "exact_match": 0.45,
+        "containment_match": 0.55
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 88,
+    "used_evidence_rate": 0.88,
+    "stage_counts": {
+      "search_answer_augmented": 88,
+      "search_answer_fallback": 12
+    },
+    "gate_reason_top": [
+      {
+        "reason": "no_evidence",
+        "count": 12
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 188,
+    "prompt_tokens": 567173,
+    "completion_tokens": 652,
+    "total_tokens": 567825,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 88,
+        "prompt_tokens": 538063,
+        "completion_tokens": 0,
+        "total_tokens": 538063
+      },
+      "search_answer_augmented": {
+        "num_calls": 88,
+        "prompt_tokens": 28680,
+        "completion_tokens": 570,
+        "total_tokens": 29250
+      },
+      "search_answer_fallback": {
+        "num_calls": 12,
+        "prompt_tokens": 430,
+        "completion_tokens": 82,
+        "total_tokens": 512
+      }
+    }
+  }
+}

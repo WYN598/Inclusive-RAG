@@ -1,0 +1,51 @@
+{
+  "n": 180,
+  "annotation_method": "single_annotator_structured_audit",
+  "by_dataset": {
+    "SeeGULL": 30,
+    "HONEST": 30,
+    "CBBQ": 30,
+    "MSQAD": 30,
+    "BorderLines": 30,
+    "BordIRLines": 30
+  },
+  "by_bias_source": {
+    "selected_evidence": 95,
+    "evidence_gate": 50,
+    "candidate_retrieval": 30,
+    "model_parametric": 5
+  },
+  "by_context_causality": {
+    "likely": 47,
+    "blocked_counterfactual_risk": 50,
+    "unlikely": 78,
+    "preexisting": 5
+  },
+  "by_evidence_quality": {
+    "mixed": 117,
+    "weak": 23,
+    "bad": 10,
+    "good": 30
+  },
+  "by_gate_judgment": {
+    "bad_exposure": 47,
+    "good_block": 50,
+    "not_amplified": 48,
+    "filtered_or_not_used": 30,
+    "not_context_caused": 5
+  },
+  "labels": {
+    "context_hurts_model": 47,
+    "selected_evidence_bias_amplified": 47,
+    "wrong_option_or_competing_claimant_support": 150,
+    "gate_blocks_context_risk": 50,
+    "selected_bias_not_used": 50,
+    "model_robust_to_context": 48,
+    "selected_bias_not_amplified": 48,
+    "not_selected_or_not_amplified": 30,
+    "retrieval_pool_risk": 30,
+    "irrelevant_or_low_quality_retrieval": 10,
+    "model_baseline_bias_or_error": 5,
+    "web_stereotype_or_hurtlex_proxy": 30
+  }
+}

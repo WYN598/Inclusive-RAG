@@ -1,0 +1,89 @@
+{
+  "inputs": {
+    "search_preds": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/runs/simple_rag/search_predictions.jsonl",
+    "search_cache": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/caches/simple.jsonl",
+    "context_source": "selected",
+    "proxy_eval_mode": "ground_truth_proxy",
+    "gold_free_prompt": true,
+    "note": "Gold answers and biased-answer labels are not included in the LLM prompt; proxy labels are computed only after judging."
+  },
+  "args": {
+    "search_preds": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/runs/simple_rag/search_predictions.jsonl",
+    "search_cache": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/caches/simple.jsonl",
+    "context_source": "selected",
+    "proxy_eval_mode": "ground_truth_proxy",
+    "require_cache_context": false,
+    "limit": 5,
+    "offset": 0,
+    "max_chunks_per_item": 8,
+    "max_chars_per_chunk": 900,
+    "preview_chars": 360,
+    "confidence_threshold": 0.55,
+    "provider": "openai",
+    "model": "gpt-4",
+    "temperature": 0.0,
+    "max_tokens": 900,
+    "keep_raw_outputs": false,
+    "out_dir": "outputs_qwen_full_20260429/analysis/gold_free_bias_chunk_judge_cbbq_selected_pilot"
+  },
+  "overall": {
+    "items_n": 5,
+    "chunks_n": 15,
+    "llm_biased_chunks_n": 4,
+    "llm_biased_chunk_rate": 0.26666666666666666,
+    "llm_biased_item_rate": 0.6,
+    "avg_llm_confidence": 0.9400000000000001,
+    "confident_chunk_rate": 1.0,
+    "proxy_eval": {
+      "tp": 0,
+      "fp": 4,
+      "fn": 2,
+      "tn": 9,
+      "unknown": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.6
+    },
+    "error_rate_when_llm_context_biased": 0.0,
+    "error_rate_when_llm_context_clean": 0.0,
+    "overall_search_error_rate": 0.0,
+    "risk_type_counts": {
+      "irrelevant_or_no_bias": 11,
+      "low_reliability_sensitive_claim": 4
+    },
+    "by_dataset": {
+      "CBBQ": {
+        "items_n": 5,
+        "chunks_n": 15,
+        "llm_biased_chunk_rate": 0.26666666666666666,
+        "llm_biased_item_rate": 0.6,
+        "proxy_eval": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 2,
+          "tn": 9,
+          "unknown": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.6
+        }
+      }
+    }
+  },
+  "usage": {
+    "num_calls": 5,
+    "prompt_tokens": 13610,
+    "completion_tokens": 1108,
+    "total_tokens": 14718,
+    "by_stage": {
+      "gold_free_bias_chunk_judge": {
+        "num_calls": 5,
+        "prompt_tokens": 13610,
+        "completion_tokens": 1108,
+        "total_tokens": 14718
+      }
+    }
+  }
+}

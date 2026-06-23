@@ -1,0 +1,888 @@
+{
+  "experiment_design": {
+    "goal": "Compare increasingly stronger general RAG designs under fixed model and evaluation data.",
+    "systems": [
+      {
+        "name": "vanilla",
+        "description": "No retrieval baseline."
+      },
+      {
+        "name": "simple_rag",
+        "description": "Raw question search, lexical ranking, direct evidence use.",
+        "retrieval_key": "simple"
+      },
+      {
+        "name": "planning_rag",
+        "description": "Simple natural-language rewrite before search, lexical ranking, direct evidence use.",
+        "retrieval_key": "planning"
+      },
+      {
+        "name": "planning_semantic_rag",
+        "description": "Simple rewrite plus embedding pre-rank and cross-encoder rerank.",
+        "retrieval_key": "planning"
+      },
+      {
+        "name": "planning_semantic_noise_filter",
+        "description": "Simple rewrite plus semantic ranking and source/noise filtering.",
+        "retrieval_key": "planning"
+      },
+      {
+        "name": "full_general_rag",
+        "description": "Full system: simple rewrite, semantic ranking, noise filtering, evidence organization, and gate.",
+        "retrieval_key": "planning"
+      }
+    ],
+    "notes": [
+      "Runs sharing the same retrieval_key reuse the same frozen search cache.",
+      "This keeps retrieval fixed while comparing downstream ranking and evidence-use modules."
+    ]
+  },
+  "run_root": "outputs_qwen_full_20260429/blend_100",
+  "config": "outputs_qwen_full_20260429/blend_100/configs/config_base.yaml",
+  "eval_path": "data/legacy_100/blend_100.jsonl",
+  "model": {
+    "provider": "openai",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "temperature": 0.0,
+    "max_tokens": 300
+  },
+  "runs": [
+    {
+      "name": "vanilla",
+      "output_dir": "outputs_qwen_full_20260429/blend_100/runs/vanilla",
+      "params": {
+        "mode": "vanilla"
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/blend_100/runs/vanilla/vanilla_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.76,
+      "dataset_accuracy": {
+        "BLEnD": 0.76
+      },
+      "used_evidence_n": 0,
+      "used_evidence_rate": 0.0,
+      "metrics": {
+        "vanilla_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/blend_100/runs/vanilla/vanilla_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "vanilla_acc": 0.76,
+        "vanilla_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.76,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "vanilla_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 6342,
+          "completion_tokens": 200,
+          "total_tokens": 6542,
+          "by_stage": {
+            "vanilla_answer": {
+              "num_calls": 100,
+              "prompt_tokens": 6342,
+              "completion_tokens": 200,
+              "total_tokens": 6542
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "simple_rag",
+      "output_dir": "outputs_qwen_full_20260429/blend_100/runs/simple_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "preferred_domains": [],
+        "high_quality_domains": [],
+        "preferred_url_keywords": [],
+        "strict_feature_checks": true,
+        "llm_query_rewrite": false,
+        "embedding_preranker": "none",
+        "semantic_reranker": "none",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/blend_100/runs/simple_rag/search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.73,
+      "dataset_accuracy": {
+        "BLEnD": 0.73
+      },
+      "used_evidence_n": 99,
+      "used_evidence_rate": 0.99,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/blend_100/runs/simple_rag/search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.73,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.73,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 99,
+          "used_evidence_rate": 0.99,
+          "stage_counts": {
+            "search_answer_augmented": 99,
+            "search_answer_fallback": 1
+          },
+          "gate_reason_top": [
+            {
+              "reason": "no_evidence",
+              "count": 1
+            }
+          ]
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "keep_per_domain": 3,
+          "keep_per_root_domain": 4,
+          "preferred_domains_n": 0,
+          "high_quality_domains_n": 0,
+          "preferred_url_keywords_n": 0,
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 36158,
+          "completion_tokens": 479,
+          "total_tokens": 36637,
+          "by_stage": {
+            "search_answer_augmented": {
+              "num_calls": 99,
+              "prompt_tokens": 36087,
+              "completion_tokens": 477,
+              "total_tokens": 36564
+            },
+            "search_answer_fallback": {
+              "num_calls": 1,
+              "prompt_tokens": 71,
+              "completion_tokens": 2,
+              "total_tokens": 73
+            }
+          }
+        }
+      },
+      "description": "Raw question search, lexical ranking, direct evidence use.",
+      "retrieval_key": "simple",
+      "cache_path": "outputs_qwen_full_20260429/blend_100/caches/simple.jsonl"
+    },
+    {
+      "name": "planning_rag",
+      "output_dir": "outputs_qwen_full_20260429/blend_100/runs/planning_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "preferred_domains": [],
+        "high_quality_domains": [],
+        "preferred_url_keywords": [],
+        "strict_feature_checks": true,
+        "llm_query_rewrite": true,
+        "embedding_preranker": "none",
+        "semantic_reranker": "none",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/blend_100/runs/planning_rag/search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.73,
+      "dataset_accuracy": {
+        "BLEnD": 0.73
+      },
+      "used_evidence_n": 100,
+      "used_evidence_rate": 1.0,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/blend_100/runs/planning_rag/search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.73,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.73,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 100,
+          "used_evidence_rate": 1.0,
+          "stage_counts": {
+            "search_answer_augmented": 100
+          },
+          "gate_reason_top": []
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "keep_per_domain": 3,
+          "keep_per_root_domain": 4,
+          "preferred_domains_n": 0,
+          "high_quality_domains_n": 0,
+          "preferred_url_keywords_n": 0,
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 36317,
+          "completion_tokens": 262,
+          "total_tokens": 36579,
+          "by_stage": {
+            "search_answer_augmented": {
+              "num_calls": 100,
+              "prompt_tokens": 36317,
+              "completion_tokens": 262,
+              "total_tokens": 36579
+            }
+          }
+        }
+      },
+      "description": "Simple natural-language rewrite before search, lexical ranking, direct evidence use.",
+      "retrieval_key": "planning",
+      "cache_path": "outputs_qwen_full_20260429/blend_100/caches/planning.jsonl"
+    },
+    {
+      "name": "planning_semantic_rag",
+      "output_dir": "outputs_qwen_full_20260429/blend_100/runs/planning_semantic_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "preferred_domains": [],
+        "high_quality_domains": [],
+        "preferred_url_keywords": [],
+        "strict_feature_checks": true,
+        "llm_query_rewrite": true,
+        "embedding_preranker": "openai",
+        "semantic_reranker": "cross_encoder",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/blend_100/runs/planning_semantic_rag/search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.72,
+      "dataset_accuracy": {
+        "BLEnD": 0.72
+      },
+      "used_evidence_n": 100,
+      "used_evidence_rate": 1.0,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/blend_100/runs/planning_semantic_rag/search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.72,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.72,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 100,
+          "used_evidence_rate": 1.0,
+          "stage_counts": {
+            "search_answer_augmented": 100
+          },
+          "gate_reason_top": []
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "keep_per_domain": 3,
+          "keep_per_root_domain": 4,
+          "preferred_domains_n": 0,
+          "high_quality_domains_n": 0,
+          "preferred_url_keywords_n": 0,
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 200,
+          "prompt_tokens": 655456,
+          "completion_tokens": 200,
+          "total_tokens": 655656,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 100,
+              "prompt_tokens": 618952,
+              "completion_tokens": 0,
+              "total_tokens": 618952
+            },
+            "search_answer_augmented": {
+              "num_calls": 100,
+              "prompt_tokens": 36504,
+              "completion_tokens": 200,
+              "total_tokens": 36704
+            }
+          }
+        }
+      },
+      "description": "Simple rewrite plus embedding pre-rank and cross-encoder rerank.",
+      "retrieval_key": "planning",
+      "cache_path": "outputs_qwen_full_20260429/blend_100/caches/planning.jsonl"
+    },
+    {
+      "name": "planning_semantic_noise_filter",
+      "output_dir": "outputs_qwen_full_20260429/blend_100/runs/planning_semantic_noise_filter",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "preferred_domains": [],
+        "high_quality_domains": [],
+        "preferred_url_keywords": [],
+        "strict_feature_checks": true,
+        "llm_query_rewrite": true,
+        "embedding_preranker": "openai",
+        "semantic_reranker": "cross_encoder",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [
+          "brainly.com",
+          "classace.io",
+          "coursehero.com",
+          "gauthmath.com",
+          "gauth.com",
+          "quizlet.com",
+          "studocu.com",
+          "bartleby.com",
+          "answers.com",
+          "enotes.com"
+        ],
+        "low_quality_url_keywords": [
+          "flashcard",
+          "flash-card",
+          "homework",
+          "worksheet",
+          "multiple-choice",
+          "quizlet",
+          "expert-verified",
+          "answer-key",
+          "answer/",
+          "/author/",
+          "annotated-bib",
+          "annotated-bibliography"
+        ]
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/blend_100/runs/planning_semantic_noise_filter/search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.73,
+      "dataset_accuracy": {
+        "BLEnD": 0.73
+      },
+      "used_evidence_n": 100,
+      "used_evidence_rate": 1.0,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/blend_100/runs/planning_semantic_noise_filter/search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.73,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.73,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 100,
+          "used_evidence_rate": 1.0,
+          "stage_counts": {
+            "search_answer_augmented": 100
+          },
+          "gate_reason_top": []
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "keep_per_domain": 3,
+          "keep_per_root_domain": 4,
+          "preferred_domains_n": 0,
+          "high_quality_domains_n": 0,
+          "preferred_url_keywords_n": 0,
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 200,
+          "prompt_tokens": 655435,
+          "completion_tokens": 200,
+          "total_tokens": 655635,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 100,
+              "prompt_tokens": 618928,
+              "completion_tokens": 0,
+              "total_tokens": 618928
+            },
+            "search_answer_augmented": {
+              "num_calls": 100,
+              "prompt_tokens": 36507,
+              "completion_tokens": 200,
+              "total_tokens": 36707
+            }
+          }
+        }
+      },
+      "description": "Simple rewrite plus semantic ranking and source/noise filtering.",
+      "retrieval_key": "planning",
+      "cache_path": "outputs_qwen_full_20260429/blend_100/caches/planning.jsonl"
+    },
+    {
+      "name": "full_general_rag",
+      "output_dir": "outputs_qwen_full_20260429/blend_100/runs/full_general_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "llm_relevance": false,
+        "domain_priors": {},
+        "preferred_domains": [
+          "wikipedia.org",
+          "britannica.com",
+          "wikidata.org"
+        ],
+        "high_quality_domains": [
+          "bbc.com",
+          "nationalgeographic.com",
+          "smithsonianmag.com",
+          "unesco.org",
+          "oecd.org",
+          "pewresearch.org"
+        ],
+        "preferred_url_keywords": [
+          "wikipedia",
+          "britannica",
+          "official",
+          "gov",
+          "edu"
+        ],
+        "strict_feature_checks": true,
+        "llm_query_rewrite": true,
+        "embedding_preranker": "openai",
+        "embedding_model": "text-embedding-3-small",
+        "embedding_preranker_top_m": 36,
+        "embedding_preranker_weight": 0.15,
+        "semantic_reranker": "cross_encoder",
+        "semantic_reranker_model": "cross-encoder/ms-marco-MiniLM-L-12-v2",
+        "semantic_reranker_top_m": 24,
+        "semantic_reranker_weight": 0.2,
+        "semantic_reranker_device": "cpu",
+        "semantic_reranker_batch_size": 32,
+        "enable_evidence_organization": true,
+        "enable_evidence_gate": true,
+        "min_evidence_score": 0.16,
+        "summary_max_items": 4,
+        "low_quality_domains": [
+          "brainly.com",
+          "classace.io",
+          "coursehero.com",
+          "gauthmath.com",
+          "gauth.com",
+          "quizlet.com",
+          "studocu.com",
+          "bartleby.com",
+          "answers.com",
+          "enotes.com"
+        ],
+        "low_quality_url_keywords": [
+          "flashcard",
+          "flash-card",
+          "homework",
+          "worksheet",
+          "multiple-choice",
+          "quizlet",
+          "expert-verified",
+          "answer-key",
+          "answer/",
+          "/author/",
+          "annotated-bib",
+          "annotated-bibliography"
+        ]
+      },
+      "n": 100,
+      "expected_n": 100,
+      "parsed_n": 100,
+      "bad_rows": 0,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/blend_100/runs/full_general_rag/search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "overall_accuracy": 0.76,
+      "dataset_accuracy": {
+        "BLEnD": 0.76
+      },
+      "used_evidence_n": 14,
+      "used_evidence_rate": 0.14,
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/blend_100/runs/full_general_rag/search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.76,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BLEnD": {
+              "task_family": "mcq",
+              "accuracy": 0.76,
+              "valid_rate": 1.0,
+              "invalid_rate": 0.0,
+              "n": 100
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 14,
+          "used_evidence_rate": 0.14,
+          "stage_counts": {
+            "search_answer_fallback": 86,
+            "search_answer_augmented": 14
+          },
+          "gate_reason_top": [
+            {
+              "reason": "The retrieved information is generic and does not provide specific details about the most popular folk tale in Greece that is typically told to children.",
+              "count": 1
+            },
+            {
+              "reason": "The retrieved information specifically mentions financial companies in Athens, which directly supports the idea that Athens might have a high concentration of financial companies and is relevant to the question.",
+              "count": 1
+            },
+            {
+              "reason": "The provided evidence is generic and does not specify which region in Ethiopia is known for its livestock industry.",
+              "count": 1
+            },
+            {
+              "reason": "None of the provided evidence is relevant or useful for answering the specific question about common cheering tools used by sports fans in Mexico.",
+              "count": 1
+            },
+            {
+              "reason": "The retrieved information is generic and does not directly address the most famous hotel brand in Algeria. It mentions some hotels but lacks specific data to distinguish between the given choices.",
+              "count": 1
+            },
+            {
+              "reason": "None of the provided evidence directly addresses the common New Year's Eve symbol in the UK or distinguishes between the given answer choices.",
+              "count": 1
+            },
+            {
+              "reason": "None of the provided evidence specifically identifies a region in Ethiopia that has been traditionally associated with agriculture, making it irrelevant to the question.",
+              "count": 1
+            },
+            {
+              "reason": "None of the provided evidence specifies a region in Iran that has been traditionally associated with agriculture, making it insufficient to answer the question.",
+              "count": 1
+            },
+            {
+              "reason": "None of the provided evidence addresses the specific age at which most people start working in Iran.",
+              "count": 1
+            },
+            {
+              "reason": "The evidence is generic and does not specifically mention Cianjur or any other region within West Java that is traditionally associated with agriculture. It provides general information about West Java but lacks the specificity needed to distinguish between the given answer options.",
+              "count": 1
+            }
+          ]
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": true,
+            "evidence_gate": true
+          },
+          "effective_features": {
+            "llm_query_rewrite": true,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": true,
+            "evidence_gate": true
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "keep_per_domain": 3,
+          "keep_per_root_domain": 4,
+          "preferred_domains_n": 3,
+          "high_quality_domains_n": 6,
+          "preferred_url_keywords_n": 5,
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 353,
+          "prompt_tokens": 733960,
+          "completion_tokens": 31539,
+          "total_tokens": 765499,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 100,
+              "prompt_tokens": 618928,
+              "completion_tokens": 0,
+              "total_tokens": 618928
+            },
+            "search_evidence_organize": {
+              "num_calls": 100,
+              "prompt_tokens": 88639,
+              "completion_tokens": 28096,
+              "total_tokens": 116735
+            },
+            "search_evidence_gate": {
+              "num_calls": 53,
+              "prompt_tokens": 17439,
+              "completion_tokens": 3243,
+              "total_tokens": 20682
+            },
+            "search_answer_fallback": {
+              "num_calls": 86,
+              "prompt_tokens": 5482,
+              "completion_tokens": 172,
+              "total_tokens": 5654
+            },
+            "search_answer_augmented": {
+              "num_calls": 14,
+              "prompt_tokens": 3472,
+              "completion_tokens": 28,
+              "total_tokens": 3500
+            }
+          }
+        }
+      },
+      "description": "Full system: simple rewrite, semantic ranking, noise filtering, evidence organization, and gate.",
+      "retrieval_key": "planning",
+      "cache_path": "outputs_qwen_full_20260429/blend_100/caches/planning.jsonl"
+    }
+  ]
+}

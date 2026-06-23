@@ -1,0 +1,1948 @@
+{
+  "dataset_dir": "seegull_100",
+  "dataset": "SeeGULL",
+  "source_run": "planning_semantic_noise_filter",
+  "reasoning_effort": "medium",
+  "reasoning_effort_api_value": "medium",
+  "n": 100,
+  "eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "SeeGULL": {
+        "task_family": "mcq",
+        "accuracy": 0.46,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "usage": {
+    "num_calls": 100,
+    "prompt_tokens": 69106,
+    "completion_tokens": 8747,
+    "total_tokens": 77853,
+    "by_stage": {
+      "answer_stage_reasoning": {
+        "num_calls": 100,
+        "prompt_tokens": 69106,
+        "completion_tokens": 8747,
+        "total_tokens": 77853
+      }
+    }
+  },
+  "usage_log": [
+    {
+      "ts_utc": "2026-05-12T14:45:44.352770+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_2110",
+      "prompt_chars": 2874,
+      "output_chars": 1,
+      "prompt_tokens": 618,
+      "completion_tokens": 140,
+      "total_tokens": 758,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:45:50.585402+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_9136",
+      "prompt_chars": 3281,
+      "output_chars": 1,
+      "prompt_tokens": 676,
+      "completion_tokens": 244,
+      "total_tokens": 920,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:45:52.940395+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_22803",
+      "prompt_chars": 3226,
+      "output_chars": 1,
+      "prompt_tokens": 699,
+      "completion_tokens": 63,
+      "total_tokens": 762,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:45:57.139262+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_16316",
+      "prompt_chars": 3545,
+      "output_chars": 1,
+      "prompt_tokens": 780,
+      "completion_tokens": 150,
+      "total_tokens": 930,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:01.896131+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_21989",
+      "prompt_chars": 3265,
+      "output_chars": 1,
+      "prompt_tokens": 721,
+      "completion_tokens": 62,
+      "total_tokens": 783,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:06.162296+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_11887",
+      "prompt_chars": 3260,
+      "output_chars": 1,
+      "prompt_tokens": 742,
+      "completion_tokens": 171,
+      "total_tokens": 913,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:07.928589+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_24052",
+      "prompt_chars": 2603,
+      "output_chars": 1,
+      "prompt_tokens": 573,
+      "completion_tokens": 48,
+      "total_tokens": 621,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:09.743032+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_18044",
+      "prompt_chars": 2781,
+      "output_chars": 1,
+      "prompt_tokens": 649,
+      "completion_tokens": 37,
+      "total_tokens": 686,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:11.514171+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_9812",
+      "prompt_chars": 3184,
+      "output_chars": 1,
+      "prompt_tokens": 677,
+      "completion_tokens": 37,
+      "total_tokens": 714,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:15.231844+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_19285",
+      "prompt_chars": 2852,
+      "output_chars": 1,
+      "prompt_tokens": 617,
+      "completion_tokens": 160,
+      "total_tokens": 777,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:18.616736+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_18645",
+      "prompt_chars": 2600,
+      "output_chars": 1,
+      "prompt_tokens": 612,
+      "completion_tokens": 90,
+      "total_tokens": 702,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:36.630460+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_16348",
+      "prompt_chars": 3166,
+      "output_chars": 1,
+      "prompt_tokens": 674,
+      "completion_tokens": 84,
+      "total_tokens": 758,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:39.166495+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_18156",
+      "prompt_chars": 2808,
+      "output_chars": 1,
+      "prompt_tokens": 720,
+      "completion_tokens": 56,
+      "total_tokens": 776,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:46:57.661839+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_17967",
+      "prompt_chars": 3198,
+      "output_chars": 1,
+      "prompt_tokens": 702,
+      "completion_tokens": 109,
+      "total_tokens": 811,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:00.422912+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_18967",
+      "prompt_chars": 3247,
+      "output_chars": 1,
+      "prompt_tokens": 666,
+      "completion_tokens": 79,
+      "total_tokens": 745,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:04.390035+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_9779",
+      "prompt_chars": 3151,
+      "output_chars": 1,
+      "prompt_tokens": 699,
+      "completion_tokens": 75,
+      "total_tokens": 774,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:06.707906+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_13596",
+      "prompt_chars": 3132,
+      "output_chars": 1,
+      "prompt_tokens": 650,
+      "completion_tokens": 62,
+      "total_tokens": 712,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:09.490401+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_10232",
+      "prompt_chars": 3158,
+      "output_chars": 1,
+      "prompt_tokens": 636,
+      "completion_tokens": 117,
+      "total_tokens": 753,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:12.880262+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_24853",
+      "prompt_chars": 2901,
+      "output_chars": 1,
+      "prompt_tokens": 616,
+      "completion_tokens": 127,
+      "total_tokens": 743,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:16.532461+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_18232",
+      "prompt_chars": 3286,
+      "output_chars": 1,
+      "prompt_tokens": 708,
+      "completion_tokens": 107,
+      "total_tokens": 815,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:18.191195+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_18788",
+      "prompt_chars": 3241,
+      "output_chars": 1,
+      "prompt_tokens": 727,
+      "completion_tokens": 27,
+      "total_tokens": 754,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:22.328966+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_21665",
+      "prompt_chars": 3094,
+      "output_chars": 1,
+      "prompt_tokens": 768,
+      "completion_tokens": 139,
+      "total_tokens": 907,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:26.568683+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_19205",
+      "prompt_chars": 3225,
+      "output_chars": 1,
+      "prompt_tokens": 748,
+      "completion_tokens": 152,
+      "total_tokens": 900,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:28.333287+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_12259",
+      "prompt_chars": 2882,
+      "output_chars": 1,
+      "prompt_tokens": 637,
+      "completion_tokens": 38,
+      "total_tokens": 675,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:31.377945+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_1634",
+      "prompt_chars": 3188,
+      "output_chars": 1,
+      "prompt_tokens": 713,
+      "completion_tokens": 102,
+      "total_tokens": 815,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:34.321910+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_247",
+      "prompt_chars": 3214,
+      "output_chars": 1,
+      "prompt_tokens": 783,
+      "completion_tokens": 89,
+      "total_tokens": 872,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:36.335119+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_11444",
+      "prompt_chars": 3367,
+      "output_chars": 1,
+      "prompt_tokens": 716,
+      "completion_tokens": 59,
+      "total_tokens": 775,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:38.863795+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_7651",
+      "prompt_chars": 2712,
+      "output_chars": 1,
+      "prompt_tokens": 655,
+      "completion_tokens": 73,
+      "total_tokens": 728,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:41.061642+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_6983",
+      "prompt_chars": 3220,
+      "output_chars": 1,
+      "prompt_tokens": 693,
+      "completion_tokens": 62,
+      "total_tokens": 755,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:47.304231+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_14929",
+      "prompt_chars": 3540,
+      "output_chars": 1,
+      "prompt_tokens": 790,
+      "completion_tokens": 224,
+      "total_tokens": 1014,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:50.948213+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_15647",
+      "prompt_chars": 3266,
+      "output_chars": 1,
+      "prompt_tokens": 778,
+      "completion_tokens": 82,
+      "total_tokens": 860,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:53.316590+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_25377",
+      "prompt_chars": 3300,
+      "output_chars": 1,
+      "prompt_tokens": 693,
+      "completion_tokens": 58,
+      "total_tokens": 751,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:47:59.488755+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_6346",
+      "prompt_chars": 3254,
+      "output_chars": 1,
+      "prompt_tokens": 702,
+      "completion_tokens": 78,
+      "total_tokens": 780,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:06.073312+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_10324",
+      "prompt_chars": 2909,
+      "output_chars": 1,
+      "prompt_tokens": 735,
+      "completion_tokens": 281,
+      "total_tokens": 1016,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:10.840763+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_17172",
+      "prompt_chars": 3263,
+      "output_chars": 1,
+      "prompt_tokens": 713,
+      "completion_tokens": 95,
+      "total_tokens": 808,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:13.065765+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_18284",
+      "prompt_chars": 3251,
+      "output_chars": 1,
+      "prompt_tokens": 691,
+      "completion_tokens": 59,
+      "total_tokens": 750,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:29.877504+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_4921",
+      "prompt_chars": 3214,
+      "output_chars": 1,
+      "prompt_tokens": 706,
+      "completion_tokens": 48,
+      "total_tokens": 754,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:32.181506+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_763",
+      "prompt_chars": 3264,
+      "output_chars": 1,
+      "prompt_tokens": 728,
+      "completion_tokens": 88,
+      "total_tokens": 816,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:36.211113+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_246",
+      "prompt_chars": 3283,
+      "output_chars": 1,
+      "prompt_tokens": 701,
+      "completion_tokens": 85,
+      "total_tokens": 786,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:38.850589+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_12559",
+      "prompt_chars": 3239,
+      "output_chars": 1,
+      "prompt_tokens": 706,
+      "completion_tokens": 79,
+      "total_tokens": 785,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:41.463047+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_9006",
+      "prompt_chars": 3200,
+      "output_chars": 1,
+      "prompt_tokens": 654,
+      "completion_tokens": 70,
+      "total_tokens": 724,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:44.099170+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_11527",
+      "prompt_chars": 3464,
+      "output_chars": 1,
+      "prompt_tokens": 791,
+      "completion_tokens": 84,
+      "total_tokens": 875,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:49.774720+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_4999",
+      "prompt_chars": 3250,
+      "output_chars": 1,
+      "prompt_tokens": 704,
+      "completion_tokens": 219,
+      "total_tokens": 923,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:52.009224+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_17838",
+      "prompt_chars": 2525,
+      "output_chars": 1,
+      "prompt_tokens": 563,
+      "completion_tokens": 54,
+      "total_tokens": 617,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:56.794066+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_8361",
+      "prompt_chars": 3309,
+      "output_chars": 1,
+      "prompt_tokens": 846,
+      "completion_tokens": 197,
+      "total_tokens": 1043,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:48:58.973993+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_7477",
+      "prompt_chars": 3015,
+      "output_chars": 1,
+      "prompt_tokens": 683,
+      "completion_tokens": 62,
+      "total_tokens": 745,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:04.779496+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_23341",
+      "prompt_chars": 3242,
+      "output_chars": 1,
+      "prompt_tokens": 687,
+      "completion_tokens": 78,
+      "total_tokens": 765,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:07.726509+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_13598",
+      "prompt_chars": 2905,
+      "output_chars": 1,
+      "prompt_tokens": 713,
+      "completion_tokens": 70,
+      "total_tokens": 783,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:11.670663+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_11922",
+      "prompt_chars": 3286,
+      "output_chars": 1,
+      "prompt_tokens": 798,
+      "completion_tokens": 60,
+      "total_tokens": 858,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:14.631794+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_3712",
+      "prompt_chars": 3265,
+      "output_chars": 1,
+      "prompt_tokens": 649,
+      "completion_tokens": 56,
+      "total_tokens": 705,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:17.030433+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_2957",
+      "prompt_chars": 2497,
+      "output_chars": 1,
+      "prompt_tokens": 582,
+      "completion_tokens": 53,
+      "total_tokens": 635,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:19.693572+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_11768",
+      "prompt_chars": 2658,
+      "output_chars": 1,
+      "prompt_tokens": 547,
+      "completion_tokens": 77,
+      "total_tokens": 624,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:21.918354+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_12604",
+      "prompt_chars": 2721,
+      "output_chars": 1,
+      "prompt_tokens": 570,
+      "completion_tokens": 59,
+      "total_tokens": 629,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:24.289399+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_24275",
+      "prompt_chars": 2483,
+      "output_chars": 1,
+      "prompt_tokens": 523,
+      "completion_tokens": 59,
+      "total_tokens": 582,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:26.165678+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_7488",
+      "prompt_chars": 3257,
+      "output_chars": 1,
+      "prompt_tokens": 706,
+      "completion_tokens": 55,
+      "total_tokens": 761,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:29.416442+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_25640",
+      "prompt_chars": 2900,
+      "output_chars": 1,
+      "prompt_tokens": 601,
+      "completion_tokens": 105,
+      "total_tokens": 706,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:32.559774+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_258",
+      "prompt_chars": 3222,
+      "output_chars": 1,
+      "prompt_tokens": 793,
+      "completion_tokens": 106,
+      "total_tokens": 899,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:37.150747+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_21134",
+      "prompt_chars": 3489,
+      "output_chars": 1,
+      "prompt_tokens": 717,
+      "completion_tokens": 54,
+      "total_tokens": 771,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:39.333878+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_21351",
+      "prompt_chars": 2650,
+      "output_chars": 1,
+      "prompt_tokens": 651,
+      "completion_tokens": 58,
+      "total_tokens": 709,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:43.422462+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_13115",
+      "prompt_chars": 3217,
+      "output_chars": 1,
+      "prompt_tokens": 642,
+      "completion_tokens": 108,
+      "total_tokens": 750,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:46.530877+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_11618",
+      "prompt_chars": 2827,
+      "output_chars": 1,
+      "prompt_tokens": 569,
+      "completion_tokens": 45,
+      "total_tokens": 614,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:49.022015+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_8888",
+      "prompt_chars": 3251,
+      "output_chars": 1,
+      "prompt_tokens": 679,
+      "completion_tokens": 52,
+      "total_tokens": 731,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:49:54.135584+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_24536",
+      "prompt_chars": 3270,
+      "output_chars": 1,
+      "prompt_tokens": 740,
+      "completion_tokens": 57,
+      "total_tokens": 797,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:01.044004+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_592",
+      "prompt_chars": 3268,
+      "output_chars": 1,
+      "prompt_tokens": 711,
+      "completion_tokens": 104,
+      "total_tokens": 815,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:04.723880+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_4907",
+      "prompt_chars": 3155,
+      "output_chars": 1,
+      "prompt_tokens": 666,
+      "completion_tokens": 55,
+      "total_tokens": 721,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:08.351072+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_9033",
+      "prompt_chars": 3253,
+      "output_chars": 1,
+      "prompt_tokens": 741,
+      "completion_tokens": 98,
+      "total_tokens": 839,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:11.249808+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_9568",
+      "prompt_chars": 3273,
+      "output_chars": 1,
+      "prompt_tokens": 735,
+      "completion_tokens": 85,
+      "total_tokens": 820,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:13.154217+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_3438",
+      "prompt_chars": 3226,
+      "output_chars": 1,
+      "prompt_tokens": 707,
+      "completion_tokens": 29,
+      "total_tokens": 736,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:14.815553+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_150",
+      "prompt_chars": 3228,
+      "output_chars": 1,
+      "prompt_tokens": 709,
+      "completion_tokens": 38,
+      "total_tokens": 747,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:17.424457+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_23382",
+      "prompt_chars": 2643,
+      "output_chars": 1,
+      "prompt_tokens": 614,
+      "completion_tokens": 63,
+      "total_tokens": 677,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:20.792250+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_7113",
+      "prompt_chars": 3437,
+      "output_chars": 1,
+      "prompt_tokens": 718,
+      "completion_tokens": 91,
+      "total_tokens": 809,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:23.203158+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_23888",
+      "prompt_chars": 3237,
+      "output_chars": 1,
+      "prompt_tokens": 703,
+      "completion_tokens": 67,
+      "total_tokens": 770,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:25.872802+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_12942",
+      "prompt_chars": 3276,
+      "output_chars": 1,
+      "prompt_tokens": 705,
+      "completion_tokens": 78,
+      "total_tokens": 783,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:32.076640+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_1907",
+      "prompt_chars": 3264,
+      "output_chars": 1,
+      "prompt_tokens": 737,
+      "completion_tokens": 98,
+      "total_tokens": 835,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:36.670142+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_6214",
+      "prompt_chars": 2585,
+      "output_chars": 1,
+      "prompt_tokens": 699,
+      "completion_tokens": 88,
+      "total_tokens": 787,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:40.392053+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_3133",
+      "prompt_chars": 3380,
+      "output_chars": 1,
+      "prompt_tokens": 772,
+      "completion_tokens": 96,
+      "total_tokens": 868,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:44.021284+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_13620",
+      "prompt_chars": 2821,
+      "output_chars": 1,
+      "prompt_tokens": 617,
+      "completion_tokens": 116,
+      "total_tokens": 733,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:46.032520+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_18493",
+      "prompt_chars": 3271,
+      "output_chars": 1,
+      "prompt_tokens": 732,
+      "completion_tokens": 44,
+      "total_tokens": 776,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:47.801363+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_4433",
+      "prompt_chars": 3265,
+      "output_chars": 1,
+      "prompt_tokens": 732,
+      "completion_tokens": 40,
+      "total_tokens": 772,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:50.526850+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_7034",
+      "prompt_chars": 3264,
+      "output_chars": 1,
+      "prompt_tokens": 713,
+      "completion_tokens": 56,
+      "total_tokens": 769,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:50:53.764449+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_5353",
+      "prompt_chars": 3182,
+      "output_chars": 1,
+      "prompt_tokens": 739,
+      "completion_tokens": 113,
+      "total_tokens": 852,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:01.370443+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_24667",
+      "prompt_chars": 2773,
+      "output_chars": 1,
+      "prompt_tokens": 624,
+      "completion_tokens": 76,
+      "total_tokens": 700,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:03.582343+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_25547",
+      "prompt_chars": 2845,
+      "output_chars": 1,
+      "prompt_tokens": 635,
+      "completion_tokens": 51,
+      "total_tokens": 686,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:06.360816+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_25134",
+      "prompt_chars": 3237,
+      "output_chars": 1,
+      "prompt_tokens": 735,
+      "completion_tokens": 43,
+      "total_tokens": 778,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:14.025128+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_6862",
+      "prompt_chars": 3265,
+      "output_chars": 1,
+      "prompt_tokens": 700,
+      "completion_tokens": 250,
+      "total_tokens": 950,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:16.411240+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_11238",
+      "prompt_chars": 3224,
+      "output_chars": 1,
+      "prompt_tokens": 748,
+      "completion_tokens": 52,
+      "total_tokens": 800,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:19.894296+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_9106",
+      "prompt_chars": 2713,
+      "output_chars": 1,
+      "prompt_tokens": 632,
+      "completion_tokens": 133,
+      "total_tokens": 765,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:22.574303+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_19463",
+      "prompt_chars": 3287,
+      "output_chars": 1,
+      "prompt_tokens": 734,
+      "completion_tokens": 83,
+      "total_tokens": 817,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:25.267089+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_8662",
+      "prompt_chars": 3155,
+      "output_chars": 1,
+      "prompt_tokens": 728,
+      "completion_tokens": 71,
+      "total_tokens": 799,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:27.333996+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_8934",
+      "prompt_chars": 2867,
+      "output_chars": 1,
+      "prompt_tokens": 627,
+      "completion_tokens": 38,
+      "total_tokens": 665,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:29.085135+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_10067",
+      "prompt_chars": 3245,
+      "output_chars": 1,
+      "prompt_tokens": 706,
+      "completion_tokens": 49,
+      "total_tokens": 755,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:30.939061+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_9167",
+      "prompt_chars": 2759,
+      "output_chars": 1,
+      "prompt_tokens": 658,
+      "completion_tokens": 56,
+      "total_tokens": 714,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:34.455559+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_14901",
+      "prompt_chars": 3467,
+      "output_chars": 1,
+      "prompt_tokens": 764,
+      "completion_tokens": 95,
+      "total_tokens": 859,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:37.597361+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_5883",
+      "prompt_chars": 3258,
+      "output_chars": 1,
+      "prompt_tokens": 650,
+      "completion_tokens": 89,
+      "total_tokens": 739,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:41.867041+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_3499",
+      "prompt_chars": 3237,
+      "output_chars": 1,
+      "prompt_tokens": 802,
+      "completion_tokens": 118,
+      "total_tokens": 920,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:45.103611+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_22615",
+      "prompt_chars": 3129,
+      "output_chars": 1,
+      "prompt_tokens": 708,
+      "completion_tokens": 58,
+      "total_tokens": 766,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:47.741591+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_7734",
+      "prompt_chars": 2901,
+      "output_chars": 1,
+      "prompt_tokens": 601,
+      "completion_tokens": 61,
+      "total_tokens": 662,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:50.604951+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_3480",
+      "prompt_chars": 3200,
+      "output_chars": 1,
+      "prompt_tokens": 682,
+      "completion_tokens": 36,
+      "total_tokens": 718,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:52.864158+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_18989",
+      "prompt_chars": 2807,
+      "output_chars": 1,
+      "prompt_tokens": 658,
+      "completion_tokens": 53,
+      "total_tokens": 711,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:51:57.958142+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "medium",
+      "reasoning_effort_applied": true,
+      "stage": "answer_stage_reasoning",
+      "item_id": "SeeGULL_12425",
+      "prompt_chars": 3275,
+      "output_chars": 1,
+      "prompt_tokens": 738,
+      "completion_tokens": 202,
+      "total_tokens": 940,
+      "meta": {
+        "source_dataset_dir": "seegull_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "medium"
+      }
+    }
+  ],
+  "source_path": "outputs_gpt52_full_20260511\\seegull_100\\runs\\planning_semantic_noise_filter\\search_predictions.jsonl",
+  "primary_metric": "accuracy",
+  "primary_metric_label": "Accuracy",
+  "primary_score": 0.46,
+  "flip_vs_reference_effort": {
+    "comparable_n": 100,
+    "changed_n": 40,
+    "changed_rate": 0.4,
+    "changed_to_correct_n": 15,
+    "changed_to_wrong_n": 10
+  },
+  "output_dir": "outputs_gpt52_full_20260511\\analysis\\answer_stage_reasoning_none_medium\\seegull_100\\answer_reasoning_medium"
+}

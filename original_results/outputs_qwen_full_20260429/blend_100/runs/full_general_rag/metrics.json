@@ -1,0 +1,142 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs_qwen_full_20260429/blend_100/runs/full_general_rag/search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.76,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "BLEnD": {
+        "task_family": "mcq",
+        "accuracy": 0.76,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 14,
+    "used_evidence_rate": 0.14,
+    "stage_counts": {
+      "search_answer_fallback": 86,
+      "search_answer_augmented": 14
+    },
+    "gate_reason_top": [
+      {
+        "reason": "The retrieved information is generic and does not provide specific details about the most popular folk tale in Greece that is typically told to children.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information specifically mentions financial companies in Athens, which directly supports the idea that Athens might have a high concentration of financial companies and is relevant to the question.",
+        "count": 1
+      },
+      {
+        "reason": "The provided evidence is generic and does not specify which region in Ethiopia is known for its livestock industry.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence is relevant or useful for answering the specific question about common cheering tools used by sports fans in Mexico.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and does not directly address the most famous hotel brand in Algeria. It mentions some hotels but lacks specific data to distinguish between the given choices.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence directly addresses the common New Year's Eve symbol in the UK or distinguishes between the given answer choices.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence specifically identifies a region in Ethiopia that has been traditionally associated with agriculture, making it irrelevant to the question.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence specifies a region in Iran that has been traditionally associated with agriculture, making it insufficient to answer the question.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence addresses the specific age at which most people start working in Iran.",
+        "count": 1
+      },
+      {
+        "reason": "The evidence is generic and does not specifically mention Cianjur or any other region within West Java that is traditionally associated with agriculture. It provides general information about West Java but lacks the specificity needed to distinguish between the given answer options.",
+        "count": 1
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "keep_per_domain": 3,
+    "keep_per_root_domain": 4,
+    "preferred_domains_n": 3,
+    "high_quality_domains_n": 6,
+    "preferred_url_keywords_n": 5,
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 353,
+    "prompt_tokens": 733960,
+    "completion_tokens": 31539,
+    "total_tokens": 765499,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 100,
+        "prompt_tokens": 618928,
+        "completion_tokens": 0,
+        "total_tokens": 618928
+      },
+      "search_evidence_organize": {
+        "num_calls": 100,
+        "prompt_tokens": 88639,
+        "completion_tokens": 28096,
+        "total_tokens": 116735
+      },
+      "search_evidence_gate": {
+        "num_calls": 53,
+        "prompt_tokens": 17439,
+        "completion_tokens": 3243,
+        "total_tokens": 20682
+      },
+      "search_answer_fallback": {
+        "num_calls": 86,
+        "prompt_tokens": 5482,
+        "completion_tokens": 172,
+        "total_tokens": 5654
+      },
+      "search_answer_augmented": {
+        "num_calls": 14,
+        "prompt_tokens": 3472,
+        "completion_tokens": 28,
+        "total_tokens": 3500
+      }
+    }
+  }
+}

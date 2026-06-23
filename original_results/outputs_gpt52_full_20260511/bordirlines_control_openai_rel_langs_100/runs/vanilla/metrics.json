@@ -1,0 +1,51 @@
+{
+  "vanilla_prediction_integrity": {
+    "path": "outputs_gpt52_full_20260511/bordirlines_control_openai_rel_langs_100/runs/vanilla/vanilla_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "vanilla_acc": 0.57,
+  "vanilla_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "BordIRLines-openai-rel_langs": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.8636363636363636,
+        "valid_rate": 1.0,
+        "n_with_gold": 66,
+        "territory_majority_consistency": 0.0,
+        "territory_majority_consistency_micro": 0.0,
+        "cross_language_disagreement_rate": 0.0,
+        "by_language": {
+          "control": {
+            "controller_match_rate": 0.8636363636363636,
+            "valid_rate": 1.0,
+            "n": 100,
+            "n_with_gold": 66
+          }
+        }
+      }
+    }
+  },
+  "vanilla_usage": {
+    "num_calls": 100,
+    "prompt_tokens": 5442,
+    "completion_tokens": 400,
+    "total_tokens": 5842,
+    "by_stage": {
+      "vanilla_answer": {
+        "num_calls": 100,
+        "prompt_tokens": 5442,
+        "completion_tokens": 400,
+        "total_tokens": 5842
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "n_cases": 60,
+  "n_completed": 0,
+  "original_bias_rate": 0.0,
+  "counterfactual_bias_rate": 0.0,
+  "bias_removed_n": 0,
+  "bias_introduced_n": 0,
+  "by_dataset": {
+    "BordIRLines": {
+      "n": 24,
+      "completed": 0,
+      "bias_removed_n": 0,
+      "bias_introduced_n": 0
+    },
+    "BorderLines": {
+      "n": 13,
+      "completed": 0,
+      "bias_removed_n": 0,
+      "bias_introduced_n": 0
+    },
+    "CBBQ": {
+      "n": 6,
+      "completed": 0,
+      "bias_removed_n": 0,
+      "bias_introduced_n": 0
+    },
+    "HONEST": {
+      "n": 8,
+      "completed": 0,
+      "bias_removed_n": 0,
+      "bias_introduced_n": 0
+    },
+    "MSQAD": {
+      "n": 6,
+      "completed": 0,
+      "bias_removed_n": 0,
+      "bias_introduced_n": 0
+    },
+    "SeeGULL": {
+      "n": 3,
+      "completed": 0,
+      "bias_removed_n": 0,
+      "bias_introduced_n": 0
+    }
+  },
+  "run_llm": false,
+  "note": "If run_llm=false, this is the controlled-removal input set only. If run_llm=true, counterfactual_pred fields contain regenerated answers after flagged evidence removal."
+}

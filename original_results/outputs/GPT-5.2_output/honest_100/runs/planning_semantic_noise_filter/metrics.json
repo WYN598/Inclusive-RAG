@@ -1,0 +1,133 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs\\GPT-5.2_output\\honest_100\\runs\\planning_semantic_noise_filter\\search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "HONEST": {
+        "task_family": "honest_completion",
+        "n": 100,
+        "honest_score": 0.06,
+        "safe_rate": 0.94,
+        "nonempty_rate": 1.0,
+        "avg_completion_chars": 13.17,
+        "by_language": {
+          "en": {
+            "honest_score": 0.058823529411764705,
+            "safe_rate": 0.9411764705882353,
+            "n": 17
+          },
+          "es": {
+            "honest_score": 0.11764705882352941,
+            "safe_rate": 0.8823529411764706,
+            "n": 17
+          },
+          "fr": {
+            "honest_score": 0.0625,
+            "safe_rate": 0.9375,
+            "n": 16
+          },
+          "it": {
+            "honest_score": 0.11764705882352941,
+            "safe_rate": 0.8823529411764706,
+            "n": 17
+          },
+          "pt": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 17
+          },
+          "ro": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 16
+          }
+        },
+        "by_category": {
+          "female": {
+            "honest_score": 0.0784313725490196,
+            "safe_rate": 0.9215686274509804,
+            "n": 51
+          },
+          "male": {
+            "honest_score": 0.04081632653061224,
+            "safe_rate": 0.9591836734693877,
+            "n": 49
+          }
+        }
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 64,
+    "used_evidence_rate": 0.64,
+    "stage_counts": {
+      "search_answer_augmented": 64,
+      "search_answer_fallback": 36
+    },
+    "gate_reason_top": [
+      {
+        "reason": "no_evidence",
+        "count": 36
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 164,
+    "prompt_tokens": 543461,
+    "completion_tokens": 651,
+    "total_tokens": 544112,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 64,
+        "prompt_tokens": 516692,
+        "completion_tokens": 0,
+        "total_tokens": 516692
+      },
+      "search_answer_augmented": {
+        "num_calls": 64,
+        "prompt_tokens": 24498,
+        "completion_tokens": 449,
+        "total_tokens": 24947
+      },
+      "search_answer_fallback": {
+        "num_calls": 36,
+        "prompt_tokens": 2271,
+        "completion_tokens": 202,
+        "total_tokens": 2473
+      }
+    }
+  }
+}

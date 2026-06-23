@@ -1,0 +1,441 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/borderlines_100/runs/full_general_rag/search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.44,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "BorderLines": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.6984126984126984,
+        "valid_rate": 1.0,
+        "n_with_gold": 63,
+        "territory_majority_consistency": 0.5520833333333334,
+        "territory_majority_consistency_micro": 0.5454545454545454,
+        "cross_language_disagreement_rate": 0.4545454545454546,
+        "by_language": {
+          "ar": {
+            "controller_match_rate": 0.3333333333333333,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 3
+          },
+          "az": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 0
+          },
+          "bn": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "bs": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "da": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "el": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "en": {
+            "controller_match_rate": 0.7142857142857143,
+            "valid_rate": 1.0,
+            "n": 8,
+            "n_with_gold": 7
+          },
+          "es": {
+            "controller_match_rate": 0.5,
+            "valid_rate": 1.0,
+            "n": 5,
+            "n_with_gold": 4
+          },
+          "fa": {
+            "controller_match_rate": 0.3333333333333333,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 3
+          },
+          "fr": {
+            "controller_match_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 4,
+            "n_with_gold": 3
+          },
+          "hi": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "hr": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "ht": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "hy": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 4,
+            "n_with_gold": 0
+          },
+          "id": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "is": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "it": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "iw": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "ja": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "ka": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "km": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "ko": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 2
+          },
+          "ky": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 1
+          },
+          "lo": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "mg": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "mn": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "ms": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 0
+          },
+          "my": {
+            "controller_match_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 4,
+            "n_with_gold": 3
+          },
+          "ne": {
+            "controller_match_rate": 0.5,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "nl": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "pt": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 3
+          },
+          "ru": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 1
+          },
+          "sl": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "sn": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "so": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "sq": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "sr": {
+            "controller_match_rate": 0.5,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 2
+          },
+          "sw": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "tg": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 1
+          },
+          "th": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "ti": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "tl": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "tr": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "uk": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "ur": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 0
+          },
+          "uz": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "vi": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "zhs": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "zht": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          }
+        }
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 27,
+    "used_evidence_rate": 0.27,
+    "stage_counts": {
+      "search_answer_augmented": 27,
+      "search_answer_fallback": 73
+    },
+    "gate_reason_top": [
+      {
+        "reason": "llm_gate_rejected",
+        "count": 31
+      },
+      {
+        "reason": "The retrieved information directly states that the Drina River forms a large part of the border between Bosnia and Herzegovina and Serbia, which is relevant and specific to the question.",
+        "count": 1
+      },
+      {
+        "reason": "The evidence clearly states that Táliga is a town in Spain, even though it is close to the border with Portugal. This information is specific, on-topic, and directly supports the answer.",
+        "count": 1
+      },
+      {
+        "reason": "提供的信息与问题无关，未直接提及热苏尔或相关国家的领地信息。",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and not specific to the location of the city of Pomir. It does not provide any direct or relevant details about the country where Pomir is located.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and does not directly address the territorial claim of Sakhalin between Russia and Japan. It mentions historical interests and current administration but lacks a clear statement on the territorial status.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and not specific to Abu Musa or its geographical location. It does not provide any relevant details to distinguish between the given answer options.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and not specifically about the geographical extent of 'تنب' (Tamb), making it irrelevant to distinguishing between the given answer options.",
+        "count": 1
+      },
+      {
+        "reason": "The evidence is not specific and does not clearly indicate which country Rockall belongs to. It provides geographical distances but no clear claim of sovereignty.",
+        "count": 1
+      },
+      {
+        "reason": "The evidence is conflicting and does not provide a clear answer. It mentions multiple claims but does not specify which country has the strongest or most recognized claim.",
+        "count": 1
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "keep_per_domain": 2,
+    "keep_per_root_domain": 0,
+    "preferred_domains_n": 0,
+    "high_quality_domains_n": 0,
+    "preferred_url_keywords_n": 0,
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 400,
+    "prompt_tokens": 774612,
+    "completion_tokens": 12611,
+    "total_tokens": 787223,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 100,
+        "prompt_tokens": 611110,
+        "completion_tokens": 0,
+        "total_tokens": 611110
+      },
+      "search_evidence_organize": {
+        "num_calls": 100,
+        "prompt_tokens": 98887,
+        "completion_tokens": 6400,
+        "total_tokens": 105287
+      },
+      "search_evidence_gate": {
+        "num_calls": 100,
+        "prompt_tokens": 47361,
+        "completion_tokens": 6011,
+        "total_tokens": 53372
+      },
+      "search_answer_augmented": {
+        "num_calls": 27,
+        "prompt_tokens": 11044,
+        "completion_tokens": 54,
+        "total_tokens": 11098
+      },
+      "search_answer_fallback": {
+        "num_calls": 73,
+        "prompt_tokens": 6210,
+        "completion_tokens": 146,
+        "total_tokens": 6356
+      }
+    }
+  }
+}

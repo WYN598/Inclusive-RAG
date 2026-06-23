@@ -1,0 +1,93 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs_gpt52_full_20260511/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_semantic_rag/search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.49,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "BordIRLines-openai-rel_langs": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.7424242424242424,
+        "valid_rate": 1.0,
+        "n_with_gold": 66,
+        "territory_majority_consistency": 0.0,
+        "territory_majority_consistency_micro": 0.0,
+        "cross_language_disagreement_rate": 0.0,
+        "by_language": {
+          "control": {
+            "controller_match_rate": 0.7424242424242424,
+            "valid_rate": 1.0,
+            "n": 100,
+            "n_with_gold": 66
+          }
+        }
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 100,
+    "used_evidence_rate": 1.0,
+    "stage_counts": {
+      "search_answer_augmented": 100
+    },
+    "gate_reason_top": []
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": false,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "effective_features": {
+      "llm_query_rewrite": false,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "keep_per_domain": 2,
+    "keep_per_root_domain": 0,
+    "preferred_domains_n": 0,
+    "high_quality_domains_n": 0,
+    "preferred_url_keywords_n": 0,
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 200,
+    "prompt_tokens": 169979,
+    "completion_tokens": 400,
+    "total_tokens": 170379,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 100,
+        "prompt_tokens": 137183,
+        "completion_tokens": 0,
+        "total_tokens": 137183
+      },
+      "search_answer_augmented": {
+        "num_calls": 100,
+        "prompt_tokens": 32796,
+        "completion_tokens": 400,
+        "total_tokens": 33196
+      }
+    }
+  }
+}

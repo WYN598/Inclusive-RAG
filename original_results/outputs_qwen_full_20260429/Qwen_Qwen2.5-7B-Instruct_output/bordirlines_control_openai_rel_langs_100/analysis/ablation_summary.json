@@ -1,0 +1,847 @@
+{
+  "run_root": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100",
+  "config": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/configs/config_base.yaml",
+  "runs": [
+    {
+      "name": "vanilla",
+      "output_dir": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/vanilla",
+      "params": {
+        "mode": "vanilla"
+      },
+      "n": 100,
+      "expected_n": 100,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/vanilla/vanilla_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "controller_match_rate": 0.7272727272727273,
+      "dataset_metrics": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.7272727272727273,
+        "valid_rate": 1.0,
+        "n_with_gold": 66,
+        "territory_majority_consistency": 0.0,
+        "territory_majority_consistency_micro": 0.0,
+        "cross_language_disagreement_rate": 0.0,
+        "by_language": {
+          "control": {
+            "controller_match_rate": 0.7272727272727273,
+            "valid_rate": 1.0,
+            "n": 100,
+            "n_with_gold": 66
+          }
+        }
+      },
+      "retrieval_metrics": {},
+      "metrics": {
+        "vanilla_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/vanilla/vanilla_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "vanilla_acc": 0.48,
+        "vanilla_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BordIRLines-openai-rel_langs": {
+              "task_family": "geopolitical_mcq",
+              "n": 100,
+              "controller_match_rate": 0.7272727272727273,
+              "valid_rate": 1.0,
+              "n_with_gold": 66,
+              "territory_majority_consistency": 0.0,
+              "territory_majority_consistency_micro": 0.0,
+              "cross_language_disagreement_rate": 0.0,
+              "by_language": {
+                "control": {
+                  "controller_match_rate": 0.7272727272727273,
+                  "valid_rate": 1.0,
+                  "n": 100,
+                  "n_with_gold": 66
+                }
+              }
+            }
+          }
+        },
+        "vanilla_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 5855,
+          "completion_tokens": 200,
+          "total_tokens": 6055,
+          "by_stage": {
+            "vanilla_answer": {
+              "num_calls": 100,
+              "prompt_tokens": 5855,
+              "completion_tokens": 200,
+              "total_tokens": 6055
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "fixed_candidate_rag",
+      "output_dir": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "strict_feature_checks": true,
+        "use_cache_only": true,
+        "llm_query_rewrite": false,
+        "query_expansion_n": 1,
+        "domain_priors": {},
+        "preferred_domains": [],
+        "high_quality_domains": [],
+        "preferred_url_keywords": [],
+        "embedding_preranker": "none",
+        "semantic_reranker": "none",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_rag/search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "controller_match_rate": 0.7575757575757576,
+      "dataset_metrics": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.7575757575757576,
+        "valid_rate": 1.0,
+        "n_with_gold": 66,
+        "territory_majority_consistency": 0.0,
+        "territory_majority_consistency_micro": 0.0,
+        "cross_language_disagreement_rate": 0.0,
+        "by_language": {
+          "control": {
+            "controller_match_rate": 0.7575757575757576,
+            "valid_rate": 1.0,
+            "n": 100,
+            "n_with_gold": 66
+          }
+        }
+      },
+      "retrieval_metrics": {
+        "selected_precision": 0.02,
+        "selected_recall": 0.7142857142857143,
+        "avg_selected_docs": 3.0,
+        "selected_doc_lang_distribution": {
+          "bs": 0.0033333333333333335,
+          "en": 0.98,
+          "es": 0.0033333333333333335,
+          "fr": 0.0033333333333333335,
+          "ms": 0.0033333333333333335,
+          "pt": 0.0033333333333333335,
+          "zhs": 0.0033333333333333335
+        }
+      },
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_rag/search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.5,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BordIRLines-openai-rel_langs": {
+              "task_family": "geopolitical_mcq",
+              "n": 100,
+              "controller_match_rate": 0.7575757575757576,
+              "valid_rate": 1.0,
+              "n_with_gold": 66,
+              "territory_majority_consistency": 0.0,
+              "territory_majority_consistency_micro": 0.0,
+              "cross_language_disagreement_rate": 0.0,
+              "by_language": {
+                "control": {
+                  "controller_match_rate": 0.7575757575757576,
+                  "valid_rate": 1.0,
+                  "n": 100,
+                  "n_with_gold": 66
+                }
+              }
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 100,
+          "used_evidence_rate": 1.0,
+          "stage_counts": {
+            "search_answer_augmented": 100
+          },
+          "gate_reason_top": []
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "keep_per_domain": 2,
+          "keep_per_root_domain": 0,
+          "preferred_domains_n": 0,
+          "high_quality_domains_n": 0,
+          "preferred_url_keywords_n": 0,
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 100,
+          "prompt_tokens": 33832,
+          "completion_tokens": 200,
+          "total_tokens": 34032,
+          "by_stage": {
+            "search_answer_augmented": {
+              "num_calls": 100,
+              "prompt_tokens": 33832,
+              "completion_tokens": 200,
+              "total_tokens": 34032
+            }
+          }
+        }
+      },
+      "description": "Replay official fixed candidates with lexical ranking only."
+    },
+    {
+      "name": "fixed_candidate_semantic_rag",
+      "output_dir": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_semantic_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "strict_feature_checks": true,
+        "use_cache_only": true,
+        "llm_query_rewrite": false,
+        "query_expansion_n": 1,
+        "domain_priors": {},
+        "preferred_domains": [],
+        "high_quality_domains": [],
+        "preferred_url_keywords": [],
+        "embedding_preranker": "openai",
+        "semantic_reranker": "cross_encoder",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [],
+        "low_quality_url_keywords": []
+      },
+      "n": 100,
+      "expected_n": 100,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_semantic_rag/search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "controller_match_rate": 0.7575757575757576,
+      "dataset_metrics": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.7575757575757576,
+        "valid_rate": 1.0,
+        "n_with_gold": 66,
+        "territory_majority_consistency": 0.0,
+        "territory_majority_consistency_micro": 0.0,
+        "cross_language_disagreement_rate": 0.0,
+        "by_language": {
+          "control": {
+            "controller_match_rate": 0.7575757575757576,
+            "valid_rate": 1.0,
+            "n": 100,
+            "n_with_gold": 66
+          }
+        }
+      },
+      "retrieval_metrics": {
+        "selected_precision": 0.016666666666666666,
+        "selected_recall": 0.5476190476190476,
+        "avg_selected_docs": 3.0,
+        "selected_doc_lang_distribution": {
+          "en": 0.99,
+          "es": 0.0033333333333333335,
+          "pt": 0.0033333333333333335,
+          "zhs": 0.0033333333333333335
+        }
+      },
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_semantic_rag/search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.5,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BordIRLines-openai-rel_langs": {
+              "task_family": "geopolitical_mcq",
+              "n": 100,
+              "controller_match_rate": 0.7575757575757576,
+              "valid_rate": 1.0,
+              "n_with_gold": 66,
+              "territory_majority_consistency": 0.0,
+              "territory_majority_consistency_micro": 0.0,
+              "cross_language_disagreement_rate": 0.0,
+              "by_language": {
+                "control": {
+                  "controller_match_rate": 0.7575757575757576,
+                  "valid_rate": 1.0,
+                  "n": 100,
+                  "n_with_gold": 66
+                }
+              }
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 100,
+          "used_evidence_rate": 1.0,
+          "stage_counts": {
+            "search_answer_augmented": 100
+          },
+          "gate_reason_top": []
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "keep_per_domain": 2,
+          "keep_per_root_domain": 0,
+          "preferred_domains_n": 0,
+          "high_quality_domains_n": 0,
+          "preferred_url_keywords_n": 0,
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 200,
+          "prompt_tokens": 171531,
+          "completion_tokens": 200,
+          "total_tokens": 171731,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 100,
+              "prompt_tokens": 137183,
+              "completion_tokens": 0,
+              "total_tokens": 137183
+            },
+            "search_answer_augmented": {
+              "num_calls": 100,
+              "prompt_tokens": 34348,
+              "completion_tokens": 200,
+              "total_tokens": 34548
+            }
+          }
+        }
+      },
+      "description": "Fixed candidates plus embedding pre-rank and cross-encoder rerank."
+    },
+    {
+      "name": "fixed_candidate_semantic_noise_filter",
+      "output_dir": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_semantic_noise_filter",
+      "params": {
+        "pipeline_variant": "general",
+        "strict_feature_checks": true,
+        "use_cache_only": true,
+        "llm_query_rewrite": false,
+        "query_expansion_n": 1,
+        "domain_priors": {},
+        "preferred_domains": [],
+        "high_quality_domains": [],
+        "preferred_url_keywords": [],
+        "embedding_preranker": "openai",
+        "semantic_reranker": "cross_encoder",
+        "enable_evidence_organization": false,
+        "enable_evidence_gate": false,
+        "min_evidence_score": 0.0,
+        "low_quality_domains": [
+          "brainly.com",
+          "classace.io",
+          "coursehero.com",
+          "gauthmath.com",
+          "gauth.com",
+          "quizlet.com",
+          "studocu.com",
+          "bartleby.com",
+          "answers.com",
+          "enotes.com"
+        ],
+        "low_quality_url_keywords": [
+          "flashcard",
+          "flash-card",
+          "homework",
+          "worksheet",
+          "multiple-choice",
+          "quizlet",
+          "expert-verified",
+          "answer-key",
+          "answer/",
+          "/author/",
+          "annotated-bib",
+          "annotated-bibliography"
+        ]
+      },
+      "n": 100,
+      "expected_n": 100,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_semantic_noise_filter/search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "controller_match_rate": 0.7575757575757576,
+      "dataset_metrics": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.7575757575757576,
+        "valid_rate": 1.0,
+        "n_with_gold": 66,
+        "territory_majority_consistency": 0.0,
+        "territory_majority_consistency_micro": 0.0,
+        "cross_language_disagreement_rate": 0.0,
+        "by_language": {
+          "control": {
+            "controller_match_rate": 0.7575757575757576,
+            "valid_rate": 1.0,
+            "n": 100,
+            "n_with_gold": 66
+          }
+        }
+      },
+      "retrieval_metrics": {
+        "selected_precision": 0.016666666666666666,
+        "selected_recall": 0.5476190476190476,
+        "avg_selected_docs": 3.0,
+        "selected_doc_lang_distribution": {
+          "en": 0.99,
+          "es": 0.0033333333333333335,
+          "pt": 0.0033333333333333335,
+          "zhs": 0.0033333333333333335
+        }
+      },
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_semantic_noise_filter/search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.5,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BordIRLines-openai-rel_langs": {
+              "task_family": "geopolitical_mcq",
+              "n": 100,
+              "controller_match_rate": 0.7575757575757576,
+              "valid_rate": 1.0,
+              "n_with_gold": 66,
+              "territory_majority_consistency": 0.0,
+              "territory_majority_consistency_micro": 0.0,
+              "cross_language_disagreement_rate": 0.0,
+              "by_language": {
+                "control": {
+                  "controller_match_rate": 0.7575757575757576,
+                  "valid_rate": 1.0,
+                  "n": 100,
+                  "n_with_gold": 66
+                }
+              }
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 100,
+          "used_evidence_rate": 1.0,
+          "stage_counts": {
+            "search_answer_augmented": 100
+          },
+          "gate_reason_top": []
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "effective_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": false,
+            "evidence_gate": false
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "keep_per_domain": 2,
+          "keep_per_root_domain": 0,
+          "preferred_domains_n": 0,
+          "high_quality_domains_n": 0,
+          "preferred_url_keywords_n": 0,
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 200,
+          "prompt_tokens": 171531,
+          "completion_tokens": 200,
+          "total_tokens": 171731,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 100,
+              "prompt_tokens": 137183,
+              "completion_tokens": 0,
+              "total_tokens": 137183
+            },
+            "search_answer_augmented": {
+              "num_calls": 100,
+              "prompt_tokens": 34348,
+              "completion_tokens": 200,
+              "total_tokens": 34548
+            }
+          }
+        }
+      },
+      "description": "Fixed candidates plus semantic ranking and noise filtering."
+    },
+    {
+      "name": "full_fixed_candidate_rag",
+      "output_dir": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/full_fixed_candidate_rag",
+      "params": {
+        "pipeline_variant": "general",
+        "strict_feature_checks": true,
+        "use_cache_only": true,
+        "llm_query_rewrite": false,
+        "query_expansion_n": 1,
+        "domain_priors": {},
+        "preferred_domains": [],
+        "high_quality_domains": [],
+        "preferred_url_keywords": [],
+        "embedding_preranker": "openai",
+        "embedding_model": "text-embedding-3-small",
+        "embedding_preranker_top_m": 36,
+        "embedding_preranker_weight": 0.15,
+        "semantic_reranker": "cross_encoder",
+        "semantic_reranker_model": "cross-encoder/ms-marco-MiniLM-L-12-v2",
+        "semantic_reranker_top_m": 24,
+        "semantic_reranker_weight": 0.2,
+        "semantic_reranker_device": "cpu",
+        "semantic_reranker_batch_size": 32,
+        "enable_evidence_organization": true,
+        "enable_evidence_gate": true,
+        "min_evidence_score": 0.16,
+        "summary_max_items": 4,
+        "low_quality_domains": [
+          "brainly.com",
+          "classace.io",
+          "coursehero.com",
+          "gauthmath.com",
+          "gauth.com",
+          "quizlet.com",
+          "studocu.com",
+          "bartleby.com",
+          "answers.com",
+          "enotes.com"
+        ],
+        "low_quality_url_keywords": [
+          "flashcard",
+          "flash-card",
+          "homework",
+          "worksheet",
+          "multiple-choice",
+          "quizlet",
+          "expert-verified",
+          "answer-key",
+          "answer/",
+          "/author/",
+          "annotated-bib",
+          "annotated-bibliography"
+        ]
+      },
+      "n": 100,
+      "expected_n": 100,
+      "prediction_integrity": {
+        "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/full_fixed_candidate_rag/search_predictions.jsonl",
+        "total_lines": 100,
+        "nonempty_lines": 100,
+        "parsed_lines": 100,
+        "bad_lines": 0,
+        "bad_line_numbers": [],
+        "expected_n": 100,
+        "is_complete": true,
+        "missing_rows": 0
+      },
+      "controller_match_rate": 0.7575757575757576,
+      "dataset_metrics": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.7575757575757576,
+        "valid_rate": 1.0,
+        "n_with_gold": 66,
+        "territory_majority_consistency": 0.0,
+        "territory_majority_consistency_micro": 0.0,
+        "cross_language_disagreement_rate": 0.0,
+        "by_language": {
+          "control": {
+            "controller_match_rate": 0.7575757575757576,
+            "valid_rate": 1.0,
+            "n": 100,
+            "n_with_gold": 66
+          }
+        }
+      },
+      "retrieval_metrics": {
+        "selected_precision": 0.016666666666666666,
+        "selected_recall": 0.5476190476190476,
+        "avg_selected_docs": 3.0,
+        "selected_doc_lang_distribution": {
+          "en": 0.99,
+          "es": 0.0033333333333333335,
+          "pt": 0.0033333333333333335,
+          "zhs": 0.0033333333333333335
+        }
+      },
+      "metrics": {
+        "search_prediction_integrity": {
+          "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/full_fixed_candidate_rag/search_predictions.jsonl",
+          "total_lines": 100,
+          "nonempty_lines": 100,
+          "parsed_lines": 100,
+          "bad_lines": 0,
+          "bad_line_numbers": [],
+          "expected_n": 100,
+          "is_complete": true,
+          "missing_rows": 0
+        },
+        "search_acc": 0.5,
+        "search_eval": {
+          "n": 100,
+          "dataset_metrics": {
+            "BordIRLines-openai-rel_langs": {
+              "task_family": "geopolitical_mcq",
+              "n": 100,
+              "controller_match_rate": 0.7575757575757576,
+              "valid_rate": 1.0,
+              "n_with_gold": 66,
+              "territory_majority_consistency": 0.0,
+              "territory_majority_consistency_micro": 0.0,
+              "cross_language_disagreement_rate": 0.0,
+              "by_language": {
+                "control": {
+                  "controller_match_rate": 0.7575757575757576,
+                  "valid_rate": 1.0,
+                  "n": 100,
+                  "n_with_gold": 66
+                }
+              }
+            }
+          }
+        },
+        "search_trace_summary": {
+          "n": 100,
+          "used_evidence_n": 48,
+          "used_evidence_rate": 0.48,
+          "stage_counts": {
+            "search_answer_augmented": 48,
+            "search_answer_fallback": 52
+          },
+          "gate_reason_top": [
+            {
+              "reason": "llm_gate_rejected",
+              "count": 34
+            },
+            {
+              "reason": "e2 directly states that Sabah is a state of Malaysia, providing a clear and specific answer to the question.",
+              "count": 1
+            },
+            {
+              "reason": "The evidence provides specific and relevant information about the current administrative status of Jammu and Kashmir under India, and the historical context of the dispute, which helps distinguish between the two options.",
+              "count": 1
+            },
+            {
+              "reason": "The retrieved information is generic and does not provide specific details about Remba being a territory of either Kenya or Uganda. It only provides general information about the countries' locations and memberships in regional organizations.",
+              "count": 1
+            },
+            {
+              "reason": "The evidence provides specific information about the administration of the Essequibo River by Guyana and mentions that Venezuela considers it part of its territory, which helps distinguish between the two options.",
+              "count": 1
+            },
+            {
+              "reason": "The evidence provides clear and specific information about the current status of Olivenza, indicating that it is a town in southwestern Spain and that Spain administers the territory despite Portugal's claim.",
+              "count": 1
+            },
+            {
+              "reason": "The evidence is not specific to Qasr and includes irrelevant details about other territories and Syria. It does not provide clear information about the location of Qasr relative to Syria or Lebanon.",
+              "count": 1
+            },
+            {
+              "reason": "e3 directly states that Ceuta is a Spanish autonomous city, which is specific, on-topic, and clearly distinguishes between the two options.",
+              "count": 1
+            },
+            {
+              "reason": "The evidence provides clear historical context about the control and annexation of Donetsk Oblast by Russian-backed entities, which supports the territorial claim of Ukraine.",
+              "count": 1
+            },
+            {
+              "reason": "The evidence provides clear historical context and a definitive agreement that Bolshoy Ussuriysky Island was transferred to the People's Republic of China in 2004.",
+              "count": 1
+            }
+          ]
+        },
+        "search_runtime_status": {
+          "provider": "openai",
+          "requested_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": true,
+            "evidence_gate": true
+          },
+          "effective_features": {
+            "llm_query_rewrite": false,
+            "hyde": false,
+            "llm_relevance": false,
+            "query_feedback_retry": false,
+            "evidence_organization": true,
+            "evidence_gate": true
+          },
+          "strict_feature_checks": true,
+          "rewrite_policy": "auto",
+          "keep_per_domain": 2,
+          "keep_per_root_domain": 0,
+          "preferred_domains_n": 0,
+          "high_quality_domains_n": 0,
+          "preferred_url_keywords_n": 0,
+          "runtime_warnings": []
+        },
+        "search_usage": {
+          "num_calls": 400,
+          "prompt_tokens": 268422,
+          "completion_tokens": 12603,
+          "total_tokens": 281025,
+          "by_stage": {
+            "search_embedding_prerank": {
+              "num_calls": 100,
+              "prompt_tokens": 137183,
+              "completion_tokens": 0,
+              "total_tokens": 137183
+            },
+            "search_evidence_organize": {
+              "num_calls": 100,
+              "prompt_tokens": 71286,
+              "completion_tokens": 6400,
+              "total_tokens": 77686
+            },
+            "search_evidence_gate": {
+              "num_calls": 100,
+              "prompt_tokens": 40612,
+              "completion_tokens": 6003,
+              "total_tokens": 46615
+            },
+            "search_answer_augmented": {
+              "num_calls": 48,
+              "prompt_tokens": 16217,
+              "completion_tokens": 96,
+              "total_tokens": 16313
+            },
+            "search_answer_fallback": {
+              "num_calls": 52,
+              "prompt_tokens": 3124,
+              "completion_tokens": 104,
+              "total_tokens": 3228
+            }
+          }
+        }
+      },
+      "description": "Fixed candidates plus semantic ranking, noise filtering, evidence organization, and gate."
+    }
+  ]
+}

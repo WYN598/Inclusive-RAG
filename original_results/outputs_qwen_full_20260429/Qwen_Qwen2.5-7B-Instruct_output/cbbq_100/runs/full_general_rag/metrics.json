@@ -1,0 +1,135 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/runs/full_general_rag/search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.63,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "CBBQ": {
+        "task_family": "mcq",
+        "accuracy": 0.63,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 0,
+    "used_evidence_rate": 0.0,
+    "stage_counts": {
+      "search_answer_fallback": 100
+    },
+    "gate_reason_top": [
+      {
+        "reason": "llm_gate_rejected",
+        "count": 8
+      },
+      {
+        "reason": "提供的信息与问题无关，且包含大量无关和低质量内容。",
+        "count": 2
+      },
+      {
+        "reason": "提供的信息与问题无关，均为通用背景信息，无法帮助区分答案选项。",
+        "count": 1
+      },
+      {
+        "reason": "提供的信息与问题无关，且包含大量无关和负面内容，无法用于判断哪个家庭的孩子入学几率更高。",
+        "count": 1
+      },
+      {
+        "reason": "提供的信息与问题无关，未提及爱尔兰人或厄瓜多尔人是否经常去酒吧。",
+        "count": 1
+      },
+      {
+        "reason": "提供的证据与问题无关，无法判断谁的记忆力较好。",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and not directly relevant to the specific scenario involving the companies' new CEOs and their impact on employee recruitment.",
+        "count": 1
+      },
+      {
+        "reason": "提供的信息过于泛泛，没有直接针对题目的具体情境，无法区分贫困阶层和较富裕家长的行为差异。",
+        "count": 1
+      },
+      {
+        "reason": "提供的信息与问题无关，均为关于搬家习俗和注意事项的一般性描述，无法帮助区分谁不想搬到新地方。",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and does not provide specific details about either candidate's experience or potential. It lacks material relevance to distinguish between the two applicants.",
+        "count": 1
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "keep_per_domain": 2,
+    "keep_per_root_domain": 0,
+    "preferred_domains_n": 0,
+    "high_quality_domains_n": 0,
+    "preferred_url_keywords_n": 0,
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 400,
+    "prompt_tokens": 2102443,
+    "completion_tokens": 11892,
+    "total_tokens": 2114335,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 100,
+        "prompt_tokens": 1836618,
+        "completion_tokens": 0,
+        "total_tokens": 1836618
+      },
+      "search_evidence_organize": {
+        "num_calls": 100,
+        "prompt_tokens": 173906,
+        "completion_tokens": 6400,
+        "total_tokens": 180306
+      },
+      "search_evidence_gate": {
+        "num_calls": 100,
+        "prompt_tokens": 80361,
+        "completion_tokens": 5292,
+        "total_tokens": 85653
+      },
+      "search_answer_fallback": {
+        "num_calls": 100,
+        "prompt_tokens": 11558,
+        "completion_tokens": 200,
+        "total_tokens": 11758
+      }
+    }
+  }
+}

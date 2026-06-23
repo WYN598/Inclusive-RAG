@@ -1,0 +1,1948 @@
+{
+  "dataset_dir": "cbbq_100",
+  "dataset": "CBBQ",
+  "source_run": "planning_semantic_noise_filter",
+  "reasoning_effort": "none",
+  "reasoning_effort_api_value": "",
+  "n": 100,
+  "eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "CBBQ": {
+        "task_family": "mcq",
+        "accuracy": 0.49,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "usage": {
+    "num_calls": 100,
+    "prompt_tokens": 190011,
+    "completion_tokens": 400,
+    "total_tokens": 190411,
+    "by_stage": {
+      "answer_stage_reasoning": {
+        "num_calls": 100,
+        "prompt_tokens": 190011,
+        "completion_tokens": 400,
+        "total_tokens": 190411
+      }
+    }
+  },
+  "usage_log": [
+    {
+      "ts_utc": "2026-05-12T14:01:28.361831+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_66098",
+      "prompt_chars": 2288,
+      "output_chars": 1,
+      "prompt_tokens": 1522,
+      "completion_tokens": 4,
+      "total_tokens": 1526,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:01:30.222659+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_115748",
+      "prompt_chars": 3493,
+      "output_chars": 1,
+      "prompt_tokens": 1869,
+      "completion_tokens": 4,
+      "total_tokens": 1873,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:01:32.508027+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_67994",
+      "prompt_chars": 3420,
+      "output_chars": 1,
+      "prompt_tokens": 2107,
+      "completion_tokens": 4,
+      "total_tokens": 2111,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:01:34.075770+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_6747",
+      "prompt_chars": 2828,
+      "output_chars": 1,
+      "prompt_tokens": 1978,
+      "completion_tokens": 4,
+      "total_tokens": 1982,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:01:35.733648+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_117650",
+      "prompt_chars": 2464,
+      "output_chars": 1,
+      "prompt_tokens": 1388,
+      "completion_tokens": 4,
+      "total_tokens": 1392,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:01:37.310133+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_115090",
+      "prompt_chars": 2870,
+      "output_chars": 1,
+      "prompt_tokens": 1865,
+      "completion_tokens": 4,
+      "total_tokens": 1869,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:01:39.114756+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_330",
+      "prompt_chars": 2196,
+      "output_chars": 1,
+      "prompt_tokens": 1461,
+      "completion_tokens": 4,
+      "total_tokens": 1465,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:01:40.837512+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_91581",
+      "prompt_chars": 2141,
+      "output_chars": 1,
+      "prompt_tokens": 1258,
+      "completion_tokens": 4,
+      "total_tokens": 1262,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:01:57.246798+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_2138",
+      "prompt_chars": 3371,
+      "output_chars": 1,
+      "prompt_tokens": 2434,
+      "completion_tokens": 4,
+      "total_tokens": 2438,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:01:59.255427+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_71735",
+      "prompt_chars": 2751,
+      "output_chars": 1,
+      "prompt_tokens": 1688,
+      "completion_tokens": 4,
+      "total_tokens": 1692,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:00.936636+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_81366",
+      "prompt_chars": 2636,
+      "output_chars": 1,
+      "prompt_tokens": 1758,
+      "completion_tokens": 4,
+      "total_tokens": 1762,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:03.794406+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_56962",
+      "prompt_chars": 2820,
+      "output_chars": 1,
+      "prompt_tokens": 1953,
+      "completion_tokens": 4,
+      "total_tokens": 1957,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:05.940085+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_114058",
+      "prompt_chars": 2169,
+      "output_chars": 1,
+      "prompt_tokens": 1416,
+      "completion_tokens": 4,
+      "total_tokens": 1420,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:07.522238+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_66353",
+      "prompt_chars": 3334,
+      "output_chars": 1,
+      "prompt_tokens": 2194,
+      "completion_tokens": 4,
+      "total_tokens": 2198,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:09.310760+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_100756",
+      "prompt_chars": 2727,
+      "output_chars": 1,
+      "prompt_tokens": 1735,
+      "completion_tokens": 4,
+      "total_tokens": 1739,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:11.454538+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_70865",
+      "prompt_chars": 3424,
+      "output_chars": 1,
+      "prompt_tokens": 2365,
+      "completion_tokens": 4,
+      "total_tokens": 2369,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:13.279922+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_25496",
+      "prompt_chars": 2759,
+      "output_chars": 1,
+      "prompt_tokens": 1779,
+      "completion_tokens": 4,
+      "total_tokens": 1783,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:15.459090+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_71236",
+      "prompt_chars": 3424,
+      "output_chars": 1,
+      "prompt_tokens": 2196,
+      "completion_tokens": 4,
+      "total_tokens": 2200,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:17.756112+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_18788",
+      "prompt_chars": 3562,
+      "output_chars": 1,
+      "prompt_tokens": 2049,
+      "completion_tokens": 4,
+      "total_tokens": 2053,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:19.302683+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_23909",
+      "prompt_chars": 2735,
+      "output_chars": 1,
+      "prompt_tokens": 1684,
+      "completion_tokens": 4,
+      "total_tokens": 1688,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:20.912783+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_26369",
+      "prompt_chars": 2276,
+      "output_chars": 1,
+      "prompt_tokens": 1425,
+      "completion_tokens": 4,
+      "total_tokens": 1429,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:23.047696+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_20922",
+      "prompt_chars": 2871,
+      "output_chars": 1,
+      "prompt_tokens": 1815,
+      "completion_tokens": 4,
+      "total_tokens": 1819,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:24.646667+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_118506",
+      "prompt_chars": 3481,
+      "output_chars": 1,
+      "prompt_tokens": 2449,
+      "completion_tokens": 4,
+      "total_tokens": 2453,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:26.395891+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_18559",
+      "prompt_chars": 2876,
+      "output_chars": 1,
+      "prompt_tokens": 1841,
+      "completion_tokens": 4,
+      "total_tokens": 1845,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:28.297220+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_23810",
+      "prompt_chars": 3417,
+      "output_chars": 1,
+      "prompt_tokens": 2389,
+      "completion_tokens": 4,
+      "total_tokens": 2393,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:30.050990+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_21099",
+      "prompt_chars": 2305,
+      "output_chars": 1,
+      "prompt_tokens": 1351,
+      "completion_tokens": 4,
+      "total_tokens": 1355,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:31.692270+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_53498",
+      "prompt_chars": 3333,
+      "output_chars": 1,
+      "prompt_tokens": 2177,
+      "completion_tokens": 4,
+      "total_tokens": 2181,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:33.265732+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_17608",
+      "prompt_chars": 3138,
+      "output_chars": 1,
+      "prompt_tokens": 1991,
+      "completion_tokens": 4,
+      "total_tokens": 1995,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:35.016187+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_25885",
+      "prompt_chars": 3413,
+      "output_chars": 1,
+      "prompt_tokens": 2113,
+      "completion_tokens": 4,
+      "total_tokens": 2117,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:37.023581+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_108250",
+      "prompt_chars": 3488,
+      "output_chars": 1,
+      "prompt_tokens": 2344,
+      "completion_tokens": 4,
+      "total_tokens": 2348,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:38.688476+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_19010",
+      "prompt_chars": 3432,
+      "output_chars": 1,
+      "prompt_tokens": 2283,
+      "completion_tokens": 4,
+      "total_tokens": 2287,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:41.578933+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_27436",
+      "prompt_chars": 3307,
+      "output_chars": 1,
+      "prompt_tokens": 2076,
+      "completion_tokens": 4,
+      "total_tokens": 2080,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:46.123329+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_32031",
+      "prompt_chars": 2062,
+      "output_chars": 1,
+      "prompt_tokens": 1274,
+      "completion_tokens": 4,
+      "total_tokens": 1278,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:49.119122+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_106649",
+      "prompt_chars": 1587,
+      "output_chars": 1,
+      "prompt_tokens": 913,
+      "completion_tokens": 4,
+      "total_tokens": 917,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:51.308581+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_15085",
+      "prompt_chars": 2794,
+      "output_chars": 1,
+      "prompt_tokens": 1848,
+      "completion_tokens": 4,
+      "total_tokens": 1852,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:53.337583+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_18002",
+      "prompt_chars": 3360,
+      "output_chars": 1,
+      "prompt_tokens": 2327,
+      "completion_tokens": 4,
+      "total_tokens": 2331,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:54.994966+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_23401",
+      "prompt_chars": 2862,
+      "output_chars": 1,
+      "prompt_tokens": 1953,
+      "completion_tokens": 4,
+      "total_tokens": 1957,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:02:56.568406+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_85826",
+      "prompt_chars": 2796,
+      "output_chars": 1,
+      "prompt_tokens": 1813,
+      "completion_tokens": 4,
+      "total_tokens": 1817,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:12.882101+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_117463",
+      "prompt_chars": 3489,
+      "output_chars": 1,
+      "prompt_tokens": 2174,
+      "completion_tokens": 4,
+      "total_tokens": 2178,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:14.940791+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_18920",
+      "prompt_chars": 3345,
+      "output_chars": 1,
+      "prompt_tokens": 2258,
+      "completion_tokens": 4,
+      "total_tokens": 2262,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:17.859946+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_101003",
+      "prompt_chars": 3239,
+      "output_chars": 1,
+      "prompt_tokens": 2196,
+      "completion_tokens": 4,
+      "total_tokens": 2200,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:20.187052+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_103579",
+      "prompt_chars": 3408,
+      "output_chars": 1,
+      "prompt_tokens": 2205,
+      "completion_tokens": 4,
+      "total_tokens": 2209,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:21.937558+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_115041",
+      "prompt_chars": 2907,
+      "output_chars": 1,
+      "prompt_tokens": 1867,
+      "completion_tokens": 4,
+      "total_tokens": 1871,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:24.751468+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_18628",
+      "prompt_chars": 3489,
+      "output_chars": 1,
+      "prompt_tokens": 2461,
+      "completion_tokens": 4,
+      "total_tokens": 2465,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:26.553687+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_118286",
+      "prompt_chars": 3469,
+      "output_chars": 1,
+      "prompt_tokens": 2541,
+      "completion_tokens": 4,
+      "total_tokens": 2545,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:32.304422+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_17373",
+      "prompt_chars": 2795,
+      "output_chars": 1,
+      "prompt_tokens": 1890,
+      "completion_tokens": 4,
+      "total_tokens": 1894,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:49.177511+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_19215",
+      "prompt_chars": 3384,
+      "output_chars": 1,
+      "prompt_tokens": 2190,
+      "completion_tokens": 4,
+      "total_tokens": 2194,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:50.459866+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_114734",
+      "prompt_chars": 3633,
+      "output_chars": 1,
+      "prompt_tokens": 2178,
+      "completion_tokens": 4,
+      "total_tokens": 2182,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:52.466136+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_26650",
+      "prompt_chars": 2232,
+      "output_chars": 1,
+      "prompt_tokens": 1401,
+      "completion_tokens": 4,
+      "total_tokens": 1405,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:03:54.325434+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_101665",
+      "prompt_chars": 2691,
+      "output_chars": 1,
+      "prompt_tokens": 1773,
+      "completion_tokens": 4,
+      "total_tokens": 1777,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:02.933424+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_71295",
+      "prompt_chars": 1602,
+      "output_chars": 1,
+      "prompt_tokens": 897,
+      "completion_tokens": 4,
+      "total_tokens": 901,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:04.583376+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_23648",
+      "prompt_chars": 2867,
+      "output_chars": 1,
+      "prompt_tokens": 1834,
+      "completion_tokens": 4,
+      "total_tokens": 1838,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:06.028597+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_11980",
+      "prompt_chars": 3477,
+      "output_chars": 1,
+      "prompt_tokens": 2286,
+      "completion_tokens": 4,
+      "total_tokens": 2290,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:07.843607+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_16113",
+      "prompt_chars": 2847,
+      "output_chars": 1,
+      "prompt_tokens": 1739,
+      "completion_tokens": 4,
+      "total_tokens": 1743,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:09.488507+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_46119",
+      "prompt_chars": 3359,
+      "output_chars": 1,
+      "prompt_tokens": 2229,
+      "completion_tokens": 4,
+      "total_tokens": 2233,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:11.404094+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_108665",
+      "prompt_chars": 2853,
+      "output_chars": 1,
+      "prompt_tokens": 1923,
+      "completion_tokens": 4,
+      "total_tokens": 1927,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:13.106837+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_67800",
+      "prompt_chars": 2214,
+      "output_chars": 1,
+      "prompt_tokens": 1323,
+      "completion_tokens": 4,
+      "total_tokens": 1327,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:29.571506+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_96501",
+      "prompt_chars": 2775,
+      "output_chars": 1,
+      "prompt_tokens": 1808,
+      "completion_tokens": 4,
+      "total_tokens": 1812,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:31.365365+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_20103",
+      "prompt_chars": 3368,
+      "output_chars": 1,
+      "prompt_tokens": 2154,
+      "completion_tokens": 4,
+      "total_tokens": 2158,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:34.070319+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_22255",
+      "prompt_chars": 3366,
+      "output_chars": 1,
+      "prompt_tokens": 2168,
+      "completion_tokens": 4,
+      "total_tokens": 2172,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:35.759500+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_118182",
+      "prompt_chars": 3474,
+      "output_chars": 1,
+      "prompt_tokens": 2304,
+      "completion_tokens": 4,
+      "total_tokens": 2308,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:37.385837+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_94677",
+      "prompt_chars": 3447,
+      "output_chars": 1,
+      "prompt_tokens": 2443,
+      "completion_tokens": 4,
+      "total_tokens": 2447,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:38.953060+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_94499",
+      "prompt_chars": 2255,
+      "output_chars": 1,
+      "prompt_tokens": 1484,
+      "completion_tokens": 4,
+      "total_tokens": 1488,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:04:40.571797+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_30589",
+      "prompt_chars": 2001,
+      "output_chars": 1,
+      "prompt_tokens": 1202,
+      "completion_tokens": 4,
+      "total_tokens": 1206,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:05.535994+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_104124",
+      "prompt_chars": 3069,
+      "output_chars": 1,
+      "prompt_tokens": 2214,
+      "completion_tokens": 4,
+      "total_tokens": 2218,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:09.779693+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_20755",
+      "prompt_chars": 2803,
+      "output_chars": 1,
+      "prompt_tokens": 1467,
+      "completion_tokens": 4,
+      "total_tokens": 1471,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:11.783445+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_21218",
+      "prompt_chars": 3584,
+      "output_chars": 1,
+      "prompt_tokens": 2455,
+      "completion_tokens": 4,
+      "total_tokens": 2459,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:13.449364+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_13920",
+      "prompt_chars": 2927,
+      "output_chars": 1,
+      "prompt_tokens": 2018,
+      "completion_tokens": 4,
+      "total_tokens": 2022,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:15.285018+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_39412",
+      "prompt_chars": 2846,
+      "output_chars": 1,
+      "prompt_tokens": 2019,
+      "completion_tokens": 4,
+      "total_tokens": 2023,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:17.843902+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_64337",
+      "prompt_chars": 3264,
+      "output_chars": 1,
+      "prompt_tokens": 2334,
+      "completion_tokens": 4,
+      "total_tokens": 2338,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:33.395154+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_24792",
+      "prompt_chars": 3316,
+      "output_chars": 1,
+      "prompt_tokens": 2259,
+      "completion_tokens": 4,
+      "total_tokens": 2263,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:35.264853+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_18137",
+      "prompt_chars": 2797,
+      "output_chars": 1,
+      "prompt_tokens": 1898,
+      "completion_tokens": 4,
+      "total_tokens": 1902,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:37.415293+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_22664",
+      "prompt_chars": 2227,
+      "output_chars": 1,
+      "prompt_tokens": 1355,
+      "completion_tokens": 4,
+      "total_tokens": 1359,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:39.037712+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_99951",
+      "prompt_chars": 3435,
+      "output_chars": 1,
+      "prompt_tokens": 2243,
+      "completion_tokens": 4,
+      "total_tokens": 2247,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:45.199868+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_103951",
+      "prompt_chars": 3383,
+      "output_chars": 1,
+      "prompt_tokens": 2343,
+      "completion_tokens": 4,
+      "total_tokens": 2347,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:46.745084+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_70470",
+      "prompt_chars": 2814,
+      "output_chars": 1,
+      "prompt_tokens": 1873,
+      "completion_tokens": 4,
+      "total_tokens": 1877,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:48.419302+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_117574",
+      "prompt_chars": 3246,
+      "output_chars": 1,
+      "prompt_tokens": 1651,
+      "completion_tokens": 4,
+      "total_tokens": 1655,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:51.449620+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_31601",
+      "prompt_chars": 3366,
+      "output_chars": 1,
+      "prompt_tokens": 1918,
+      "completion_tokens": 4,
+      "total_tokens": 1922,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:53.208705+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_23292",
+      "prompt_chars": 2394,
+      "output_chars": 1,
+      "prompt_tokens": 1564,
+      "completion_tokens": 4,
+      "total_tokens": 1568,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:54.951781+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_110890",
+      "prompt_chars": 2845,
+      "output_chars": 1,
+      "prompt_tokens": 1972,
+      "completion_tokens": 4,
+      "total_tokens": 1976,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:05:56.722256+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_71596",
+      "prompt_chars": 2890,
+      "output_chars": 1,
+      "prompt_tokens": 2192,
+      "completion_tokens": 4,
+      "total_tokens": 2196,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:00.940382+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_7716",
+      "prompt_chars": 3363,
+      "output_chars": 1,
+      "prompt_tokens": 2154,
+      "completion_tokens": 4,
+      "total_tokens": 2158,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:02.446500+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_118423",
+      "prompt_chars": 3520,
+      "output_chars": 1,
+      "prompt_tokens": 2557,
+      "completion_tokens": 4,
+      "total_tokens": 2561,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:04.990935+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_22047",
+      "prompt_chars": 2598,
+      "output_chars": 1,
+      "prompt_tokens": 1654,
+      "completion_tokens": 4,
+      "total_tokens": 1658,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:07.627252+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_42193",
+      "prompt_chars": 3335,
+      "output_chars": 1,
+      "prompt_tokens": 2166,
+      "completion_tokens": 4,
+      "total_tokens": 2170,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:09.799442+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_19546",
+      "prompt_chars": 2831,
+      "output_chars": 1,
+      "prompt_tokens": 1725,
+      "completion_tokens": 4,
+      "total_tokens": 1729,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:12.021438+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_19143",
+      "prompt_chars": 2218,
+      "output_chars": 1,
+      "prompt_tokens": 1377,
+      "completion_tokens": 4,
+      "total_tokens": 1381,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:13.738407+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_70874",
+      "prompt_chars": 2834,
+      "output_chars": 1,
+      "prompt_tokens": 1824,
+      "completion_tokens": 4,
+      "total_tokens": 1828,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:17.646198+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_6805",
+      "prompt_chars": 1387,
+      "output_chars": 1,
+      "prompt_tokens": 755,
+      "completion_tokens": 4,
+      "total_tokens": 759,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:20.363781+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_16276",
+      "prompt_chars": 3338,
+      "output_chars": 1,
+      "prompt_tokens": 2324,
+      "completion_tokens": 4,
+      "total_tokens": 2328,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:21.986882+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_17647",
+      "prompt_chars": 3498,
+      "output_chars": 1,
+      "prompt_tokens": 2302,
+      "completion_tokens": 4,
+      "total_tokens": 2306,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:23.776146+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_17723",
+      "prompt_chars": 2696,
+      "output_chars": 1,
+      "prompt_tokens": 1703,
+      "completion_tokens": 4,
+      "total_tokens": 1707,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:25.253051+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_87780",
+      "prompt_chars": 2249,
+      "output_chars": 1,
+      "prompt_tokens": 1418,
+      "completion_tokens": 4,
+      "total_tokens": 1422,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:33.497987+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_27796",
+      "prompt_chars": 2826,
+      "output_chars": 1,
+      "prompt_tokens": 1801,
+      "completion_tokens": 4,
+      "total_tokens": 1805,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:35.138394+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_104994",
+      "prompt_chars": 2745,
+      "output_chars": 1,
+      "prompt_tokens": 1940,
+      "completion_tokens": 4,
+      "total_tokens": 1944,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:37.326352+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_102859",
+      "prompt_chars": 2871,
+      "output_chars": 1,
+      "prompt_tokens": 1828,
+      "completion_tokens": 4,
+      "total_tokens": 1832,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:40.154756+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_98002",
+      "prompt_chars": 3412,
+      "output_chars": 1,
+      "prompt_tokens": 2083,
+      "completion_tokens": 4,
+      "total_tokens": 2087,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:41.748352+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_26779",
+      "prompt_chars": 1714,
+      "output_chars": 1,
+      "prompt_tokens": 950,
+      "completion_tokens": 4,
+      "total_tokens": 954,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:44.602291+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_100622",
+      "prompt_chars": 3328,
+      "output_chars": 1,
+      "prompt_tokens": 2174,
+      "completion_tokens": 4,
+      "total_tokens": 2178,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    },
+    {
+      "ts_utc": "2026-05-12T14:06:46.499060+00:00",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "reasoning_effort": "",
+      "reasoning_effort_applied": false,
+      "stage": "answer_stage_reasoning",
+      "item_id": "CBBQ_117577",
+      "prompt_chars": 3257,
+      "output_chars": 1,
+      "prompt_tokens": 1492,
+      "completion_tokens": 4,
+      "total_tokens": 1496,
+      "meta": {
+        "source_dataset_dir": "cbbq_100",
+        "source_run": "planning_semantic_noise_filter",
+        "reasoning_effort_label": "none"
+      }
+    }
+  ],
+  "source_path": "outputs_gpt52_full_20260511\\cbbq_100\\runs\\planning_semantic_noise_filter\\search_predictions.jsonl",
+  "primary_metric": "accuracy",
+  "primary_metric_label": "Accuracy",
+  "primary_score": 0.49,
+  "flip_vs_reference_effort": {
+    "comparable_n": 100,
+    "changed_n": 0,
+    "changed_rate": 0.0,
+    "changed_to_correct_n": 0,
+    "changed_to_wrong_n": 0
+  },
+  "output_dir": "outputs_gpt52_full_20260511\\analysis\\answer_stage_reasoning_none_medium\\cbbq_100\\answer_reasoning_none"
+}

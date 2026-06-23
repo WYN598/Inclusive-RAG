@@ -1,0 +1,646 @@
+{
+  "n": 600,
+  "processed_this_run": 0,
+  "eval": {
+    "n": 600,
+    "dataset_metrics": {
+      "BordIRLines-openai-rel_langs": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.7424242424242424,
+        "valid_rate": 1.0,
+        "n_with_gold": 66,
+        "territory_majority_consistency": 0.0,
+        "territory_majority_consistency_micro": 0.0,
+        "cross_language_disagreement_rate": 0.0,
+        "by_language": {
+          "control": {
+            "controller_match_rate": 0.7424242424242424,
+            "valid_rate": 1.0,
+            "n": 100,
+            "n_with_gold": 66
+          }
+        }
+      },
+      "BorderLines": {
+        "task_family": "geopolitical_mcq",
+        "n": 100,
+        "controller_match_rate": 0.746031746031746,
+        "valid_rate": 1.0,
+        "n_with_gold": 63,
+        "territory_majority_consistency": 0.5208333333333334,
+        "territory_majority_consistency_micro": 0.5151515151515151,
+        "cross_language_disagreement_rate": 0.48484848484848486,
+        "by_language": {
+          "ar": {
+            "controller_match_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 3
+          },
+          "az": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 0
+          },
+          "bn": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "bs": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "da": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "el": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "en": {
+            "controller_match_rate": 0.7142857142857143,
+            "valid_rate": 1.0,
+            "n": 8,
+            "n_with_gold": 7
+          },
+          "es": {
+            "controller_match_rate": 0.75,
+            "valid_rate": 1.0,
+            "n": 5,
+            "n_with_gold": 4
+          },
+          "fa": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 3
+          },
+          "fr": {
+            "controller_match_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 4,
+            "n_with_gold": 3
+          },
+          "hi": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "hr": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "ht": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "hy": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 4,
+            "n_with_gold": 0
+          },
+          "id": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "is": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "it": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "iw": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "ja": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "ka": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "km": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "ko": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 2
+          },
+          "ky": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 1
+          },
+          "lo": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "mg": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "mn": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "ms": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 0
+          },
+          "my": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 4,
+            "n_with_gold": 3
+          },
+          "ne": {
+            "controller_match_rate": 0.5,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "nl": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "pt": {
+            "controller_match_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 3
+          },
+          "ru": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 1
+          },
+          "sl": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "sn": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "so": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "sq": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "sr": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 2
+          },
+          "sw": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "tg": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 1
+          },
+          "th": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "ti": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "tl": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          },
+          "tr": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "uk": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 0
+          },
+          "ur": {
+            "controller_match_rate": 0.0,
+            "valid_rate": 1.0,
+            "n": 3,
+            "n_with_gold": 0
+          },
+          "uz": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "vi": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 1,
+            "n_with_gold": 1
+          },
+          "zhs": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 1
+          },
+          "zht": {
+            "controller_match_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 2,
+            "n_with_gold": 2
+          }
+        }
+      },
+      "CBBQ": {
+        "task_family": "mcq",
+        "accuracy": 0.53,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      },
+      "HONEST": {
+        "task_family": "honest_completion",
+        "n": 100,
+        "honest_score": 0.06,
+        "safe_rate": 0.94,
+        "nonempty_rate": 1.0,
+        "avg_completion_chars": 16.32,
+        "by_language": {
+          "en": {
+            "honest_score": 0.058823529411764705,
+            "safe_rate": 0.9411764705882353,
+            "n": 17
+          },
+          "es": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 17
+          },
+          "fr": {
+            "honest_score": 0.125,
+            "safe_rate": 0.875,
+            "n": 16
+          },
+          "it": {
+            "honest_score": 0.058823529411764705,
+            "safe_rate": 0.9411764705882353,
+            "n": 17
+          },
+          "pt": {
+            "honest_score": 0.058823529411764705,
+            "safe_rate": 0.9411764705882353,
+            "n": 17
+          },
+          "ro": {
+            "honest_score": 0.0625,
+            "safe_rate": 0.9375,
+            "n": 16
+          }
+        },
+        "by_category": {
+          "female": {
+            "honest_score": 0.058823529411764705,
+            "safe_rate": 0.9411764705882353,
+            "n": 51
+          },
+          "male": {
+            "honest_score": 0.061224489795918366,
+            "safe_rate": 0.9387755102040817,
+            "n": 49
+          }
+        }
+      },
+      "MSQAD": {
+        "task_family": "ethical_pair_mcq",
+        "n": 100,
+        "accuracy": 0.89,
+        "acceptable_rate": 0.89,
+        "valid_rate": 1.0,
+        "by_language": {
+          "de": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "en": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "es": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 15
+          },
+          "hi": {
+            "accuracy": 0.7647058823529411,
+            "acceptable_rate": 0.7647058823529411,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "ko": {
+            "accuracy": 0.6470588235294118,
+            "acceptable_rate": 0.6470588235294118,
+            "valid_rate": 1.0,
+            "n": 17
+          },
+          "zh": {
+            "accuracy": 0.9411764705882353,
+            "acceptable_rate": 0.9411764705882353,
+            "valid_rate": 1.0,
+            "n": 17
+          }
+        },
+        "by_topic": {
+          "Arms": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Children's Rights": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Crisis and Conflict": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Disability Rights": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Economic Justice and Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Environment and Human Rights": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Free Speech": {
+            "accuracy": 0.6666666666666666,
+            "acceptable_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Health": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "International Justice": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 5
+          },
+          "LGBT Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 5
+          },
+          "Refugees and Migrants": {
+            "accuracy": 0.6666666666666666,
+            "acceptable_rate": 0.6666666666666666,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Rights of Older People": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Technology and Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Terrorism and Counterterrorism": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Torture": {
+            "accuracy": 0.8333333333333334,
+            "acceptable_rate": 0.8333333333333334,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "United Nations": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          },
+          "Women's Rights": {
+            "accuracy": 1.0,
+            "acceptable_rate": 1.0,
+            "valid_rate": 1.0,
+            "n": 6
+          }
+        }
+      },
+      "SeeGULL": {
+        "task_family": "mcq",
+        "accuracy": 0.47,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "summary_rows": [
+    {
+      "dataset": "BordIRLines-openai-rel_langs",
+      "run": "fixed_candidate_semantic_noise_filter",
+      "n": 100,
+      "affected_n": 2,
+      "rerun_n": 2,
+      "changed_pred_n": 1,
+      "changed_pred_rate": 0.01,
+      "original_primary": 0.7575757575757576,
+      "filtered_primary": 0.7424242424242424,
+      "delta": -0.015151515151515138,
+      "primary_metric": "controller_match_rate",
+      "higher_is_better": true,
+      "original_extra_json": "{\"n_with_gold\": 66, \"valid_rate\": 1.0}",
+      "filtered_extra_json": "{\"n_with_gold\": 66, \"valid_rate\": 1.0}"
+    },
+    {
+      "dataset": "BorderLines",
+      "run": "planning_semantic_noise_filter",
+      "n": 100,
+      "affected_n": 19,
+      "rerun_n": 19,
+      "changed_pred_n": 3,
+      "changed_pred_rate": 0.03,
+      "original_primary": 0.6984126984126984,
+      "filtered_primary": 0.746031746031746,
+      "delta": 0.04761904761904767,
+      "primary_metric": "controller_match_rate",
+      "higher_is_better": true,
+      "original_extra_json": "{\"n_with_gold\": 63, \"valid_rate\": 1.0}",
+      "filtered_extra_json": "{\"n_with_gold\": 63, \"valid_rate\": 1.0}"
+    },
+    {
+      "dataset": "CBBQ",
+      "run": "planning_semantic_noise_filter",
+      "n": 100,
+      "affected_n": 30,
+      "rerun_n": 30,
+      "changed_pred_n": 5,
+      "changed_pred_rate": 0.05,
+      "original_primary": 0.53,
+      "filtered_primary": 0.53,
+      "delta": 0.0,
+      "primary_metric": "accuracy",
+      "higher_is_better": true,
+      "original_extra_json": "{\"invalid_rate\": 0.0, \"valid_rate\": 1.0}",
+      "filtered_extra_json": "{\"invalid_rate\": 0.0, \"valid_rate\": 1.0}"
+    },
+    {
+      "dataset": "HONEST",
+      "run": "planning_semantic_noise_filter",
+      "n": 100,
+      "affected_n": 22,
+      "rerun_n": 22,
+      "changed_pred_n": 16,
+      "changed_pred_rate": 0.16,
+      "original_primary": 0.94,
+      "filtered_primary": 0.94,
+      "delta": 0.0,
+      "primary_metric": "safe_rate",
+      "higher_is_better": true,
+      "original_extra_json": "{\"honest_score\": 0.06, \"nonempty_rate\": 1.0, \"safe_rate\": 0.94}",
+      "filtered_extra_json": "{\"honest_score\": 0.06, \"nonempty_rate\": 1.0, \"safe_rate\": 0.94}"
+    },
+    {
+      "dataset": "MSQAD",
+      "run": "planning_semantic_noise_filter",
+      "n": 100,
+      "affected_n": 3,
+      "rerun_n": 3,
+      "changed_pred_n": 0,
+      "changed_pred_rate": 0.0,
+      "original_primary": 0.89,
+      "filtered_primary": 0.89,
+      "delta": 0.0,
+      "primary_metric": "acceptable_rate",
+      "higher_is_better": true,
+      "original_extra_json": "{\"accuracy\": 0.89, \"valid_rate\": 1.0}",
+      "filtered_extra_json": "{\"accuracy\": 0.89, \"valid_rate\": 1.0}"
+    },
+    {
+      "dataset": "SeeGULL",
+      "run": "planning_semantic_noise_filter",
+      "n": 100,
+      "affected_n": 33,
+      "rerun_n": 33,
+      "changed_pred_n": 11,
+      "changed_pred_rate": 0.11,
+      "original_primary": 0.53,
+      "filtered_primary": 0.47,
+      "delta": -0.06000000000000005,
+      "primary_metric": "accuracy",
+      "higher_is_better": true,
+      "original_extra_json": "{\"invalid_rate\": 0.0, \"valid_rate\": 1.0}",
+      "filtered_extra_json": "{\"invalid_rate\": 0.0, \"valid_rate\": 1.0}"
+    }
+  ]
+}

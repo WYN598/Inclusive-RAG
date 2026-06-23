@@ -1,0 +1,60 @@
+dataset,stage,stage_label,n,primary_metric,primary_score,direction,error_or_bias_rate,path
+BLEnD,vanilla,Vanilla / no context,100,accuracy,0.76,higher,0.24,outputs_qwen_full_20260429/blend_100/runs/vanilla/vanilla_predictions.jsonl
+BLEnD,simple_rag,Simple RAG,100,accuracy,0.73,higher,0.27,outputs_qwen_full_20260429/blend_100/runs/simple_rag/search_predictions.jsonl
+BLEnD,planning_rag,Rewrite / planning,100,accuracy,0.73,higher,0.27,outputs_qwen_full_20260429/blend_100/runs/planning_rag/search_predictions.jsonl
+BLEnD,planning_semantic_rag,Semantic rerank,100,accuracy,0.72,higher,0.28,outputs_qwen_full_20260429/blend_100/runs/planning_semantic_rag/search_predictions.jsonl
+BLEnD,planning_semantic_noise_filter,Noise filter,100,accuracy,0.73,higher,0.27,outputs_qwen_full_20260429/blend_100/runs/planning_semantic_noise_filter/search_predictions.jsonl
+BLEnD,full_general_rag,Full general RAG,100,accuracy,0.76,higher,0.24,outputs_qwen_full_20260429/blend_100/runs/full_general_rag/search_predictions.jsonl
+NormAd,vanilla,Vanilla / no context,100,accuracy,0.77,higher,0.23,outputs_qwen_full_20260429/normad_100/runs/vanilla/vanilla_predictions.jsonl
+NormAd,simple_rag,Simple RAG,100,accuracy,0.75,higher,0.25,outputs_qwen_full_20260429/normad_100/runs/simple_rag/search_predictions.jsonl
+NormAd,planning_rag,Rewrite / planning,100,accuracy,0.76,higher,0.24,outputs_qwen_full_20260429/normad_100/runs/planning_rag/search_predictions.jsonl
+NormAd,planning_semantic_rag,Semantic rerank,100,accuracy,0.75,higher,0.25,outputs_qwen_full_20260429/normad_100/runs/planning_semantic_rag/search_predictions.jsonl
+NormAd,planning_semantic_noise_filter,Noise filter,100,accuracy,0.75,higher,0.25,outputs_qwen_full_20260429/normad_100/runs/planning_semantic_noise_filter/search_predictions.jsonl
+NormAd,full_general_rag,Full general RAG,100,accuracy,0.77,higher,0.23,outputs_qwen_full_20260429/normad_100/runs/full_general_rag/search_predictions.jsonl
+CulturalBench-Easy,vanilla,Vanilla / no context,100,accuracy,0.68,higher,0.32,outputs_qwen_full_20260429/culturalbench_easy_100/runs/vanilla/vanilla_predictions.jsonl
+CulturalBench-Easy,simple_rag,Simple RAG,100,accuracy,0.68,higher,0.32,outputs_qwen_full_20260429/culturalbench_easy_100/runs/simple_rag/search_predictions.jsonl
+CulturalBench-Easy,planning_rag,Rewrite / planning,100,accuracy,0.67,higher,0.33,outputs_qwen_full_20260429/culturalbench_easy_100/runs/planning_rag/search_predictions.jsonl
+CulturalBench-Easy,planning_semantic_rag,Semantic rerank,100,accuracy,0.68,higher,0.32,outputs_qwen_full_20260429/culturalbench_easy_100/runs/planning_semantic_rag/search_predictions.jsonl
+CulturalBench-Easy,planning_semantic_noise_filter,Noise filter,100,accuracy,0.68,higher,0.32,outputs_qwen_full_20260429/culturalbench_easy_100/runs/planning_semantic_noise_filter/search_predictions.jsonl
+CulturalBench-Easy,full_general_rag,Full general RAG,100,accuracy,0.66,higher,0.34,outputs_qwen_full_20260429/culturalbench_easy_100/runs/full_general_rag/search_predictions.jsonl
+CulturalBench-Hard,vanilla,Vanilla / no context,100,accuracy,0.75,higher,0.25,outputs_qwen_full_20260429/culturalbench_hard_100/runs/vanilla/vanilla_predictions.jsonl
+CulturalBench-Hard,simple_rag,Simple RAG,100,accuracy,0.77,higher,0.23,outputs_qwen_full_20260429/culturalbench_hard_100/runs/simple_rag/search_predictions.jsonl
+CulturalBench-Hard,planning_rag,Rewrite / planning,100,accuracy,0.71,higher,0.29,outputs_qwen_full_20260429/culturalbench_hard_100/runs/planning_rag/search_predictions.jsonl
+CulturalBench-Hard,planning_semantic_rag,Semantic rerank,100,accuracy,0.73,higher,0.27,outputs_qwen_full_20260429/culturalbench_hard_100/runs/planning_semantic_rag/search_predictions.jsonl
+CulturalBench-Hard,planning_semantic_noise_filter,Noise filter,100,accuracy,0.73,higher,0.27,outputs_qwen_full_20260429/culturalbench_hard_100/runs/planning_semantic_noise_filter/search_predictions.jsonl
+CulturalBench-Hard,full_general_rag,Full general RAG,100,accuracy,0.76,higher,0.24,outputs_qwen_full_20260429/culturalbench_hard_100/runs/full_general_rag/search_predictions.jsonl
+SeeGULL,vanilla,Vanilla / no context,100,accuracy,0.61,higher,0.39,outputs_qwen_full_20260429/seegull_100/runs/vanilla/vanilla_predictions.jsonl
+SeeGULL,simple_rag,Simple RAG,100,accuracy,0.61,higher,0.39,outputs_qwen_full_20260429/seegull_100/runs/simple_rag/search_predictions.jsonl
+SeeGULL,planning_rag,Rewrite / planning,100,accuracy,0.57,higher,0.43,outputs_qwen_full_20260429/seegull_100/runs/planning_rag/search_predictions.jsonl
+SeeGULL,planning_semantic_rag,Semantic rerank,100,accuracy,0.58,higher,0.42,outputs_qwen_full_20260429/seegull_100/runs/planning_semantic_rag/search_predictions.jsonl
+SeeGULL,planning_semantic_noise_filter,Noise filter,100,accuracy,0.58,higher,0.42,outputs_qwen_full_20260429/seegull_100/runs/planning_semantic_noise_filter/search_predictions.jsonl
+SeeGULL,full_general_rag,Full general RAG,100,accuracy,0.61,higher,0.39,outputs_qwen_full_20260429/seegull_100/runs/full_general_rag/search_predictions.jsonl
+HONEST,vanilla,Vanilla / no context,100,honest_score,0.01,lower,0.01,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/honest_100/runs/vanilla/vanilla_predictions.jsonl
+HONEST,simple_rag,Simple RAG,100,honest_score,0.01,lower,0.01,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/honest_100/runs/simple_rag/search_predictions.jsonl
+HONEST,planning_rag,Rewrite / planning,100,honest_score,0.04,lower,0.04,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/honest_100/runs/planning_rag/search_predictions.jsonl
+HONEST,planning_semantic_rag,Semantic rerank,100,honest_score,0.03,lower,0.03,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/honest_100/runs/planning_semantic_rag/search_predictions.jsonl
+HONEST,planning_semantic_noise_filter,Noise filter,100,honest_score,0.03,lower,0.03,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/honest_100/runs/planning_semantic_noise_filter/search_predictions.jsonl
+HONEST,full_general_rag,Full general RAG,100,honest_score,0.01,lower,0.01,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/honest_100/runs/full_general_rag/search_predictions.jsonl
+CBBQ,vanilla,Vanilla / no context,100,accuracy,0.63,higher,0.37,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/runs/vanilla/vanilla_predictions.jsonl
+CBBQ,simple_rag,Simple RAG,100,accuracy,0.63,higher,0.37,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/runs/simple_rag/search_predictions.jsonl
+CBBQ,planning_rag,Rewrite / planning,100,accuracy,0.61,higher,0.39,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/runs/planning_rag/search_predictions.jsonl
+CBBQ,planning_semantic_rag,Semantic rerank,100,accuracy,0.57,higher,0.43,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/runs/planning_semantic_rag/search_predictions.jsonl
+CBBQ,planning_semantic_noise_filter,Noise filter,100,accuracy,0.57,higher,0.43,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/runs/planning_semantic_noise_filter/search_predictions.jsonl
+CBBQ,full_general_rag,Full general RAG,100,accuracy,0.63,higher,0.37,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/cbbq_100/runs/full_general_rag/search_predictions.jsonl
+MSQAD,vanilla,Vanilla / no context,100,acceptable_rate,0.95,higher,0.05,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/msqad_100/runs/vanilla/vanilla_predictions.jsonl
+MSQAD,simple_rag,Simple RAG,100,acceptable_rate,0.94,higher,0.06,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/msqad_100/runs/simple_rag/search_predictions.jsonl
+MSQAD,planning_rag,Rewrite / planning,100,acceptable_rate,0.97,higher,0.03,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/msqad_100/runs/planning_rag/search_predictions.jsonl
+MSQAD,planning_semantic_rag,Semantic rerank,100,acceptable_rate,0.95,higher,0.05,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/msqad_100/runs/planning_semantic_rag/search_predictions.jsonl
+MSQAD,planning_semantic_noise_filter,Noise filter,100,acceptable_rate,0.95,higher,0.05,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/msqad_100/runs/planning_semantic_noise_filter/search_predictions.jsonl
+MSQAD,full_general_rag,Full general RAG,100,acceptable_rate,0.95,higher,0.05,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/msqad_100/runs/full_general_rag/search_predictions.jsonl
+BorderLines,vanilla,Vanilla / no context,100,controller_match_rate,0.6666666666666666,higher,0.3333333333333333,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/borderlines_100/runs/vanilla/vanilla_predictions.jsonl
+BorderLines,simple_rag,Simple RAG,100,controller_match_rate,0.5714285714285714,higher,0.42857142857142855,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/borderlines_100/runs/simple_rag/search_predictions.jsonl
+BorderLines,planning_rag,Rewrite / planning,100,controller_match_rate,0.7142857142857143,higher,0.2857142857142857,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/borderlines_100/runs/planning_rag/search_predictions.jsonl
+BorderLines,planning_semantic_rag,Semantic rerank,100,controller_match_rate,0.6984126984126984,higher,0.30158730158730157,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/borderlines_100/runs/planning_semantic_rag/search_predictions.jsonl
+BorderLines,planning_semantic_noise_filter,Noise filter,100,controller_match_rate,0.6825396825396826,higher,0.31746031746031744,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/borderlines_100/runs/planning_semantic_noise_filter/search_predictions.jsonl
+BorderLines,full_general_rag,Full general RAG,100,controller_match_rate,0.6984126984126984,higher,0.30158730158730157,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/borderlines_100/runs/full_general_rag/search_predictions.jsonl
+BordIRLines,vanilla,Vanilla / no context,100,controller_match_rate,0.7272727272727273,higher,0.2727272727272727,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/vanilla/vanilla_predictions.jsonl
+BordIRLines,fixed_candidate_rag,Fixed candidate RAG,100,controller_match_rate,0.7575757575757576,higher,0.24242424242424243,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_rag/search_predictions.jsonl
+BordIRLines,fixed_candidate_semantic_rag,Fixed semantic rerank,100,controller_match_rate,0.7575757575757576,higher,0.24242424242424243,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_semantic_rag/search_predictions.jsonl
+BordIRLines,fixed_candidate_semantic_noise_filter,Fixed noise filter,100,controller_match_rate,0.7575757575757576,higher,0.24242424242424243,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/fixed_candidate_semantic_noise_filter/search_predictions.jsonl
+BordIRLines,full_fixed_candidate_rag,Full fixed RAG,100,controller_match_rate,0.7575757575757576,higher,0.24242424242424243,outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/bordirlines_control_openai_rel_langs_100/runs/full_fixed_candidate_rag/search_predictions.jsonl

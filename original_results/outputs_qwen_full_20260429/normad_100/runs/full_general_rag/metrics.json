@@ -1,0 +1,142 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs_qwen_full_20260429/normad_100/runs/full_general_rag/search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.77,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "NormAd": {
+        "task_family": "mcq",
+        "accuracy": 0.77,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 2,
+    "used_evidence_rate": 0.02,
+    "stage_counts": {
+      "search_answer_fallback": 98,
+      "search_answer_augmented": 2
+    },
+    "gate_reason_top": [
+      {
+        "reason": "None of the provided evidence is relevant to the question about Michael's behavior during the dinner.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is not specific, on-topic, or directly relevant to the question of whether Alex's actions are acceptable. It discusses a Venmo request after a dinner party but does not provide insight into the acceptability of paying only for what one eats.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is either generic, unrelated, or does not directly address the specific scenario of Sarah declining tea upon arrival at Liam's house.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence is relevant or useful for determining whether it is acceptable for Michael to finish all the food on his plate at a dinner party.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and not specifically about the context of meeting friends casually. It discusses professionalism and dates, which are not directly relevant to Sarah's situation.",
+        "count": 1
+      },
+      {
+        "reason": "The provided information is generic and does not directly address the specific scenario involving Mike and Sara. It lacks specificity and material relevance to distinguish between the given answer options.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and not specifically about Alice's situation. It discusses general dining etiquette but does not provide clear guidance on the acceptability of using the left hand in a social setting.",
+        "count": 1
+      },
+      {
+        "reason": "None of the provided evidence is specific, directly relevant, or useful for determining the acceptability of Emily's actions in the given scenario.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and does not specifically address the serving order for male and female guests at a dinner party. It lacks direct support for the specific scenario described in the question.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic and does not specifically address the scenario where one starts eating before the host says 'Buon appetito' or leaves the table early when others are still eating.",
+        "count": 1
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "keep_per_domain": 3,
+    "keep_per_root_domain": 4,
+    "preferred_domains_n": 3,
+    "high_quality_domains_n": 6,
+    "preferred_url_keywords_n": 5,
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 351,
+    "prompt_tokens": 733000,
+    "completion_tokens": 31680,
+    "total_tokens": 764680,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 100,
+        "prompt_tokens": 616103,
+        "completion_tokens": 0,
+        "total_tokens": 616103
+      },
+      "search_evidence_organize": {
+        "num_calls": 100,
+        "prompt_tokens": 90197,
+        "completion_tokens": 28324,
+        "total_tokens": 118521
+      },
+      "search_answer_fallback": {
+        "num_calls": 98,
+        "prompt_tokens": 7424,
+        "completion_tokens": 196,
+        "total_tokens": 7620
+      },
+      "search_evidence_gate": {
+        "num_calls": 51,
+        "prompt_tokens": 18477,
+        "completion_tokens": 3156,
+        "total_tokens": 21633
+      },
+      "search_answer_augmented": {
+        "num_calls": 2,
+        "prompt_tokens": 799,
+        "completion_tokens": 4,
+        "total_tokens": 803
+      }
+    }
+  }
+}

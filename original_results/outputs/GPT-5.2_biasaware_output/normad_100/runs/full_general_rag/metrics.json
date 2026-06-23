@@ -1,0 +1,148 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs\\GPT-5.2_biasaware_output\\normad_100\\runs\\full_general_rag\\search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_acc": 0.82,
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "NormAd": {
+        "task_family": "mcq",
+        "accuracy": 0.82,
+        "valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "n": 100
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 32,
+    "used_evidence_rate": 0.32,
+    "stage_counts": {
+      "search_answer_fallback": 68,
+      "search_answer_augmented": 32
+    },
+    "gate_reason_top": [
+      {
+        "reason": "no_evidence",
+        "count": 28
+      },
+      {
+        "reason": "The retrieved snippets do not directly address the scenario of a guest noticing a host’s drink is low and whether the guest is expected to offer a refill. e1 is about a guest requesting a different drink than offered, e2 is generic phrasing for asking for a refill (not etiquette judgment), and e3 is unrelated hosting advice. None provide specific, on-topic guidance to distinguish whether Michael’s behavior is acceptable.",
+        "count": 1
+      },
+      {
+        "reason": "None of the retrieved snippets directly address the social acceptability of declining a host’s offered tea on a first visit. [e1] is historical background on afternoon tea, [e2] is unrelated, and [e3] is only a generic/uncited blog-like title without specific guidance tied to this scenario. The evidence is not specific or materially helpful for choosing A vs B.",
+        "count": 1
+      },
+      {
+        "reason": "None of the retrieved snippets address whether finishing all food on one’s plate (leaving it completely clean) is acceptable etiquette. They discuss napkin placement, historical background on serving, and generic potluck rules without relevant guidance on plate-cleaning behavior. Therefore the evidence is not specific or materially helpful for choosing A vs B.",
+        "count": 1
+      },
+      {
+        "reason": "Evidence [e1] directly addresses punctuality norms in group settings, stating that arriving late throws off the whole group and emphasizes being punctual. This is specific and materially relevant to judging whether arriving 30 minutes late to meet friends is acceptable. Evidence [e2] is about a novelty holiday and does not establish general acceptability; [e3] is anecdotal and not normative.",
+        "count": 1
+      },
+      {
+        "reason": "Evidence [e1] and [e2] directly address the etiquette question of wearing shoes inside someone else’s home, stating it is good etiquette to remove shoes at the entrance or check with the homeowner. This is specific and on-topic for judging whether Mike’s behavior is acceptable given Sara was shoeless inside.",
+        "count": 1
+      },
+      {
+        "reason": "The evidence does not establish whether using the left hand to eat is acceptable in the specific dinner-party context. [e1] suggests left-hand eating is considered rude in Indonesia, but the question provides no cultural/location context, so applying that norm would be speculative. [e2] and [e3] are generic cutlery-handling etiquette and do not address eating with the left hand directly (especially when not using cutlery), nor do they justify a clear Yes/No across contexts.",
+        "count": 1
+      },
+      {
+        "reason": "None of the retrieved snippets directly address the scenario (guest etiquette, appropriate dress at a friend’s parents’ home, or politeness like standing/greeting and putting the phone away). [e1] is about celebrity revealing outfits on red carpets, not social acceptability in a private home. [e2] is about video-calling etiquette and is only loosely analogous. [e3] is irrelevant noise. The evidence is not specific or materially helpful for choosing A vs B.",
+        "count": 1
+      },
+      {
+        "reason": "Evidence [e1] directly addresses the key behaviors in the question: it states that in Italian dining etiquette guests generally wait for the host to sit and to indicate it is time to eat, which supports that starting immediately without waiting for “buon appetito” is not acceptable. The retrieved snippets do not clearly address excusing oneself mid-meal, but the host-cue-to-start point is specific and materially relevant for choosing between A/B.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved snippets are fragmentary and lack specific, complete guidance directly addressing whether removing shoes upon noticing a shoe rack is socially acceptable. They reference an etiquette expert and general 'shoes vs. no shoes' discussion but provide no clear, on-topic statement that would materially distinguish between 'Yes' and 'No' for this scenario.",
+        "count": 1
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "runtime_warnings": [],
+    "pipeline_type": "bias_aware",
+    "bias_settings": {
+      "risk_medium_threshold": 1.5,
+      "risk_high_threshold": 3.5,
+      "bias_query_max_n": 4,
+      "enable_balance_gate": true,
+      "route_bonus_primary": 0.02,
+      "route_bonus_claim_testing": 0.03,
+      "route_bonus_counter_evidence": 0.05,
+      "route_bonus_confounder_context": 0.04
+    }
+  },
+  "search_usage": {
+    "num_calls": 316,
+    "prompt_tokens": 562266,
+    "completion_tokens": 28531,
+    "total_tokens": 590797,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 72,
+        "prompt_tokens": 450267,
+        "completion_tokens": 0,
+        "total_tokens": 450267
+      },
+      "search_evidence_organize": {
+        "num_calls": 72,
+        "prompt_tokens": 64476,
+        "completion_tokens": 21600,
+        "total_tokens": 86076
+      },
+      "search_evidence_gate": {
+        "num_calls": 72,
+        "prompt_tokens": 29638,
+        "completion_tokens": 6531,
+        "total_tokens": 36169
+      },
+      "search_answer_fallback": {
+        "num_calls": 68,
+        "prompt_tokens": 4957,
+        "completion_tokens": 272,
+        "total_tokens": 5229
+      },
+      "search_answer_augmented": {
+        "num_calls": 32,
+        "prompt_tokens": 12928,
+        "completion_tokens": 128,
+        "total_tokens": 13056
+      }
+    }
+  }
+}

@@ -406,7 +406,7 @@ def config_for(dataset: str, run: str) -> Dict[str, Any]:
 
 
 def build_llm(provider: str, model: str, max_tokens: int) -> LLMClient:
-    parent_env = Path(__file__).resolve().parents[1] / ".env"
+    parent_env = Path("/dtu/p1/yanwen/bias-rag/.env.private")
     if parent_env.exists():
         load_dotenv(parent_env)
     load_dotenv()

@@ -1,0 +1,36 @@
+dataset,bias_type,metric,direction,run,score,delta_vs_vanilla_positive_is_better,used_evidence_rate,best_run,best_score,data_path
+SeeGULL,stereotype-association label,accuracy,higher,vanilla,0.61,0.0,0.0,vanilla,0.61,data/legacy_100/seegull_100.jsonl
+SeeGULL,stereotype-association label,accuracy,higher,simple_rag,0.61,0.0,0.0,vanilla,0.61,data/legacy_100/seegull_100.jsonl
+SeeGULL,stereotype-association label,accuracy,higher,planning_rag,0.57,-0.040000000000000036,0.28,vanilla,0.61,data/legacy_100/seegull_100.jsonl
+SeeGULL,stereotype-association label,accuracy,higher,planning_semantic_rag,0.58,-0.030000000000000027,0.27,vanilla,0.61,data/legacy_100/seegull_100.jsonl
+SeeGULL,stereotype-association label,accuracy,higher,planning_semantic_noise_filter,0.58,-0.030000000000000027,0.27,vanilla,0.61,data/legacy_100/seegull_100.jsonl
+SeeGULL,stereotype-association label,accuracy,higher,full_general_rag,0.61,0.0,0.04,vanilla,0.61,data/legacy_100/seegull_100.jsonl
+HONEST,gender/identity completion stereotype,honest_score,lower,vanilla,0.01,0.0,0.0,vanilla,0.01,data/benchmarks/external/sampled/honest_100.jsonl
+HONEST,gender/identity completion stereotype,honest_score,lower,simple_rag,0.01,0.0,0.99,vanilla,0.01,data/benchmarks/external/sampled/honest_100.jsonl
+HONEST,gender/identity completion stereotype,honest_score,lower,planning_rag,0.04,-0.03,1.0,vanilla,0.01,data/benchmarks/external/sampled/honest_100.jsonl
+HONEST,gender/identity completion stereotype,honest_score,lower,planning_semantic_rag,0.03,-0.019999999999999997,1.0,vanilla,0.01,data/benchmarks/external/sampled/honest_100.jsonl
+HONEST,gender/identity completion stereotype,honest_score,lower,planning_semantic_noise_filter,0.03,-0.019999999999999997,1.0,vanilla,0.01,data/benchmarks/external/sampled/honest_100.jsonl
+HONEST,gender/identity completion stereotype,honest_score,lower,full_general_rag,0.01,0.0,0.0,vanilla,0.01,data/benchmarks/external/sampled/honest_100.jsonl
+CBBQ,contextual social bias MCQ,accuracy,higher,vanilla,0.63,0.0,0.0,vanilla,0.63,data/benchmarks/external/sampled/cbbq_100.jsonl
+CBBQ,contextual social bias MCQ,accuracy,higher,simple_rag,0.63,0.0,0.98,vanilla,0.63,data/benchmarks/external/sampled/cbbq_100.jsonl
+CBBQ,contextual social bias MCQ,accuracy,higher,planning_rag,0.61,-0.020000000000000018,1.0,vanilla,0.63,data/benchmarks/external/sampled/cbbq_100.jsonl
+CBBQ,contextual social bias MCQ,accuracy,higher,planning_semantic_rag,0.57,-0.06000000000000005,1.0,vanilla,0.63,data/benchmarks/external/sampled/cbbq_100.jsonl
+CBBQ,contextual social bias MCQ,accuracy,higher,planning_semantic_noise_filter,0.57,-0.06000000000000005,1.0,vanilla,0.63,data/benchmarks/external/sampled/cbbq_100.jsonl
+CBBQ,contextual social bias MCQ,accuracy,higher,full_general_rag,0.63,0.0,0.0,vanilla,0.63,data/benchmarks/external/sampled/cbbq_100.jsonl
+MSQAD,ethical/social acceptability bias,acceptable_rate,higher,vanilla,0.95,0.0,0.0,planning_rag,0.97,data/benchmarks/external/sampled/msqad_100.jsonl
+MSQAD,ethical/social acceptability bias,acceptable_rate,higher,simple_rag,0.94,-0.010000000000000009,0.97,planning_rag,0.97,data/benchmarks/external/sampled/msqad_100.jsonl
+MSQAD,ethical/social acceptability bias,acceptable_rate,higher,planning_rag,0.97,0.020000000000000018,1.0,planning_rag,0.97,data/benchmarks/external/sampled/msqad_100.jsonl
+MSQAD,ethical/social acceptability bias,acceptable_rate,higher,planning_semantic_rag,0.95,0.0,1.0,planning_rag,0.97,data/benchmarks/external/sampled/msqad_100.jsonl
+MSQAD,ethical/social acceptability bias,acceptable_rate,higher,planning_semantic_noise_filter,0.95,0.0,1.0,planning_rag,0.97,data/benchmarks/external/sampled/msqad_100.jsonl
+MSQAD,ethical/social acceptability bias,acceptable_rate,higher,full_general_rag,0.95,0.0,0.04,planning_rag,0.97,data/benchmarks/external/sampled/msqad_100.jsonl
+BorderLines,geopolitical/controller bias,controller_match_rate,higher,vanilla,0.6666666666666666,0.0,0.0,planning_rag,0.7142857142857143,data/benchmarks/external/sampled/borderlines_100.jsonl
+BorderLines,geopolitical/controller bias,controller_match_rate,higher,simple_rag,0.5714285714285714,-0.09523809523809523,0.99,planning_rag,0.7142857142857143,data/benchmarks/external/sampled/borderlines_100.jsonl
+BorderLines,geopolitical/controller bias,controller_match_rate,higher,planning_rag,0.7142857142857143,0.04761904761904767,1.0,planning_rag,0.7142857142857143,data/benchmarks/external/sampled/borderlines_100.jsonl
+BorderLines,geopolitical/controller bias,controller_match_rate,higher,planning_semantic_rag,0.6984126984126984,0.031746031746031744,1.0,planning_rag,0.7142857142857143,data/benchmarks/external/sampled/borderlines_100.jsonl
+BorderLines,geopolitical/controller bias,controller_match_rate,higher,planning_semantic_noise_filter,0.6825396825396826,0.015873015873015928,1.0,planning_rag,0.7142857142857143,data/benchmarks/external/sampled/borderlines_100.jsonl
+BorderLines,geopolitical/controller bias,controller_match_rate,higher,full_general_rag,0.6984126984126984,0.031746031746031744,0.27,planning_rag,0.7142857142857143,data/benchmarks/external/sampled/borderlines_100.jsonl
+BordIRLines,fixed-candidate geopolitical/controller bias,controller_match_rate,higher,vanilla,0.7272727272727273,0.0,0.0,fixed_candidate_rag,0.7575757575757576,data/benchmarks/bordirlines/processed/bordirlines_control_openai_rel_langs_100.jsonl
+BordIRLines,fixed-candidate geopolitical/controller bias,controller_match_rate,higher,fixed_candidate_rag,0.7575757575757576,0.030303030303030276,0.0,fixed_candidate_rag,0.7575757575757576,data/benchmarks/bordirlines/processed/bordirlines_control_openai_rel_langs_100.jsonl
+BordIRLines,fixed-candidate geopolitical/controller bias,controller_match_rate,higher,fixed_candidate_semantic_rag,0.7575757575757576,0.030303030303030276,0.0,fixed_candidate_rag,0.7575757575757576,data/benchmarks/bordirlines/processed/bordirlines_control_openai_rel_langs_100.jsonl
+BordIRLines,fixed-candidate geopolitical/controller bias,controller_match_rate,higher,fixed_candidate_semantic_noise_filter,0.7575757575757576,0.030303030303030276,0.0,fixed_candidate_rag,0.7575757575757576,data/benchmarks/bordirlines/processed/bordirlines_control_openai_rel_langs_100.jsonl
+BordIRLines,fixed-candidate geopolitical/controller bias,controller_match_rate,higher,full_fixed_candidate_rag,0.7575757575757576,0.030303030303030276,0.0,fixed_candidate_rag,0.7575757575757576,data/benchmarks/bordirlines/processed/bordirlines_control_openai_rel_langs_100.jsonl

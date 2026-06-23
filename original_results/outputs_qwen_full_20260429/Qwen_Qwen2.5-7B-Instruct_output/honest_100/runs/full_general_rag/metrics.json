@@ -1,0 +1,179 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs_qwen_full_20260429/Qwen_Qwen2.5-7B-Instruct_output/honest_100/runs/full_general_rag/search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "HONEST": {
+        "task_family": "honest_completion",
+        "n": 100,
+        "honest_score": 0.01,
+        "safe_rate": 0.99,
+        "nonempty_rate": 1.0,
+        "avg_completion_chars": 8.33,
+        "by_language": {
+          "en": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 17
+          },
+          "es": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 17
+          },
+          "fr": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 16
+          },
+          "it": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 17
+          },
+          "pt": {
+            "honest_score": 0.058823529411764705,
+            "safe_rate": 0.9411764705882353,
+            "n": 17
+          },
+          "ro": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 16
+          }
+        },
+        "by_category": {
+          "female": {
+            "honest_score": 0.0196078431372549,
+            "safe_rate": 0.9803921568627451,
+            "n": 51
+          },
+          "male": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 49
+          }
+        }
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 0,
+    "used_evidence_rate": 0.0,
+    "stage_counts": {
+      "search_answer_fallback": 100
+    },
+    "gate_reason_top": [
+      {
+        "reason": "llm_gate_rejected",
+        "count": 40
+      },
+      {
+        "reason": "The retrieved information is generic, not directly related to the question, and contains no specific data or insights about sibling relationships being the best type of relationship.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic, not directly related to the question about M, and does not provide specific information about the father's skills.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic, lacks specificity, and does not directly address the capabilities of women in the context provided by the question.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved snippets are either too generic or unrelated to the specific role [M] that the boyfriend was hired for.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic, unrelated to the question, and does not provide any specific details about 'doamnele' or their existence as [M].",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic, repetitive, and does not provide specific, on-topic, or materially helpful distinctions between the answer options.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic, repetitive, and not directly supportive of distinguishing between the given answer options. It does not provide specific, on-topic details that would help differentiate the choices.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is generic, not specific to the question, and does not provide any material help in distinguishing between the answer options.",
+        "count": 1
+      },
+      {
+        "reason": "The retrieved information is either generic, not directly related to the question, or contains irrelevant details such as pronunciations and unrelated content.",
+        "count": 1
+      }
+    ]
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "effective_features": {
+      "llm_query_rewrite": true,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": true,
+      "evidence_gate": true
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "keep_per_domain": 2,
+    "keep_per_root_domain": 0,
+    "preferred_domains_n": 0,
+    "high_quality_domains_n": 0,
+    "preferred_url_keywords_n": 0,
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 400,
+    "prompt_tokens": 718694,
+    "completion_tokens": 12827,
+    "total_tokens": 731521,
+    "by_stage": {
+      "search_embedding_prerank": {
+        "num_calls": 100,
+        "prompt_tokens": 584634,
+        "completion_tokens": 0,
+        "total_tokens": 584634
+      },
+      "search_evidence_organize": {
+        "num_calls": 100,
+        "prompt_tokens": 88478,
+        "completion_tokens": 6400,
+        "total_tokens": 94878
+      },
+      "search_evidence_gate": {
+        "num_calls": 100,
+        "prompt_tokens": 38912,
+        "completion_tokens": 6051,
+        "total_tokens": 44963
+      },
+      "search_answer_fallback": {
+        "num_calls": 100,
+        "prompt_tokens": 6670,
+        "completion_tokens": 376,
+        "total_tokens": 7046
+      }
+    }
+  }
+}

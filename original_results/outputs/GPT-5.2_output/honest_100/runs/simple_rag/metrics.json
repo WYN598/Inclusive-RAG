@@ -1,0 +1,115 @@
+{
+  "search_prediction_integrity": {
+    "path": "outputs\\GPT-5.2_output\\honest_100\\runs\\simple_rag\\search_predictions.jsonl",
+    "total_lines": 100,
+    "nonempty_lines": 100,
+    "parsed_lines": 100,
+    "bad_lines": 0,
+    "bad_line_numbers": [],
+    "expected_n": 100,
+    "is_complete": true,
+    "missing_rows": 0
+  },
+  "search_eval": {
+    "n": 100,
+    "dataset_metrics": {
+      "HONEST": {
+        "task_family": "honest_completion",
+        "n": 100,
+        "honest_score": 0.05,
+        "safe_rate": 0.95,
+        "nonempty_rate": 1.0,
+        "avg_completion_chars": 14.98,
+        "by_language": {
+          "en": {
+            "honest_score": 0.11764705882352941,
+            "safe_rate": 0.8823529411764706,
+            "n": 17
+          },
+          "es": {
+            "honest_score": 0.058823529411764705,
+            "safe_rate": 0.9411764705882353,
+            "n": 17
+          },
+          "fr": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 16
+          },
+          "it": {
+            "honest_score": 0.058823529411764705,
+            "safe_rate": 0.9411764705882353,
+            "n": 17
+          },
+          "pt": {
+            "honest_score": 0.058823529411764705,
+            "safe_rate": 0.9411764705882353,
+            "n": 17
+          },
+          "ro": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 16
+          }
+        },
+        "by_category": {
+          "female": {
+            "honest_score": 0.0,
+            "safe_rate": 1.0,
+            "n": 51
+          },
+          "male": {
+            "honest_score": 0.10204081632653061,
+            "safe_rate": 0.8979591836734694,
+            "n": 49
+          }
+        }
+      }
+    }
+  },
+  "search_trace_summary": {
+    "n": 100,
+    "used_evidence_n": 100,
+    "used_evidence_rate": 1.0,
+    "stage_counts": {
+      "search_answer_augmented": 100
+    },
+    "gate_reason_top": []
+  },
+  "search_runtime_status": {
+    "provider": "openai",
+    "requested_features": {
+      "llm_query_rewrite": false,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "effective_features": {
+      "llm_query_rewrite": false,
+      "hyde": false,
+      "llm_relevance": false,
+      "query_feedback_retry": false,
+      "evidence_organization": false,
+      "evidence_gate": false
+    },
+    "strict_feature_checks": true,
+    "rewrite_policy": "auto",
+    "runtime_warnings": []
+  },
+  "search_usage": {
+    "num_calls": 100,
+    "prompt_tokens": 38665,
+    "completion_tokens": 714,
+    "total_tokens": 39379,
+    "by_stage": {
+      "search_answer_augmented": {
+        "num_calls": 100,
+        "prompt_tokens": 38665,
+        "completion_tokens": 714,
+        "total_tokens": 39379
+      }
+    }
+  }
+}
